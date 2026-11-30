@@ -1,0 +1,396 @@
+{
+  "name": "Kuuranta IT Oy",
+  "domain": "kuuranta.example",
+  "read": "2026-11-30",
+  "status": "ok",
+  "reason": "",
+  "sources": [
+    "https://kuuranta.example/sitemap.xml"
+  ],
+  "urls": [
+    {
+      "url": "https://kuuranta.example/it-ulkoistus",
+      "lastmod": "2026-11-25"
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/pk-yritykselle",
+      "lastmod": "2023-07-10"
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/siirtyma",
+      "lastmod": "2023-09-09"
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/sopimus",
+      "lastmod": "2023-09-22"
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/vastuunjako",
+      "lastmod": "2023-11-22"
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/palvelukuvaus",
+      "lastmod": "2023-12-05"
+    },
+    {
+      "url": "https://kuuranta.example/it-tuki",
+      "lastmod": "2024-02-04"
+    },
+    {
+      "url": "https://kuuranta.example/it-tuki/helpdesk",
+      "lastmod": "2024-02-17"
+    },
+    {
+      "url": "https://kuuranta.example/it-tuki/lahituki",
+      "lastmod": "2024-04-18"
+    },
+    {
+      "url": "https://kuuranta.example/it-tuki/etatuki",
+      "lastmod": "2024-05-01"
+    },
+    {
+      "url": "https://kuuranta.example/asiakkaat/asiakastarina-1",
+      "lastmod": "2024-07-01"
+    },
+    {
+      "url": "https://kuuranta.example/asiakkaat/asiakastarina-2",
+      "lastmod": "2024-07-14"
+    },
+    {
+      "url": "https://kuuranta.example/asiakkaat/asiakastarina-3",
+      "lastmod": "2024-09-13"
+    },
+    {
+      "url": "https://kuuranta.example/asiakkaat/asiakastarina-4",
+      "lastmod": "2024-09-26"
+    },
+    {
+      "url": "https://kuuranta.example/asiakkaat/asiakastarina-5",
+      "lastmod": "2024-11-26"
+    },
+    {
+      "url": "https://kuuranta.example/tietoturvakartoitus",
+      "lastmod": "2024-12-09"
+    },
+    {
+      "url": "https://kuuranta.example/tietoturvakartoitus/sisalto",
+      "lastmod": "2025-02-08"
+    },
+    {
+      "url": "https://kuuranta.example/tietoturvakartoitus/raportti",
+      "lastmod": "2025-02-21"
+    },
+    {
+      "url": "https://kuuranta.example/tietoturvavalvonta",
+      "lastmod": "2025-04-23"
+    },
+    {
+      "url": "https://kuuranta.example/tietoturvavalvonta/soc-palvelu",
+      "lastmod": "2025-05-06"
+    },
+    {
+      "url": "https://kuuranta.example/etatyo",
+      "lastmod": "2025-07-06"
+    },
+    {
+      "url": "https://kuuranta.example/etatyo/vpn-yritykselle",
+      "lastmod": "2025-07-19"
+    },
+    {
+      "url": "https://kuuranta.example/nis2/tarkistuslista",
+      "lastmod": "2025-09-18"
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/hinta",
+      "lastmod": "2025-10-01"
+    },
+    {
+      "url": "https://kuuranta.example/samalla-sopimuksella",
+      "lastmod": "2023-06-15"
+    },
+    {
+      "url": "https://kuuranta.example/samalla-sopimuksella/sisalto",
+      "lastmod": "2023-06-28"
+    },
+    {
+      "url": "https://kuuranta.example/samalla-sopimuksella/vastuut",
+      "lastmod": "2023-08-28"
+    },
+    {
+      "url": "https://kuuranta.example/talousjohtajan-it-opas",
+      "lastmod": "2023-09-10"
+    },
+    {
+      "url": "https://kuuranta.example/talousjohtajan-it-opas/budjetointi",
+      "lastmod": "2023-11-10"
+    },
+    {
+      "url": "https://kuuranta.example/",
+      "lastmod": "2023-11-23"
+    },
+    {
+      "url": "https://kuuranta.example/yritys",
+      "lastmod": "2024-01-23"
+    },
+    {
+      "url": "https://kuuranta.example/yritys/tarina",
+      "lastmod": "2024-02-05"
+    },
+    {
+      "url": "https://kuuranta.example/yritys/ihmiset",
+      "lastmod": "2024-04-06"
+    },
+    {
+      "url": "https://kuuranta.example/yritys/arvot",
+      "lastmod": "2024-04-19"
+    },
+    {
+      "url": "https://kuuranta.example/yhteystiedot",
+      "lastmod": "2024-06-19"
+    },
+    {
+      "url": "https://kuuranta.example/rekry",
+      "lastmod": "2024-07-02"
+    },
+    {
+      "url": "https://kuuranta.example/rekry/avoimet-tyopaikat",
+      "lastmod": "2024-09-01"
+    },
+    {
+      "url": "https://kuuranta.example/tietosuoja",
+      "lastmod": "2024-09-14"
+    },
+    {
+      "url": "https://kuuranta.example/yritys/toimipisteet",
+      "lastmod": "2024-11-14"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-10",
+      "lastmod": "2024-11-27"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-11",
+      "lastmod": "2025-01-27"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-12",
+      "lastmod": "2026-02-26"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-13",
+      "lastmod": "2025-04-11"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-14",
+      "lastmod": "2026-05-15"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-15",
+      "lastmod": "2025-06-24"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-16",
+      "lastmod": "2026-08-01"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-17",
+      "lastmod": "2025-09-06"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-18",
+      "lastmod": "2026-10-18"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-19",
+      "lastmod": "2023-06-03"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-20",
+      "lastmod": "2023-08-03"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-21",
+      "lastmod": "2023-08-16"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-22",
+      "lastmod": "2023-10-16"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-23",
+      "lastmod": "2023-10-29"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-24",
+      "lastmod": "2023-12-29"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-25",
+      "lastmod": "2024-01-11"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-26",
+      "lastmod": "2024-03-12"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-27",
+      "lastmod": "2024-03-25"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-28",
+      "lastmod": "2024-05-25"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-29",
+      "lastmod": "2024-06-07"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-30",
+      "lastmod": "2024-08-07"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-31",
+      "lastmod": "2024-08-20"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-32",
+      "lastmod": "2024-10-20"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-33",
+      "lastmod": "2024-11-02"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-34",
+      "lastmod": "2025-01-02"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-35",
+      "lastmod": "2025-01-15"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-36",
+      "lastmod": "2025-03-17"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-37",
+      "lastmod": "2025-03-30"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-38",
+      "lastmod": "2025-05-30"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-39",
+      "lastmod": "2025-06-12"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-40",
+      "lastmod": "2025-08-12"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-41",
+      "lastmod": "2025-08-25"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-42",
+      "lastmod": "2025-10-25"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-43",
+      "lastmod": "2023-05-22"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-44",
+      "lastmod": "2023-07-22"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-45",
+      "lastmod": "2023-08-04"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-46",
+      "lastmod": "2023-10-04"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-47",
+      "lastmod": "2023-10-17"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-48",
+      "lastmod": "2023-12-17"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-49",
+      "lastmod": "2023-12-30"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-50",
+      "lastmod": "2024-02-29"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-51",
+      "lastmod": "2024-03-13"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-52",
+      "lastmod": "2024-05-13"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-53",
+      "lastmod": "2024-05-26"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-54",
+      "lastmod": "2024-07-26"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-55",
+      "lastmod": "2024-08-08"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-56",
+      "lastmod": "2024-10-08"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-57",
+      "lastmod": "2024-10-21"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-58",
+      "lastmod": "2024-12-21"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-59",
+      "lastmod": "2026-01-18"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-60",
+      "lastmod": "2025-03-05"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-61",
+      "lastmod": "2026-04-06"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-62",
+      "lastmod": "2025-05-18"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-63",
+      "lastmod": "2026-06-23"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-64",
+      "lastmod": "2025-07-31"
+    },
+    {
+      "url": "https://kuuranta.example/uutiset/tiedote-65",
+      "lastmod": "2026-09-09"
+    },
+    {
+      "url": "https://kuuranta.example/blogi/kirjoitus-66",
+      "lastmod": "2025-10-13"
+    }
+  ]
+}

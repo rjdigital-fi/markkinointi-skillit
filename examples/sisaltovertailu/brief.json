@@ -1,0 +1,53 @@
+{
+  "company": "Kuuranta IT Oy",
+  "domain": "kuuranta.example",
+  "competitors": [
+    {
+      "name": "Norrvalo",
+      "domain": "norrvalo.example"
+    },
+    {
+      "name": "Sinikaari IT",
+      "domain": "sinikaari.example"
+    },
+    {
+      "name": "Routaverkko",
+      "domain": "routaverkko.example"
+    },
+    {
+      "name": "Havukallio Data",
+      "domain": "havukallio.example"
+    },
+    {
+      "name": "Kaarnatuki",
+      "domain": "kaarnatuki.example"
+    }
+  ],
+  "market": {
+    "location_code": 2246,
+    "language_code": "fi",
+    "country": "FI",
+    "label": "Suomi, suomenkieliset haut"
+  },
+  "questions": [
+    "Mikä IT-kumppani sopii 50 hengen yritykselle?",
+    "Mitä NIS2 vaatii pk-yritykseltä?",
+    "Paljonko IT-ulkoistus maksaa?",
+    "Miten Copilot otetaan käyttöön turvallisesti?",
+    "Mikä Microsoft 365 -lisenssi riittää yritykselle?",
+    "Kuka tekee tietoturvakartoituksen pk-yritykselle?",
+    "Mitä SOC-palvelu maksaa?",
+    "Miten yrityksen varmuuskopiointi kannattaa järjestää?",
+    "Mikä on MFA ja tarvitaanko sitä?",
+    "Kuka kouluttaa henkilöstön tietoturvaan?",
+    "Miten IT-tuki kannattaa hankkia yritykselle?",
+    "Mitä IT-kumppanin vaihtaminen vaatii?"
+  ],
+  "engines": [
+    "chatgpt",
+    "gemini",
+    "aimode",
+    "perplexity"
+  ],
+  "runs": 1
+}

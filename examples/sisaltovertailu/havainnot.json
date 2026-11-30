@@ -1,0 +1,13 @@
+{
+  "takes": [
+    { "title": "Seitsemän aihetta puuttuu kokonaan", "text": "Microsoft 365 ja Copilot ovat suurimmat: niistä on sivu neljällä tai viidellä kilpailijalla viidestä, teillä ei yhtään." },
+    { "title": "NIS2 on teillä yhden sivun varassa", "text": "Routaverkolla on aiheesta 11 sivua ja Norrvalolla 7. Aukoista se tuo kilpailijoille arviolta eniten hakuliikennettä ja linkkejä." },
+    { "title": "Kaksi aihetta on vain teillä", "text": "”Samalla sopimuksella” ja talousjohtajan IT-opas: kenelläkään kilpailijalla ei ole niistä sivua." }
+  ],
+  "decisions": [
+    { "topic": "Microsoft 365 ja Copilot", "saw": "Neljällä tai viidellä kilpailijalla viidestä on aiheista sivuja, yhteensä 53. Teillä ei yhtään, vaikka palvelu kuuluu IT-ulkoistukseenne.", "ask": "Tehdäänkö Microsoft 365:stä oma palvelusivu ja opas, vai pysyykö se osana IT-ulkoistusta?" },
+    { "topic": "NIS2", "saw": "Teillä yksi sivu, Routaverkolla 11. Sen NIS2-oppaaseen viittaa 41 muuta sivustoa ja tekoäly käytti aiheen sivuja lähteenä 11 vastauksessa.", "ask": "Rakennetaanko NIS2:sta oma kokonaisuus (opas, tarkistuslista, hinta)?" },
+    { "topic": "Sanasto", "saw": "Vain Routaverkolla on sanasto (38 sivua), mutta se tuo sille arviolta eniten hakuliikennettä. Kävijät etsivät määritelmää, eivät toimittajaa.", "ask": "Halutaanko tällaista liikennettä, vai keskitytäänkö aiheisiin, joissa ostaja jo vertailee?" },
+    { "topic": "Julkaisutahti", "saw": "Teiltä 9 uutta tai päivitettyä sivua 12 kuukaudessa, Routaverkolta 88 ja Norrvalolta 64.", "ask": "Kuinka monta sivua kuukaudessa on realistista, ja kuka ne tekee?" }
+  ]
+}

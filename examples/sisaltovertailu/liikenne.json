@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "source": "DataForSEO Labs, bulk traffic estimation",
+  "sites": {
+    "kuuranta.example": {
+      "etv": 310,
+      "keywords": 100
+    },
+    "norrvalo.example": {
+      "etv": 2400,
+      "keywords": 774
+    },
+    "sinikaari.example": {
+      "etv": 980,
+      "keywords": 316
+    },
+    "routaverkko.example": {
+      "etv": 3900,
+      "keywords": 1258
+    },
+    "havukallio.example": {
+      "etv": 640,
+      "keywords": 206
+    },
+    "kaarnatuki.example": {
+      "etv": 150,
+      "keywords": 48
+    }
+  }
+}

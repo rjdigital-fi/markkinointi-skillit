@@ -1,0 +1,477 @@
+{
+  "date": "2026-11-30",
+  "company": "Kuuranta IT Oy",
+  "market": "Suomi, suomenkieliset haut",
+  "answers": 48,
+  "hasTraffic": true,
+  "hasLinks": true,
+  "sites": [
+    {
+      "name": "Kuuranta IT Oy",
+      "domain": "kuuranta.example",
+      "own": true,
+      "urls": 95,
+      "new12": 9,
+      "etv": 310,
+      "rd": 84
+    },
+    {
+      "name": "Norrvalo",
+      "domain": "norrvalo.example",
+      "urls": 317,
+      "new12": 64,
+      "etv": 2400,
+      "rd": 412
+    },
+    {
+      "name": "Sinikaari IT",
+      "domain": "sinikaari.example",
+      "urls": 203,
+      "new12": 30,
+      "etv": 980,
+      "rd": 190
+    },
+    {
+      "name": "Routaverkko",
+      "domain": "routaverkko.example",
+      "urls": 270,
+      "new12": 88,
+      "etv": 3900,
+      "rd": 530
+    },
+    {
+      "name": "Havukallio Data",
+      "domain": "havukallio.example",
+      "urls": 161,
+      "new12": 12,
+      "etv": 640,
+      "rd": 143
+    },
+    {
+      "name": "Kaarnatuki",
+      "domain": "kaarnatuki.example",
+      "urls": 73,
+      "new12": 5,
+      "etv": 150,
+      "rd": 37
+    }
+  ],
+  "notRead": [],
+  "topics": [
+    {
+      "topic": "Hinnat ja hinnoittelu",
+      "pages": [
+        1,
+        2,
+        1,
+        3,
+        0,
+        2
+      ],
+      "kind": "shared",
+      "etv": 160,
+      "ai": 4
+    },
+    {
+      "topic": "Sanasto",
+      "pages": [
+        0,
+        0,
+        0,
+        38,
+        0,
+        0
+      ],
+      "kind": "single",
+      "etv": 1450,
+      "ai": 2,
+      "example": {
+        "site": "Routaverkko",
+        "path": "/sanasto/mfa",
+        "title": "Mikä on MFA?"
+      }
+    },
+    {
+      "topic": "NIS2",
+      "pages": [
+        1,
+        7,
+        2,
+        11,
+        3,
+        0
+      ],
+      "kind": "thin",
+      "etv": 870,
+      "ai": 11,
+      "example": {
+        "site": "Routaverkko",
+        "path": "/nis2/opas-johdolle",
+        "title": "NIS2 johdolle: mitä direktiivi vaatii ja keneltä"
+      }
+    },
+    {
+      "topic": "ISO 27001",
+      "pages": [
+        0,
+        0,
+        1,
+        4,
+        2,
+        0
+      ],
+      "kind": "missing",
+      "etv": 130,
+      "ai": 0,
+      "example": {
+        "site": "Routaverkko",
+        "path": "/iso-27001/sertifiointi",
+        "title": "ISO 27001 -sertifiointi pk-yritykselle"
+      }
+    },
+    {
+      "topic": "Tekoäly yrityksessä (Copilot)",
+      "pages": [
+        0,
+        6,
+        3,
+        0,
+        2,
+        1
+      ],
+      "kind": "missing",
+      "etv": 410,
+      "ai": 9,
+      "example": {
+        "site": "Norrvalo",
+        "path": "/blogi/copilot-kayttoonotto",
+        "title": "Copilotin käyttöönotto: tietoturva ensin"
+      }
+    },
+    {
+      "topic": "Microsoft 365 yrityksille",
+      "pages": [
+        0,
+        13,
+        10,
+        3,
+        7,
+        8
+      ],
+      "kind": "missing",
+      "etv": 654,
+      "ai": 7,
+      "example": {
+        "site": "Norrvalo",
+        "path": "/microsoft-365/lisenssit-yritykselle",
+        "title": "Microsoft 365 -lisenssit yritykselle: mikä riittää kenelle"
+      }
+    },
+    {
+      "topic": "Tietoturvakoulutus henkilöstölle",
+      "pages": [
+        0,
+        4,
+        3,
+        5,
+        0,
+        1
+      ],
+      "kind": "missing",
+      "etv": 240,
+      "ai": 3,
+      "example": {
+        "site": "Routaverkko",
+        "path": "/palvelut/tietoturvakoulutus",
+        "title": "Tietoturvakoulutus henkilöstölle"
+      }
+    },
+    {
+      "topic": "Tietoturvavalvonta (SOC)",
+      "pages": [
+        2,
+        3,
+        0,
+        8,
+        1,
+        0
+      ],
+      "kind": "shared",
+      "etv": 190,
+      "ai": 6
+    },
+    {
+      "topic": "Tietoturvakartoitus",
+      "pages": [
+        3,
+        4,
+        2,
+        6,
+        1,
+        0
+      ],
+      "kind": "shared",
+      "etv": 210,
+      "ai": 4
+    },
+    {
+      "topic": "Varmuuskopiointi ja palautus",
+      "pages": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        1
+      ],
+      "kind": "missing",
+      "etv": 146,
+      "ai": 1,
+      "example": {
+        "site": "Sinikaari IT",
+        "path": "/palvelut/varmuuskopiointi",
+        "title": "Varmuuskopiointi yritykselle"
+      }
+    },
+    {
+      "topic": "Pilvisiirto (Azure)",
+      "pages": [
+        0,
+        5,
+        2,
+        0,
+        6,
+        0
+      ],
+      "kind": "missing",
+      "etv": 150,
+      "ai": 0,
+      "example": {
+        "site": "Havukallio Data",
+        "path": "/azure/siirto-pilveen",
+        "title": "Palvelimet Azureen: vaiheet ja kustannukset"
+      }
+    },
+    {
+      "topic": "Laitehallinta (Intune)",
+      "pages": [
+        0,
+        3,
+        4,
+        1,
+        0,
+        2
+      ],
+      "kind": "missing",
+      "etv": 90,
+      "ai": 0,
+      "example": {
+        "site": "Sinikaari IT",
+        "path": "/palvelut/laitehallinta",
+        "title": "Laitehallinta Intunella"
+      }
+    },
+    {
+      "topic": "Etätyö ja VPN",
+      "pages": [
+        2,
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "kind": "shared",
+      "etv": 70,
+      "ai": 0
+    },
+    {
+      "topic": "Asiakastarinat",
+      "pages": [
+        5,
+        14,
+        8,
+        6,
+        11,
+        3
+      ],
+      "kind": "shared",
+      "etv": 40,
+      "ai": 1
+    },
+    {
+      "topic": "IT ja tietoturva samalla sopimuksella",
+      "pages": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kind": "ownonly",
+      "etv": 0,
+      "ai": 0
+    },
+    {
+      "topic": "Talousjohtajan IT-opas",
+      "pages": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kind": "ownonly",
+      "etv": 0,
+      "ai": 0
+    },
+    {
+      "topic": "IT-tuki yrityksille",
+      "pages": [
+        4,
+        6,
+        8,
+        3,
+        5,
+        9
+      ],
+      "kind": "shared",
+      "etv": 460,
+      "ai": 5
+    },
+    {
+      "topic": "IT-ulkoistus",
+      "pages": [
+        6,
+        9,
+        7,
+        5,
+        8,
+        4
+      ],
+      "kind": "shared",
+      "etv": 540,
+      "ai": 7
+    }
+  ],
+  "other": [
+    66,
+    237,
+    145,
+    175,
+    111,
+    40
+  ],
+  "unmatched": 0,
+  "topPages": [
+    {
+      "site": "Routaverkko",
+      "path": "/sanasto/mfa",
+      "title": "Mikä on MFA?",
+      "topic": "Sanasto",
+      "etv": 420,
+      "rd": 6
+    },
+    {
+      "site": "Routaverkko",
+      "path": "/nis2/opas-johdolle",
+      "title": "NIS2 johdolle: mitä direktiivi vaatii ja keneltä",
+      "topic": "NIS2",
+      "etv": 380,
+      "rd": 41
+    },
+    {
+      "site": "Norrvalo",
+      "path": "/microsoft-365/lisenssit-yritykselle",
+      "title": "Microsoft 365 -lisenssit yritykselle: mikä riittää kenelle",
+      "topic": "Microsoft 365 yrityksille",
+      "etv": 290,
+      "rd": 12
+    },
+    {
+      "site": "Norrvalo",
+      "path": "/blogi/copilot-kayttoonotto",
+      "title": "Copilotin käyttöönotto: tietoturva ensin",
+      "topic": "Tekoäly yrityksessä (Copilot)",
+      "etv": 260,
+      "rd": 9
+    },
+    {
+      "site": "Routaverkko",
+      "path": "/sanasto/zero-trust",
+      "title": "Mikä on Zero Trust?",
+      "topic": "Sanasto",
+      "etv": 230,
+      "rd": 4
+    },
+    {
+      "site": "Norrvalo",
+      "path": "/it-ulkoistus/hinta",
+      "title": "Mitä IT-ulkoistus maksaa",
+      "topic": "Hinnat ja hinnoittelu",
+      "etv": 140,
+      "rd": 7
+    },
+    {
+      "site": "Routaverkko",
+      "path": "/palvelut/tietoturvakoulutus",
+      "title": "Tietoturvakoulutus henkilöstölle",
+      "topic": "Tietoturvakoulutus henkilöstölle",
+      "etv": 120,
+      "rd": 3
+    },
+    {
+      "site": "Sinikaari IT",
+      "path": "/palvelut/varmuuskopiointi",
+      "title": "Varmuuskopiointi yritykselle",
+      "topic": "Varmuuskopiointi ja palautus",
+      "etv": 80,
+      "rd": 2
+    }
+  ],
+  "linked": [
+    {
+      "site": "Routaverkko",
+      "path": "/nis2/opas-johdolle",
+      "title": "NIS2 johdolle: mitä direktiivi vaatii ja keneltä",
+      "topic": "NIS2",
+      "etv": 380,
+      "rd": 41
+    },
+    {
+      "site": "Norrvalo",
+      "path": "/tutkimus/pk-yritysten-tietoturva-2026",
+      "title": "Pk-yritysten tietoturva 2026: kysely 312 yritykselle",
+      "topic": "",
+      "etv": 0,
+      "rd": 36
+    },
+    {
+      "site": "Routaverkko",
+      "path": "/nis2/tarkistuslista",
+      "title": "NIS2-tarkistuslista (PDF)",
+      "topic": "NIS2",
+      "etv": 22,
+      "rd": 22
+    },
+    {
+      "site": "Havukallio Data",
+      "path": "/azure/hintalaskuri",
+      "title": "Azure-hintalaskuri",
+      "topic": "Pilvisiirto (Azure)",
+      "etv": 7,
+      "rd": 17
+    },
+    {
+      "site": "Norrvalo",
+      "path": "/microsoft-365/lisenssit-yritykselle",
+      "title": "Microsoft 365 -lisenssit yritykselle: mikä riittää kenelle",
+      "topic": "Microsoft 365 yrityksille",
+      "etv": 290,
+      "rd": 12
+    }
+  ],
+  "costUsd": 0.49
+}

@@ -10,7 +10,7 @@ Above is a slide from the example report of the company context skill. Every ski
 
 ## Start here
 
-There are four skills, and each one runs on its own. If you only need a keyword research, do only that.
+There are five skills, and each one runs on its own. If you only need a keyword research, do only that.
 
 If you are starting from nothing, do the [company context](#brändi-kohderyhmä-ja-yrityskonteksti-brand-target-group-and-company-context) first. It is free and needs no API keys or paid data. The agent reads your website and writes a first draft in a few minutes. After that the other skills know what you sell and to whom, and do not ask the same things again.
 
@@ -20,6 +20,7 @@ If you are starting from nothing, do the [company context](#brändi-kohderyhmä-
 | 2 | [Avainsanatutkimus (keyword research)](#avainsanatutkimus-keyword-research) | a source of search data: your own SEO tool, a CSV export or DataForSEO |
 | 3 | [Tekoälynäkyvyys (AI visibility check)](#tekoälynäkyvyys-ai-visibility-check) | a source of AI answers, for example DataForSEO (about $0.004 per answer) |
 | 4 | [Kilpailijakartoitus (competitor mapping)](#kilpailijakartoitus-competitor-mapping) | DataForSEO for search results, AI answers and Google ads (about $0.20 per mapping), your own connection for Meta and LinkedIn ads: the platforms' own APIs or a paid data service |
+| 5 | [Sisältövertailu (content comparison)](#sisältövertailu-content-comparison) | the competitors' web addresses. DataForSEO is optional: the traffic estimate and links cost under one dollar per mapping |
 
 Every skill first looks at what kind of company you are and fits the work to it: [fit to your own situation](#fit-to-your-own-situation).
 
@@ -290,6 +291,69 @@ The agent suggests keywords and questions, states the cost, fetches the results 
 - The report ends in questions for the owner to decide. What to do with the result is separate work.
 - The result is a snapshot of one day. The same mapping can be run again later with the same keywords and questions.
 
+## Sisältövertailu (content comparison)
+
+The skill finds the topics your competitors have pages on and you do not. The agent reads the sitemaps (`sitemap.xml`) of your own site and of the competitors you name, sorts the pages into topics and compares. If you want, it also fetches an estimate of each site's search traffic, the number of referring sites, and which pages AI uses as sources.
+
+The report has:
+
+- the situation: number of pages, pages published or updated in 12 months, estimated search traffic and referring sites, one row per site
+- the topic map: how many pages each site has on each topic
+- the clearest gaps: topics you have no page on and at least two competitors have, and topics where you have clearly less
+- the competitors' pages with the highest estimated search traffic
+- the pages other sites link to
+- topics that only you or only one competitor has pages on
+- the decisions the owner faces, as questions
+- method: what was read, how the traffic estimate is made, what the lookups cost and what the mapping does not tell
+
+Two slides from the example report are below, the whole example is in [examples/sisaltovertailu](examples/sisaltovertailu/) (in Finnish).
+
+[![Example topic map: the number of pages on each topic, per site](examples/sisaltovertailu/kuvat/dia-04.png)](examples/sisaltovertailu/)
+
+[![Example gaps: topics where competitors have clearly more content](examples/sisaltovertailu/kuvat/dia-05.png)](examples/sisaltovertailu/)
+
+The companies, pages and numbers in the example are made up.
+
+### Traffic is an estimate
+
+Search traffic in the report is an estimate, not a measured number. It is based on DataForSEO's data and the skill's own formula. DataForSEO counts for each page: rank in Google × monthly searches of the keyword × the average click share of that rank. The skill shows the figure as a range from half to double, for example 200–750 visits a month, and says on every slide that it is an estimate. Only the site's own analytics has the real number. The formula is in one place, `scripts/core.mjs`, and you can change it.
+
+### Data sources
+
+| What | Source | Needs | Cost |
+| --- | --- | --- | --- |
+| The pages of each site | the sites' own sitemaps | nothing | free |
+| Estimated search traffic per site and per page | DataForSEO Labs | API login in environment variables, or MCP | about $0.01 for the whole list and about $0.02 per site for page-level figures |
+| Referring sites | DataForSEO Backlinks, or an export from your own tool (Ahrefs, Semrush, Moz) | the same login, or the export file | about $0.02 per lookup and $0.04 per thousand pages |
+| AI answers | DataForSEO, or answers already fetched by the AI visibility or competitor mapping skill | the same login, or the earlier work folder | about $0.004 per answer (Perplexity about $0.007) |
+
+A typical mapping with five competitors costs under one dollar. The agent states the cost before fetching and the actual cost after.
+
+Without DataForSEO the skill still works: the topic map and the gaps come from the sitemaps alone, and the report leaves out traffic and links.
+
+What has been tested: the sitemap reader was run on real public sites in November 2026. The traffic estimate per site and per page and the referring sites were fetched with real data in November 2026, both through DataForSEO's MCP connection and with the skill's own fetch script using API credentials. The whole mapping was run from start to finish on five real sites: the price estimate was $0.31 and the actual cost $0.28. AI answers were also fetched with the skill's own script on real data from ChatGPT and Gemini in November 2026.
+
+### Use
+
+```
+Run a content comparison for Example Ltd, example.fi. Competitors: competitor1.fi, competitor2.fi, competitor3.fi.
+```
+
+Or call it directly: `/rjdigital:sisaltovertailu`. Install as above, the folder is `skills/sisaltovertailu`.
+
+If a competitor keeps several countries on one domain, give the address down to the folder, for example `competitor.com/fi-fi`.
+
+The agent reads the sitemaps, suggests the topics and shows them to you before counting. It makes paid lookups only after you have accepted the cost. The result is saved in `sisaltovertailu/<company>/`.
+
+### Good to know
+
+- Public data only: sitemaps, page titles and DataForSEO's data. No logging in anywhere. If a site blocks reading, it is left out and the report says so.
+- A gap is a topic you have no page on and at least two competitors have. A topic of one competitor is shown separately, not as a gap.
+- A page that is not in the sitemap is not counted. That a page exists does not tell whether it is good.
+- The report does not rank the companies and does not say whether a gap is worth filling. A topic may be missing because you do not sell it.
+- The report ends in questions for the owner to decide.
+- The result is a snapshot of one day. The same mapping can be run again later with the same topics.
+
 ## Fit to your own situation
 
 The skills are made for Finnish service companies. Service companies still differ a lot: an installer with one town, a chain with twenty locations, a B2B firm where a sale takes months, or an agency doing the work for its clients.
@@ -314,7 +378,7 @@ Read the RJ Digital skills and tell me how you would fit them to our company.
 
 You can restyle every tool and report to your own brand: your own theme, fonts and colours. In every skill the look lives in one file, `brand.json` (for example `skills/avainsanatutkimus/brand.json`): name, logo, font and colours. A `brand.json` copied to the work folder overrides the skill's own, so each client can have a different look. Ask the agent to change the look, for example by giving it your website address, and it will do it for you. If you have made the company context, the other skills take the look from its `brand.json`.
 
-The AI visibility and competitor mapping reports show the icons of companies, source sites and AIs. They load from Google's favicon service when the report is opened. `"icons": false` turns them off.
+The AI visibility, competitor mapping and content comparison reports show the icons of companies, source sites and AIs. They load from Google's favicon service when the report is opened. `"icons": false` turns them off.
 
 ## Author
 

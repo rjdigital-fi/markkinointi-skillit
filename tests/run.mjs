@@ -615,6 +615,159 @@ siteCase("Site data: Bing Webmaster API (GetQueryStats)", "bing.json", JSON.stri
 }
 
 {
+  // Content comparison: the pure counting logic with small built samples, then the whole made-up example run end to end.
+  const sa = path.join(scripts, "..", "..", "sisaltovertailu", "scripts");
+  const core = await import(path.join(sa, "core.mjs"));
+  const env = { ...process.env };
+  for (const k of ["DATAFORSEO_LOGIN", "DATAFORSEO_USERNAME", "DATAFORSEO_PASSWORD"]) delete env[k];
+  const node = (script, ...a) => execFileSync("node", [path.join(sa, script), ...a], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], env });
+  const ctx = async (name, fn) => {
+    n++;
+    let problems = [];
+    try { problems = await fn(); } catch (e) { problems = [String(e.stderr || e.message).trim().slice(0, 300)]; }
+    console.log(`${problems.length ? "FAIL" : "ok  "} ${name}${problems.length ? `: ${problems.join("; ")}` : ""}`);
+    if (problems.length) failed++;
+  };
+  const example = path.join(scripts, "..", "..", "..", "examples", "sisaltovertailu");
+  const readJson = (dir, f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+
+  await ctx("Content comparison: a sitemap index, a page list with dates and a plain text list are read", () => {
+    const index = core.parseSitemap(`<?xml version="1.0"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>https://a.example/sitemap-pages.xml</loc></sitemap><sitemap><loc><![CDATA[https://a.example/sitemap-posts.xml?x=1&amp;y=2]]></loc></sitemap></sitemapindex>`);
+    const set = core.parseSitemap(`<urlset><url><loc> https://a.example/palvelut/ </loc><lastmod>2026-05-02T10:00:00+03:00</lastmod></url><url><loc>https://a.example/hinnat?a=1&amp;b=2</loc></url></urlset>`);
+    const text = core.parseSitemap("https://a.example/yksi\nhttps://a.example/kaksi\n\nei osoite\n");
+    return [...want(index.sitemaps.length === 2 && index.urls.length === 0, `index: ${index.sitemaps.length} sitemaps, ${index.urls.length} urls`), ...want(set.urls.length === 2 && set.urls[0].url === "https://a.example/palvelut/" && set.urls[0].lastmod === "2026-05-02", `urlset: ${JSON.stringify(set.urls)}`), ...want(text.urls.length === 2, `text list: ${text.urls.length}`), ...want(core.robotsSitemaps("User-agent: *\nDisallow: /x\nSitemap: https://a.example/s.xml\nsitemap: https://a.example/t.xml").length === 2, "robots.txt sitemap lines")];
+  });
+
+  await ctx("Content comparison: only the site's own pages are kept, once each, without files", () => {
+    const rows = ["https://www.a.example/palvelut/", "https://a.example/palvelut", "https://a.example/Palvelut", "https://a.example/kuva.jpg", "https://a.example/esite.pdf", "https://b.example/muu", "https://blogi.a.example/juttu"].map((url) => ({ url, lastmod: "" }));
+    const out = core.cleanUrls(rows, "a.example").map((u) => core.pageKey(u.url));
+    return [...want(out.length === 2 && out.includes("a.example/palvelut") && out.includes("blogi.a.example/juttu"), `kept ${out.join(", ")}`), ...want(core.pathOf("https://www.a.example/") === "/" && core.pathOf("https://a.example/a/b/?x=1") === "/a/b", "paths")];
+  });
+
+  await ctx("Content comparison: the first topic that matches wins, titles count, excluded and other pages are told apart", () => {
+    const r = core.topicRules({ topics: [{ topic: "Hinnat", match: ["re:/(hinta|hinnat)( |$)"] }, { topic: "NIS2", match: ["nis2"] }, { topic: "IT-ulkoistus", match: ["/it-ulkoistus"] }], exclude: ["/tietosuoja"], other: ["/yritys"] });
+    return [...want(r.of("/it-ulkoistus/hinta") === "Hinnat", "narrow topic first"), ...want(r.of("/it-ulkoistus/hintalaskuri") === "IT-ulkoistus", "regex does not match the middle of a word"), ...want(r.of("/blogi/123", "NIS2 johdolle") === "NIS2", "the title is matched"), ...want(r.of("/tietosuoja") === null, "excluded"), ...want(r.of("/yritys/tarina") === "" && r.of("/") === "", "other pages and the front page"), ...want(r.of("/jotain-muuta") === undefined, "unmatched")];
+  });
+
+  await ctx("Content comparison: a site given as domain/folder is read only in that folder, and the folder is its front page", () => {
+    const rows = ["https://www.big.example/fi-fi", "https://www.big.example/fi-fi/palvelut/a", "https://www.big.example/se-sv/tjanster", "https://www.big.example/fi-fitness"].map((url) => ({ url, lastmod: "" }));
+    const kept = core.cleanUrls(rows, "big.example", "/fi-fi").map((u) => core.pathOf(u.url));
+    const r = core.topicRules({ topics: [{ topic: "Palvelut", match: ["/palvelut"] }] });
+    const brief = { company: "Oma Oy", domain: "oma.example", competitors: [{ name: "Big", domain: "https://www.big.example/fi-fi/" }, { name: "Muu", domain: "muu.example" }] };
+    const sm = (urls) => ({ status: "ok", urls: urls.map((url) => ({ url, lastmod: "" })) });
+    const res = core.analyze(brief, {
+      sitemaps: { "oma.example": sm(["https://oma.example/"]), "big.example": sm(core.cleanUrls(rows, "big.example", "/fi-fi").map((x) => x.url)), "muu.example": sm(["https://muu.example/palvelut/b"]) },
+      topics: { topics: [{ topic: "Palvelut", match: ["/palvelut"] }] },
+      pageTraffic: { "big.example": [{ url: "https://www.big.example/fi-fi", etv: 900 }, { url: "https://www.big.example/fi-fi/palvelut/a", etv: 50 }, { url: "https://www.big.example/se-sv/tjanster", etv: 700 }] },
+    });
+    const big = res.sites.find((x) => x.name === "Big");
+    return [...want(core.domainOf("https://www.big.example/fi-fi/") === "big.example" && core.partOf("https://www.big.example/fi-fi/") === "/fi-fi" && core.partOf("oma.example") === "", "domain and folder"), ...want(kept.length === 2 && kept.includes("/fi-fi") && kept.includes("/fi-fi/palvelut/a"), `kept ${kept.join(", ")}`), ...want(r.of("/fi-fi", "", "/fi-fi") === "" && r.of("/fi-fi") === undefined, "the folder is the front page"), ...want(big.urls === 2 && big.part === "/fi-fi", `Big has ${big.urls} pages`), ...want(res.topPages.length === 1 && res.topPages[0].path === "/fi-fi/palvelut/a", `top pages ${res.topPages.map((x) => x.path).join(", ")}`)];
+  });
+
+  await ctx("Content comparison report: every real company gets its site icon, made-up domains and --icons off get none", () => {
+    const d = fs.mkdtempSync(path.join(os.tmpdir(), "sa-ico-"));
+    const site = (name, domain, own) => ({ name, domain, ...(own ? { own: true } : {}), urls: 3, new12: 1, etv: null, rd: null });
+    fs.writeFileSync(path.join(d, "result.json"), JSON.stringify({ date: "2026-11-30", company: "Oma Oy", market: "", answers: 0, hasTraffic: false, hasLinks: false, sites: [site("Oma Oy", "oma.fi", true), site("Toinen", "toinen.fi"), site("Keksitty", "keksitty.example")], notRead: [], topics: [{ topic: "Palvelut", pages: [1, 2, 2], kind: "shared", etv: 0, ai: 0 }], other: [2, 1, 1], unmatched: 0, topPages: [], linked: [] }));
+    node("report.mjs", "--dir", d);
+    const on = fs.readFileSync(path.join(d, "report.html"), "utf8");
+    node("report.mjs", "--dir", d, "--icons", "off");
+    const off = fs.readFileSync(path.join(d, "report.html"), "utf8");
+    fs.rmSync(d, { recursive: true, force: true });
+    return [...want(/s2\/favicons\?domain=oma\.fi/.test(on) && /s2\/favicons\?domain=toinen\.fi/.test(on), "icons of the real companies"), ...want(!/favicons\?domain=keksitty/.test(on), "no icon for a made-up domain"), ...want(!/s2\/favicons/.test(off), "--icons off"), ...want(!/<script/i.test(on), "no scripts")];
+  });
+
+  await ctx("Content comparison report: the bubble map has one bubble per site, the largest for the largest estimate, and is left out without traffic data", () => {
+    const d = fs.mkdtempSync(path.join(os.tmpdir(), "sa-bub-"));
+    const site = (name, domain, etv, rd, own) => ({ name, domain, ...(own ? { own: true } : {}), urls: 100, new12: 1, etv, rd });
+    const base = { date: "2026-11-30", company: "Oma Oy", market: "", answers: 0, notRead: [], topics: [{ topic: "Palvelut", pages: [1, 2, 2], kind: "shared", etv: 0, ai: 0 }], other: [2, 1, 1], unmatched: 0, topPages: [], linked: [] };
+    const build = (r) => { fs.writeFileSync(path.join(d, "result.json"), JSON.stringify(r)); node("report.mjs", "--dir", d); return fs.readFileSync(path.join(d, "report.html"), "utf8"); };
+    const on = build({ ...base, hasTraffic: true, hasLinks: true, sites: [site("Oma Oy", "oma.example", 400, 50, true), site("Iso", "iso.example", 1600, 200), site("Pieni", "pieni.example", 100, 10)] });
+    const off = build({ ...base, hasTraffic: false, hasLinks: false, sites: [site("Oma Oy", "oma.example", null, null, true), site("Iso", "iso.example", null, null), site("Pieni", "pieni.example", null, null)] });
+    fs.rmSync(d, { recursive: true, force: true });
+    const svg = on.match(/<svg class="bub"[\s\S]*?<\/svg>/)?.[0] ?? "";
+    const rs = [...svg.matchAll(/<circle class="([^"]*)"[^>]*r="([\d.]+)"/g)].map((m) => ({ own: /\bme\b/.test(m[1]), r: Number(m[2]) }));
+    return [...want(rs.length === 3, `${rs.length} bubbles`), ...want(rs.length === 3 && rs[0].r === Math.max(...rs.map((x) => x.r)) && Math.abs(rs[0].r / rs.find((x) => x.own).r - 2) < 0.05, "four times the estimate is twice the radius"), ...want(rs.filter((x) => x.own).length === 1, "the own site is marked"), ...want(!/<script/i.test(on), "no scripts"), ...want(!/class="bub"/.test(off.replace(/<style[\s\S]*?<\/style>/, "")), "no bubble map without traffic data")];
+  });
+
+  await ctx("Content comparison: the site's own name is taken off the end of its titles, other endings stay", () => {
+    const c = core.cleanTitles({
+      "https://a.example/1": "NIS2 johdolle - Routa Oy",
+      "https://a.example/2": "Mitä MFA on? - Opas - Routa Oy",
+      "https://a.example/3": "IT-tuki | Routa Oy",
+      "https://a.example/4": "Routa Oy",
+      "https://b.example/1": "Hinnat - Palvelut",
+      "https://b.example/2": "Tietoturva yrityksessä",
+    });
+    return [...want(c["https://a.example/1"] === "NIS2 johdolle", c["https://a.example/1"]), ...want(c["https://a.example/2"] === "Mitä MFA on? - Opas", c["https://a.example/2"]), ...want(c["https://a.example/3"] === "IT-tuki", c["https://a.example/3"]), ...want(c["https://a.example/4"] === "Routa Oy", "a title that is only the name stays"), ...want(c["https://b.example/1"] === "Hinnat - Palvelut", "a rare ending stays")];
+  });
+
+  await ctx("Content comparison: a topic is missing only when at least two competitors have it", () => {
+    const k = core.kindOf;
+    return [...want(k(0, [3, 1, 0]) === "missing", "two competitors"), ...want(k(0, [38, 0, 0]) === "single", "one competitor is not a gap"), ...want(k(0, [0, 0]) === "none", "nobody"), ...want(k(2, [0, 0]) === "ownonly", "only the own site"), ...want(k(1, [11, 7, 0]) === "thin", "thin"), ...want(k(2, [8, 3]) === "shared" && k(1, [11, 0]) === "shared", "shared"), ...want(core.GAP.minCompetitors === 2, "the rule is two")];
+  });
+
+  await ctx("Content comparison: the traffic estimate is a rounded range from half to double", () => {
+    const t = core.trafficRange;
+    return [...want(t(null) === null && t(0) === null, "no data"), ...want(t(12)?.under === 20, "under 20"), ...want(t(60).low === 30 && t(60).high === 100, `60 → ${JSON.stringify(t(60))}`), ...want(t(380).low === 200 && t(380).high === 750, `380 → ${JSON.stringify(t(380))}`), ...want(t(3900).low === 2000 && t(3900).high === 7800, `3900 → ${JSON.stringify(t(3900))}`)];
+  });
+
+  await ctx("Content comparison: a competitor that was not read is left out and named, same-day dates are not used, no data means no columns", () => {
+    const brief = { company: "Oma Oy", domain: "https://www.oma.example/", competitors: [{ name: "A", domain: "a.example" }, { name: "B", domain: "b.example" }, { name: "C", domain: "c.example" }] };
+    const urls = (d, paths, date) => ({ status: "ok", urls: paths.map((p, i) => ({ url: `https://${d}${p}`, lastmod: date === "same" ? "2026-11-01" : date === "mixed" ? `2026-0${(i % 8) + 1}-10` : "" })) });
+    const sitemaps = { "oma.example": urls("oma.example", ["/", "/it-tuki", "/yritys"], "mixed"), "a.example": urls("a.example", ["/", "/nis2", "/nis2/opas", "/it-tuki"], "same"), "b.example": urls("b.example", ["/nis2", "/sanasto/mfa"], "mixed"), "c.example": { status: "not_read", reason: "HTTP 403", urls: [] } };
+    const topics = { topics: [{ topic: "NIS2", match: ["nis2"] }, { topic: "Sanasto", match: ["/sanasto/"] }, { topic: "IT-tuki", match: ["/it-tuki"] }, { topic: "Tyhjä", match: ["/ei-ole"] }], other: ["/yritys"] };
+    const r = core.analyze(brief, { sitemaps, topics, today: "2026-11-30" });
+    const kind = Object.fromEntries(r.topics.map((t) => [t.topic, t.kind]));
+    const withData = core.analyze(brief, { sitemaps, topics, today: "2026-11-30", traffic: { "a.example": { etv: 500 } }, pageTraffic: { "a.example": [{ url: "https://a.example/nis2/opas/", etv: 300 }, { url: "https://a.example/nis2/uusi", etv: 40 }] }, links: { domains: { "a.example": 50 }, pages: { "https://a.example/nis2/opas": 9 } }, answers: [{ engine: "chatgpt", sources: [{ url: "https://www.a.example/nis2/opas" }, { url: "https://b.example/nis2" }] }, { engine: "gemini", sources: ["https://muu.example/nis2"] }] });
+    const nis = withData.topics.find((t) => t.topic === "NIS2");
+    let threw = false;
+    try { core.analyze(brief, { sitemaps: { ...sitemaps, "oma.example": { status: "not_read", urls: [] } }, topics }); } catch { threw = true; }
+    return [...want(r.sites.length === 3 && r.notRead.length === 1 && r.notRead[0].domain === "c.example", "the unread site is left out and named"), ...want(kind.NIS2 === "missing" && kind.Sanasto === "single" && kind["IT-tuki"] === "shared" && !("Tyhjä" in kind), `kinds ${JSON.stringify(kind)}`), ...want(r.sites[1].new12 === null && r.sites[0].new12 === 3, `dates: ${r.sites.map((s) => s.new12)}`), ...want(r.hasTraffic === false && r.hasLinks === false && r.sites[0].etv === null && r.topPages.length === 0, "no traffic or link data"), ...want(nis.etv === 340 && nis.ai === 1 && nis.pages[1] === 2 && nis.example.path === "/nis2/opas", `NIS2 with data: ${JSON.stringify(nis)}`), ...want(withData.linked[0]?.rd === 9 && withData.sites[1].rd === 50 && withData.sites[2].rd === null, "links"), ...want(threw, "stops when the own site is not read")];
+  });
+
+  await ctx("Content comparison: the paid script stops without credentials and writes nothing, the estimate needs none", () => {
+    const dir = path.join(tmp, "sa-paid");
+    fs.mkdirSync(dir, { recursive: true });
+    fs.cpSync(path.join(example, "brief.json"), path.join(dir, "brief.json"));
+    const est = node("dataforseo.mjs", "estimate", "--dir", dir);
+    let code = 0, err = "";
+    try { node("dataforseo.mjs", "traffic", "--dir", dir); } catch (e) { code = e.status; err = String(e.stderr); }
+    return [...want(/\$0\.\d\d/.test(est), "the estimate prints a cost"), ...want(code === 2 && /DATAFORSEO_LOGIN/.test(err), `exit ${code}`), ...want(fs.readdirSync(dir).join() === "brief.json", `files written: ${fs.readdirSync(dir).join()}`)];
+  });
+
+  await ctx("Content comparison example: the saved files give the same result and both report languages build", () => {
+    const dir = path.join(tmp, "sa-example");
+    fs.cpSync(example, dir, { recursive: true });
+    for (const f of ["result.json", "report.html", "report.md"]) fs.rmSync(path.join(dir, f));
+    const saved = readJson(example, "result.json");
+    node("analyze.mjs", "--dir", dir, "--today", saved.date);
+    const r = readJson(dir, "result.json");
+    node("report.mjs", "--dir", dir, "--note", "Kuvitteellinen esimerkki: yritykset ja luvut on keksitty.");
+    const fi = fs.readFileSync(path.join(dir, "report.html"), "utf8");
+    const sameReport = fi === fs.readFileSync(path.join(example, "report.html"), "utf8") && fs.readFileSync(path.join(dir, "report.md"), "utf8") === fs.readFileSync(path.join(example, "report.md"), "utf8");
+    node("report.mjs", "--dir", dir, "--lang", "en", "--out", path.join(dir, "en.html"));
+    const en = fs.readFileSync(path.join(dir, "en.html"), "utf8");
+    const estimateNotes = (fi.match(/Hakuliikenne on arvio, ei mitattu luku/g) ?? []).length;
+    // Without the paid data the report still builds and has no traffic words.
+    for (const f of ["liikenne.json", "sivuliikenne.json", "linkit.json", "answers.json", "kulut.json"]) fs.rmSync(path.join(dir, f));
+    node("analyze.mjs", "--dir", dir, "--today", saved.date);
+    node("report.mjs", "--dir", dir, "--out", path.join(dir, "free.html"));
+    const free = fs.readFileSync(path.join(dir, "free.html"), "utf8");
+    return [...want(JSON.stringify(r) === JSON.stringify(saved), "result.json is reproduced"), ...want(sameReport, "report.html and report.md are reproduced"), ...want(r.topics.filter((t) => t.kind === "missing").length === 7 && r.answers === 48, "seven missing topics, 48 answers"), ...want(!/<script/i.test(fi + en + free), "no scripts in the report"), ...want(estimateNotes >= 3 && /DataForSEOn dataan ja omaan laskukaavaan/.test(fi) && /Liikenne on pelkkä arvio/.test(fi), `the estimate note is on every traffic slide (${estimateNotes})`), ...want(/lang="en"/.test(en) && /Traffic is only an estimate/.test(en) && !/>puuttuu<|käyntiä\/kk|Aihekartta/.test(en) && />missing</.test(en), "English report has no Finnish labels"), ...want(!/käyntiä\/kk|Viittaavat sivustot|id="pages"|id="links"/.test(free) && /id="map"/.test(free), "free report has no traffic or link parts")];
+  });
+
+  await ctx("Content comparison example: made-up companies only, findings match the counts, no ranking words", () => {
+    const brief = readJson(example, "brief.json");
+    const r = readJson(example, "result.json");
+    const obs = JSON.stringify(readJson(example, "havainnot.json"));
+    const all = ["report.html", "report.md", "README.md", "brief.json", "havainnot.json", "aiheet.json", "linkit.json", "answers.json"].map((f) => fs.readFileSync(path.join(example, f), "utf8")).join("\n");
+    const nis = r.topics.find((t) => t.topic === "NIS2");
+    const sum = (re) => r.topics.filter((t) => re.test(t.topic)).reduce((a, t) => a + t.pages.slice(1).reduce((x, y) => x + y, 0), 0);
+    return [...want([brief, ...brief.competitors].every((c) => /\.example$/.test(c.domain)), "every domain ends in .example"), ...want(obs.includes(`yhteensä ${sum(/Microsoft 365|Copilot/)}.`), "the Microsoft 365 and Copilot page count in the findings"), ...want(obs.includes(`Routaverkolla ${nis.pages[3]}.`) && obs.includes(`lähteenä ${nis.ai} vastauksessa`), "the NIS2 numbers in the findings"), ...want(r.sites.every((s) => obs.includes(String(s.new12)) || !["Kuuranta IT Oy", "Routaverkko", "Norrvalo"].includes(s.name)), "the publishing pace numbers in the findings"), ...want(/Kuvitteellinen esimerkki/.test(all), "marked as a made-up example"), ...want(!/\/Users\/|\/private\/|\/home\//.test(all), "no local paths"), ...want(!/\b(paras|parhaat|pahin|pahimmat|huonoin|heikoin|heikko|häviää|jäljessä)\b/i.test(all), "no ranking words")];
+  });
+}
+
+{
   // The fit step is one text shared by every skill: a skill folder can be copied alone, so each has its own copy.
   const skillsDir = path.join(scripts, "..", "..");
   const names = fs.readdirSync(skillsDir).filter((d) => fs.existsSync(path.join(skillsDir, d, "SKILL.md")));

@@ -1,0 +1,1669 @@
+{
+  "kuuranta.example": [
+    {
+      "url": "https://kuuranta.example/",
+      "etv": 124,
+      "keywords": 9
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/pk-yritykselle",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/siirtyma",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/sopimus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/vastuunjako",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/it-ulkoistus/palvelukuvaus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/it-tuki",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/it-tuki/helpdesk",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/it-tuki/lahituki",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/it-tuki/etatuki",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/asiakkaat/asiakastarina-1",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kuuranta.example/asiakkaat/asiakastarina-2",
+      "etv": 16,
+      "keywords": 3
+    }
+  ],
+  "norrvalo.example": [
+    {
+      "url": "https://norrvalo.example/",
+      "etv": 861,
+      "keywords": 215
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/lisenssit-yritykselle",
+      "etv": 290,
+      "keywords": 48
+    },
+    {
+      "url": "https://norrvalo.example/blogi/copilot-kayttoonotto",
+      "etv": 260,
+      "keywords": 43
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus/hinta",
+      "etv": 140,
+      "keywords": 23
+    },
+    {
+      "url": "https://norrvalo.example/nis2/tarkistuslista",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://norrvalo.example/nis2",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://norrvalo.example/nis2/koskeeko-meita",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://norrvalo.example/nis2/vaatimukset",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://norrvalo.example/nis2/riskienhallinta",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://norrvalo.example/nis2/ilmoitusvelvollisuus",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://norrvalo.example/nis2/toimitusketju",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus/pk-yritykselle",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus/siirtyma",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus/sopimus",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus/vastuunjako",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus/palvelukuvaus",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus/usein-kysytyt",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus/toimialat",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-ulkoistus/kasvuyritykselle",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/tietoturvakartoitus",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/tietoturvakartoitus/sisalto",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/tietoturvakartoitus/raportti",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/tietoturvakartoitus/auditointi",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/tietoturvavalvonta",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/tietoturvavalvonta/soc-palvelu",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/tietoturvavalvonta/halytykset",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-tuki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-tuki/helpdesk",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-tuki/lahituki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-tuki/etatuki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-tuki/paivystys",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/it-tuki/vasteajat",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://norrvalo.example/blogi/copilot-lisenssit",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/blogi/copilot-tietosuoja",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/blogi/copilot-koulutus",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/blogi/copilot-kokemukset",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/blogi/copilot-ohjeistus",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/kayttoonotto",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/teams-puhelut",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/sharepoint",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/tietoturva-asetukset",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/business-premium",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/sahkopostin-siirto",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/hallinta",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/koulutus",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/onedrive",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/microsoft-365/usein-kysytyt",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/tietoturvakoulutus/sisalto",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/tietoturvakoulutus/kalasteluharjoitus",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/tietoturvakoulutus/verkkokurssi",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/tietoturvakoulutus/johdolle",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://norrvalo.example/etatyo",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/etatyo/vpn-yritykselle",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/azure/hintalaskuri",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/azure",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/azure/kustannukset",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/azure/virtuaalityopoyta",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/azure/hallinta",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/varmuuskopiointi/microsoft-365",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/varmuuskopiointi/palvelimet",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/varmuuskopiointi/palautustesti",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/laitehallinta/intune",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/laitehallinta/puhelimet",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/palvelut/laitehallinta/kayttoonotto",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/it-tuki/hinnat",
+      "etv": 3,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-1",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-2",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-3",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-4",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-5",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-6",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-7",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-8",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-9",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-10",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-11",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-12",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-13",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://norrvalo.example/asiakkaat/asiakastarina-14",
+      "etv": 1,
+      "keywords": 1
+    }
+  ],
+  "sinikaari.example": [
+    {
+      "url": "https://sinikaari.example/",
+      "etv": 284,
+      "keywords": 71
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/varmuuskopiointi",
+      "etv": 80,
+      "keywords": 13
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/laitehallinta",
+      "etv": 40,
+      "keywords": 7
+    },
+    {
+      "url": "https://sinikaari.example/nis2/tarkistuslista",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://sinikaari.example/nis2",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://sinikaari.example/it-ulkoistus",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-ulkoistus/pk-yritykselle",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-ulkoistus/siirtyma",
+      "etv": 17,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-ulkoistus/sopimus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-ulkoistus/vastuunjako",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-ulkoistus/palvelukuvaus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-ulkoistus/usein-kysytyt",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/tietoturvakartoitus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/tietoturvakartoitus/sisalto",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-tuki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-tuki/helpdesk",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-tuki/lahituki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-tuki/etatuki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-tuki/paivystys",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-tuki/vasteajat",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-tuki/tukipyynto",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/it-tuki/pk-yritykselle",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://sinikaari.example/blogi/copilot-lisenssit",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/blogi/copilot-tietosuoja",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/iso-27001",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/blogi/copilot-koulutus",
+      "etv": 13,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/microsoft-365",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/microsoft-365/kayttoonotto",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/microsoft-365/teams-puhelut",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/microsoft-365/sharepoint",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/tietoturvakoulutus/sisalto",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/tietoturvakoulutus/kalasteluharjoitus",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/tietoturvakoulutus/verkkokurssi",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/microsoft-365/tietoturva-asetukset",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/microsoft-365/business-premium",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/microsoft-365/sahkopostin-siirto",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/microsoft-365/hallinta",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/microsoft-365/koulutus",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://sinikaari.example/etatyo",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/etatyo/vpn-yritykselle",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/etatyo/kotitoimisto",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/azure/hintalaskuri",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/varmuuskopiointi/microsoft-365",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/varmuuskopiointi/palvelimet",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/varmuuskopiointi/palautustesti",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/varmuuskopiointi/3-2-1-saanto",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/azure",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/laitehallinta/intune",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/laitehallinta/puhelimet",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/palvelut/laitehallinta/kayttoonotto",
+      "etv": 5,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/it-ulkoistus/hinta",
+      "etv": 3,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/asiakkaat/asiakastarina-1",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/asiakkaat/asiakastarina-2",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/asiakkaat/asiakastarina-3",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/asiakkaat/asiakastarina-4",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/asiakkaat/asiakastarina-5",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/asiakkaat/asiakastarina-6",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/asiakkaat/asiakastarina-7",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://sinikaari.example/asiakkaat/asiakastarina-8",
+      "etv": 1,
+      "keywords": 1
+    }
+  ],
+  "routaverkko.example": [
+    {
+      "url": "https://routaverkko.example/",
+      "etv": 1192,
+      "keywords": 298
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/mfa",
+      "etv": 420,
+      "keywords": 70
+    },
+    {
+      "url": "https://routaverkko.example/nis2/opas-johdolle",
+      "etv": 380,
+      "keywords": 63
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/zero-trust",
+      "etv": 230,
+      "keywords": 38
+    },
+    {
+      "url": "https://routaverkko.example/palvelut/tietoturvakoulutus",
+      "etv": 120,
+      "keywords": 20
+    },
+    {
+      "url": "https://routaverkko.example/iso-27001/sertifiointi",
+      "etv": 50,
+      "keywords": 8
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/sso",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/edr",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/xdr",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/siem",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/soc",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/mdr",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/vpn",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/phishing",
+      "etv": 23,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2/tarkistuslista",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2/koskeeko-meita",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2/vaatimukset",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2/riskienhallinta",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2/ilmoitusvelvollisuus",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2/toimitusketju",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2/seuraamukset",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2/aikataulu",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/nis2/koulutus-hallitukselle",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/ransomware",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/paatelaite",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/palomuuri",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/dns",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/dhcp",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/vlan",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/sd-wan",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/iam",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/pam",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/dlp",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/byod",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/mdm",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/sla",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/itil",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/cmdb",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/rpo",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/rto",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/saas",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/iaas",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/paas",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/salasananhallinta",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/tietomurto",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/haavoittuvuus",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/paivitystenhallinta",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/lokitus",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/varmenne",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/salaus",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/sanasto/tunnistautuminen",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://routaverkko.example/it-ulkoistus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/it-ulkoistus/pk-yritykselle",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/it-ulkoistus/siirtyma",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/it-ulkoistus/sopimus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/it-ulkoistus/vastuunjako",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvakartoitus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvakartoitus/sisalto",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvakartoitus/raportti",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvakartoitus/auditointi",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvakartoitus/usein-kysytyt",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvakartoitus/toteutus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvavalvonta",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvavalvonta/soc-palvelu",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvavalvonta/halytykset",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvavalvonta/poikkeamat",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvavalvonta/lokienhallinta",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvavalvonta/mdr",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvavalvonta/raportointi",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/it-tuki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/it-tuki/helpdesk",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/it-tuki/lahituki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/tietoturvavalvonta/kayttoonotto",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://routaverkko.example/iso-27001",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://routaverkko.example/iso-27001/vaatimukset",
+      "etv": 13,
+      "keywords": 2
+    },
+    {
+      "url": "https://routaverkko.example/iso-27001/auditointiin-valmistautuminen",
+      "etv": 13,
+      "keywords": 2
+    },
+    {
+      "url": "https://routaverkko.example/palvelut/tietoturvakoulutus/sisalto",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://routaverkko.example/palvelut/tietoturvakoulutus/kalasteluharjoitus",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://routaverkko.example/palvelut/tietoturvakoulutus/verkkokurssi",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://routaverkko.example/palvelut/tietoturvakoulutus/johdolle",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://routaverkko.example/microsoft-365",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://routaverkko.example/microsoft-365/kayttoonotto",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://routaverkko.example/etatyo",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/palvelut/varmuuskopiointi/microsoft-365",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/palvelut/varmuuskopiointi/palvelimet",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/palvelut/laitehallinta/intune",
+      "etv": 5,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/it-ulkoistus/hinta",
+      "etv": 3,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/it-tuki/hinnat",
+      "etv": 3,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/tietoturva/hinnoittelu",
+      "etv": 3,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/asiakkaat/asiakastarina-1",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/asiakkaat/asiakastarina-2",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/asiakkaat/asiakastarina-3",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/asiakkaat/asiakastarina-4",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/asiakkaat/asiakastarina-5",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://routaverkko.example/asiakkaat/asiakastarina-6",
+      "etv": 1,
+      "keywords": 1
+    }
+  ],
+  "havukallio.example": [
+    {
+      "url": "https://havukallio.example/",
+      "etv": 95,
+      "keywords": 24
+    },
+    {
+      "url": "https://havukallio.example/azure/siirto-pilveen",
+      "etv": 60,
+      "keywords": 10
+    },
+    {
+      "url": "https://havukallio.example/nis2/tarkistuslista",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://havukallio.example/nis2",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://havukallio.example/nis2/koskeeko-meita",
+      "etv": 22,
+      "keywords": 4
+    },
+    {
+      "url": "https://havukallio.example/it-ulkoistus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-ulkoistus/pk-yritykselle",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-ulkoistus/siirtyma",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-ulkoistus/sopimus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-ulkoistus/vastuunjako",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-ulkoistus/palvelukuvaus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-ulkoistus/usein-kysytyt",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-ulkoistus/toimialat",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/tietoturvakartoitus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-tuki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-tuki/helpdesk",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-tuki/lahituki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-tuki/etatuki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/it-tuki/paivystys",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/tietoturvavalvonta",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://havukallio.example/blogi/copilot-lisenssit",
+      "etv": 13,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/blogi/copilot-tietosuoja",
+      "etv": 13,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/iso-27001",
+      "etv": 13,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/iso-27001/vaatimukset",
+      "etv": 13,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/microsoft-365",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/microsoft-365/kayttoonotto",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/microsoft-365/teams-puhelut",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/microsoft-365/sharepoint",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/microsoft-365/tietoturva-asetukset",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/microsoft-365/business-premium",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://havukallio.example/etatyo",
+      "etv": 8,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/palvelut/varmuuskopiointi/microsoft-365",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/azure/hintalaskuri",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/azure",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/azure/kustannukset",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/azure/virtuaalityopoyta",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/azure/hallinta",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/palvelut/varmuuskopiointi/palvelimet",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/palvelut/varmuuskopiointi/palautustesti",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/palvelut/varmuuskopiointi/3-2-1-saanto",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-1",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-2",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-3",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-4",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-5",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-6",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-7",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-8",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-9",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-10",
+      "etv": 1,
+      "keywords": 1
+    },
+    {
+      "url": "https://havukallio.example/asiakkaat/asiakastarina-11",
+      "etv": 1,
+      "keywords": 1
+    }
+  ],
+  "kaarnatuki.example": [
+    {
+      "url": "https://kaarnatuki.example/it-ulkoistus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kaarnatuki.example/it-ulkoistus/pk-yritykselle",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kaarnatuki.example/it-ulkoistus/siirtyma",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kaarnatuki.example/it-ulkoistus/sopimus",
+      "etv": 16,
+      "keywords": 3
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki/helpdesk",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki/lahituki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki/etatuki",
+      "etv": 15,
+      "keywords": 3
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki/paivystys",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki/vasteajat",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki/tukipyynto",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki/pk-yritykselle",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki/usein-kysytyt",
+      "etv": 14,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/blogi/copilot-lisenssit",
+      "etv": 13,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/palvelut/tietoturvakoulutus/sisalto",
+      "etv": 10,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/microsoft-365",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/microsoft-365/kayttoonotto",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/microsoft-365/teams-puhelut",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/microsoft-365/sharepoint",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/microsoft-365/tietoturva-asetukset",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/microsoft-365/business-premium",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/microsoft-365/sahkopostin-siirto",
+      "etv": 9,
+      "keywords": 2
+    },
+    {
+      "url": "https://kaarnatuki.example/etatyo",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://kaarnatuki.example/etatyo/vpn-yritykselle",
+      "etv": 7,
+      "keywords": 1
+    },
+    {
+      "url": "https://kaarnatuki.example/palvelut/varmuuskopiointi/microsoft-365",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://kaarnatuki.example/palvelut/varmuuskopiointi/palvelimet",
+      "etv": 6,
+      "keywords": 1
+    },
+    {
+      "url": "https://kaarnatuki.example/palvelut/laitehallinta/intune",
+      "etv": 5,
+      "keywords": 1
+    },
+    {
+      "url": "https://kaarnatuki.example/palvelut/laitehallinta/puhelimet",
+      "etv": 5,
+      "keywords": 1
+    },
+    {
+      "url": "https://kaarnatuki.example/it-ulkoistus/hinta",
+      "etv": 3,
+      "keywords": 1
+    },
+    {
+      "url": "https://kaarnatuki.example/it-tuki/hinnat",
+      "etv": 2,
+      "keywords": 1
+    },
+    {
+      "url": "https://kaarnatuki.example/asiakkaat/asiakastarina-1",
+      "etv": 1,
+      "keywords": 1
+    }
+  ]
+}

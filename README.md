@@ -10,7 +10,7 @@ Yllä on dia yrityskontekstin esimerkkiraportista. Jokainen skilli palauttaa tul
 
 ## Aloita tästä
 
-Skillejä on neljä, ja jokaisen voi ajaa yksinään. Jos tarvitsette vain avainsanatutkimuksen, tehkää vain se.
+Skillejä on viisi, ja jokaisen voi ajaa yksinään. Jos tarvitsette vain avainsanatutkimuksen, tehkää vain se.
 
 Jos aloitatte alusta, tehkää ensin [yrityskonteksti](#brändi-kohderyhmä-ja-yrityskonteksti). Se on ilmainen eikä tarvitse rajapinta-avaimia tai maksullista dataa. Agentti lukee verkkosivunne ja tekee ensimmäisen luonnoksen muutamassa minuutissa. Sen jälkeen muut skillit tietävät, mitä myytte ja kenelle, eivätkä kysy samoja asioita uudelleen.
 
@@ -20,6 +20,7 @@ Jos aloitatte alusta, tehkää ensin [yrityskonteksti](#brändi-kohderyhmä-ja-y
 | 2 | [Avainsanatutkimus](#avainsanatutkimus) | hakudatan lähde: oma SEO-työkalunne, CSV-vienti tai DataForSEO |
 | 3 | [Tekoälynäkyvyys](#tekoälynäkyvyys) | tekoälyn vastausten lähde, esimerkiksi DataForSEO (noin 0,004 dollaria vastaukselta) |
 | 4 | [Kilpailijakartoitus](#kilpailijakartoitus) | DataForSEO hakutuloksiin, tekoälyn vastauksiin ja Google-mainoksiin (noin 0,20 dollaria kartoitukselta), Meta- ja LinkedIn-mainoksiin oma yhteys: alustojen omat rajapinnat tai maksullinen datapalvelu |
+| 5 | [Sisältövertailu](#sisältövertailu) | kilpailijoiden verkko-osoitteet. DataForSEO on vapaaehtoinen: liikennearvio ja linkit maksavat alle dollarin kartoitukselta |
 
 Jokainen skilli katsoo aluksi, millainen yritys teillä on, ja sovittaa työn siihen: [sovitus omaan tilanteeseen](#sovitus-omaan-tilanteeseen).
 
@@ -294,6 +295,69 @@ Agentti ehdottaa hakusanat ja kysymykset, kertoo hinnan, hakee tulokset ja näyt
 - Raportti päättyy kysymyksiin, jotka omistaja päättää. Se, mitä tuloksella tehdään, on oma työnsä.
 - Tulos on yhden päivän tilannekuva. Saman kartoituksen voi ajaa myöhemmin uudelleen samoilla hakusanoilla ja kysymyksillä.
 
+## Sisältövertailu
+
+Skilli selvittää, mistä aiheista kilpailijoilla on sivuja ja teillä ei. Agentti lukee oman sivustonne ja nimeämienne kilpailijoiden sivukartat (`sitemap.xml`), jakaa sivut aiheisiin ja vertaa. Halutessanne se hakee lisäksi arvion kunkin sivuston hakuliikenteestä, viittaavien sivustojen määrän ja sen, mitä sivuja tekoäly käyttää lähteenä.
+
+Raportissa on:
+
+- tilannekuva: sivujen määrä, 12 kuukauden aikana julkaistut tai päivitetyt sivut, arvio hakuliikenteestä ja viittaavat sivustot, yksi rivi sivustoa kohden
+- aihekartta: montako sivua kullakin on mistäkin aiheesta
+- selkeimmät aukot: aiheet, joista teillä ei ole sivua ja vähintään kahdella kilpailijalla on, sekä aiheet, joista teillä on selvästi vähemmän
+- kilpailijoiden sivut, jotka tuovat arviolta eniten hakuliikennettä
+- sivut, joihin muut sivustot linkittävät
+- aiheet, joista sivuja on vain teillä tai vain yhdellä kilpailijalla
+- asiat, jotka omistaja päättää, kysymyksinä
+- menetelmä: mitä luettiin, miten liikennearvio lasketaan, mitä haku maksoi ja mitä kartoitus ei kerro
+
+Alla on kaksi diaa esimerkkiraportista, koko esimerkki on kansiossa [examples/sisaltovertailu](examples/sisaltovertailu/).
+
+[![Esimerkkiraportin aihekartta: aiheen sivujen määrä jokaisella sivustolla](examples/sisaltovertailu/kuvat/dia-04.png)](examples/sisaltovertailu/)
+
+[![Esimerkkiraportin aukot: aiheet, joista kilpailijoilla on selvästi enemmän sisältöä](examples/sisaltovertailu/kuvat/dia-05.png)](examples/sisaltovertailu/)
+
+Esimerkin yritykset, sivut ja luvut ovat keksittyjä: kuvitteellinen esimerkki.
+
+### Liikenne on arvio
+
+Hakuliikenne on raportissa arvio, ei mitattu luku. Se perustuu DataForSEOn dataan ja skillin omaan laskukaavaan. DataForSEO laskee jokaiselle sivulle: sija Googlessa × hakusanan kuukausihaut × sijan keskimääräinen klikkausosuus. Skilli näyttää luvun haarukkana puolesta kaksinkertaiseen, esimerkiksi 200–750 käyntiä kuukaudessa, ja sanoo jokaisella dialla, että kyse on arviosta. Oikean luvun näkee vain sivuston oma analytiikka. Kaava on yhdessä paikassa tiedostossa `scripts/core.mjs`, ja sen saa muuttaa.
+
+### Datalähteet
+
+| Mitä | Lähde | Mitä tarvitaan | Hinta |
+| --- | --- | --- | --- |
+| Sivustojen sivut | sivustojen omat sivukartat | ei mitään | ilmainen |
+| Arvio hakuliikenteestä sivustoittain ja sivuittain | DataForSEO Labs | rajapinnan tunnukset ympäristömuuttujissa tai MCP | noin 0,01 dollaria koko listalta ja noin 0,02 dollaria sivustolta sivukohtaisiin lukuihin |
+| Viittaavat sivustot | DataForSEO Backlinks tai vienti omasta työkalustanne (Ahrefs, Semrush, Moz) | samat tunnukset tai vientitiedosto | noin 0,02 dollaria haulta ja 0,04 dollaria tuhannelta sivulta |
+| Tekoälyn vastaukset | DataForSEO, tai valmiit vastaukset tekoälynäkyvyys- tai kilpailijakartoitus-skillistä | samat tunnukset tai aiempi työkansio | noin 0,004 dollaria vastaukselta (Perplexity noin 0,007) |
+
+Tavallinen kartoitus viidellä kilpailijalla maksaa alle dollarin. Agentti kertoo hinnan ennen hakua ja toteutuneen hinnan sen jälkeen.
+
+Ilman DataForSEOa skilli toimii silti: aihekartta ja aukot syntyvät pelkistä sivukartoista, ja raportista jäävät pois liikenne ja linkit.
+
+Mitä on testattu: sivukarttojen lukija on ajettu oikeilla julkisilla sivustoilla marraskuussa 2026. Liikennearvio sivustoittain ja sivuittain sekä viittaavat sivustot on haettu oikealla datalla marraskuussa 2026 sekä DataForSEOn MCP-yhteyden kautta että skillin omalla hakuskriptillä rajapinnan tunnuksilla. Koko kartoitus on ajettu alusta loppuun viidellä oikealla sivustolla: hinta-arvio oli 0,31 dollaria ja toteutunut hinta 0,28 dollaria. Myös tekoälyn vastaukset on haettu skillin omalla skriptillä oikealla datalla ChatGPT:stä ja Geministä marraskuussa 2026.
+
+### Käyttö
+
+```
+Tee sisältövertailu yritykselle Esimerkki Oy, esimerkki.fi. Kilpailijat: kilpailija1.fi, kilpailija2.fi, kilpailija3.fi.
+```
+
+Tai kutsukaa suoraan: `/rjdigital:sisaltovertailu`. Asennus on sama kuin yllä, kansio on `skills/sisaltovertailu`.
+
+Jos kilpailijalla on monta maata samassa verkkotunnuksessa, antakaa osoite kansion tarkkuudella, esimerkiksi `kilpailija.com/fi-fi`.
+
+Agentti lukee sivukartat, ehdottaa aiheet ja näyttää ne teille ennen laskentaa. Maksulliset haut se tekee vasta, kun olette hyväksyneet hinnan. Tulos tallentuu kansioon `sisaltovertailu/<yritys>/`.
+
+### Hyvä tietää
+
+- Vain julkista tietoa: sivukartat, sivujen otsikot ja DataForSEOn data. Ei kirjautumista mihinkään. Jos sivusto estää lukemisen, se jää pois ja raportti sanoo sen.
+- Aukko on aihe, josta teillä ei ole sivua ja vähintään kahdella kilpailijalla on. Yhden kilpailijan aihe näytetään erikseen, ei aukkona.
+- Sivua, joka ei ole sivukartassa, ei lasketa. Sivun olemassaolo ei kerro, onko se hyvä.
+- Raportti ei pane yrityksiä paremmuusjärjestykseen eikä sano, kannattaako aukko täyttää. Aihe voi puuttua, koska ette myy sitä.
+- Raportti päättyy kysymyksiin, jotka omistaja päättää.
+- Tulos on yhden päivän tilannekuva. Saman kartoituksen voi ajaa myöhemmin uudelleen samoilla aiheilla.
+
 ## Sovitus omaan tilanteeseen
 
 Skillit on tehty suomalaisille palveluyrityksille. Palveluyritykset ovat silti keskenään erilaisia: yhden paikkakunnan asentaja, ketju, jolla on kaksikymmentä toimipistettä, B2B-yritys, jonka kauppa syntyy kuukausien päästä, tai toimisto, joka tekee työn asiakkailleen.
@@ -318,7 +382,7 @@ Lue RJ Digitalin skillit ja kerro, miten sovittaisit ne meidän yrityksellemme.
 
 Kaikki työkalut ja raportit saa muuttaa oman brändin näköisiksi: oma teema, omat fontit ja omat värit. Jokaisessa skillissä ilme on yhdessä tiedostossa, `brand.json` (esimerkiksi `skills/avainsanatutkimus/brand.json`): nimi, logo, fontti ja värit. Työkansioon kopioitu `brand.json` ohittaa skillin oman, joten eri asiakkaille voi tehdä eri ilmeen. Pyytäkää agenttia vaihtamaan ilme, vaikka antamalla verkkosivunne osoite, niin se tekee sen puolestanne. Jos olette tehneet yrityskontekstin, muut skillit ottavat ilmeen sen `brand.json`-tiedostosta.
 
-Tekoälynäkyvyyden ja kilpailijakartoituksen raportit näyttävät yritysten, lähdesivustojen ja tekoälyjen kuvakkeet. Ne haetaan Googlen kuvakepalvelusta, kun raportti avataan. Kuvakkeet saa pois asetuksella `"icons": false`.
+Tekoälynäkyvyyden, kilpailijakartoituksen ja sisältövertailun raportit näyttävät yritysten, lähdesivustojen ja tekoälyjen kuvakkeet. Ne haetaan Googlen kuvakepalvelusta, kun raportti avataan. Kuvakkeet saa pois asetuksella `"icons": false`.
 
 ## Tekijä
 

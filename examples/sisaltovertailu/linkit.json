@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-30",
+  "source": "DataForSEO Backlinks, referring domains",
+  "domains": {
+    "kuuranta.example": 84,
+    "norrvalo.example": 412,
+    "sinikaari.example": 190,
+    "routaverkko.example": 530,
+    "havukallio.example": 143,
+    "kaarnatuki.example": 37
+  },
+  "pages": {
+    "https://routaverkko.example/sanasto/mfa": 6,
+    "https://routaverkko.example/nis2/opas-johdolle": 41,
+    "https://norrvalo.example/microsoft-365/lisenssit-yritykselle": 12,
+    "https://norrvalo.example/blogi/copilot-kayttoonotto": 9,
+    "https://routaverkko.example/sanasto/zero-trust": 4,
+    "https://norrvalo.example/it-ulkoistus/hinta": 7,
+    "https://routaverkko.example/palvelut/tietoturvakoulutus": 3,
+    "https://sinikaari.example/palvelut/varmuuskopiointi": 2,
+    "https://norrvalo.example/tutkimus/pk-yritysten-tietoturva-2026": 36,
+    "https://routaverkko.example/nis2/tarkistuslista": 22,
+    "https://havukallio.example/azure/hintalaskuri": 17,
+    "https://kuuranta.example/": 59,
+    "https://norrvalo.example/": 288,
+    "https://sinikaari.example/": 133,
+    "https://routaverkko.example/": 371,
+    "https://havukallio.example/": 100,
+    "https://kaarnatuki.example/": 26
+  }
+}

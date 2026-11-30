@@ -1,0 +1,24 @@
+{
+  "topics": [
+    { "topic": "Hinnat ja hinnoittelu", "match": ["re:/(hinta|hinnat|hinnoittelu|hinnasto)( |$)"] },
+    { "topic": "Sanasto", "match": ["/sanasto/"] },
+    { "topic": "NIS2", "match": ["nis2"] },
+    { "topic": "ISO 27001", "match": ["iso-27001", "iso 27001"] },
+    { "topic": "Tekoäly yrityksessä (Copilot)", "match": ["copilot", "tekoaly"] },
+    { "topic": "Microsoft 365 yrityksille", "match": ["microsoft-365", "m365"] },
+    { "topic": "Tietoturvakoulutus henkilöstölle", "match": ["tietoturvakoulutus"] },
+    { "topic": "Tietoturvavalvonta (SOC)", "match": ["tietoturvavalvonta", "soc-palvelu"] },
+    { "topic": "Tietoturvakartoitus", "match": ["tietoturvakartoitus"] },
+    { "topic": "Varmuuskopiointi ja palautus", "match": ["varmuuskopio"] },
+    { "topic": "Pilvisiirto (Azure)", "match": ["/azure"] },
+    { "topic": "Laitehallinta (Intune)", "match": ["laitehallinta", "intune"] },
+    { "topic": "Etätyö ja VPN", "match": ["/etatyo"] },
+    { "topic": "Asiakastarinat", "match": ["/asiakkaat/", "/referenssit/"] },
+    { "topic": "IT ja tietoturva samalla sopimuksella", "match": ["samalla-sopimuksella"] },
+    { "topic": "Talousjohtajan IT-opas", "match": ["talousjohtajan-it-opas"] },
+    { "topic": "IT-tuki yrityksille", "match": ["/it-tuki"] },
+    { "topic": "IT-ulkoistus", "match": ["/it-ulkoistus"] }
+  ],
+  "exclude": ["/tietosuoja"],
+  "other": ["/yritys", "/yhteystiedot", "/rekry", "/uutiset/", "/blogi/", "/tutkimus/"]
+}

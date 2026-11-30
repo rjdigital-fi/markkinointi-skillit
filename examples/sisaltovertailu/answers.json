@@ -1,0 +1,718 @@
+[
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-ulkoistus",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/tietoturvavalvonta/soc-palvelu",
+        "title": ""
+      }
+    ],
+    "question": "Mikä IT-kumppani sopii 50 hengen yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-ulkoistus/hinta",
+        "title": "Mitä IT-ulkoistus maksaa"
+      }
+    ],
+    "question": "Mikä IT-kumppani sopii 50 hengen yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/blogi/copilot-lisenssit",
+        "title": ""
+      }
+    ],
+    "question": "Mikä IT-kumppani sopii 50 hengen yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [],
+    "question": "Mikä IT-kumppani sopii 50 hengen yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://routaverkko.example/nis2/opas-johdolle",
+        "title": "NIS2 johdolle: mitä direktiivi vaatii ja keneltä"
+      }
+    ],
+    "question": "Mitä NIS2 vaatii pk-yritykseltä?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-ulkoistus/pk-yritykselle",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/tietoturvavalvonta/halytykset",
+        "title": ""
+      }
+    ],
+    "question": "Mitä NIS2 vaatii pk-yritykseltä?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://sinikaari.example/it-ulkoistus/hinta",
+        "title": "Mitä IT-ulkoistus maksaa"
+      }
+    ],
+    "question": "Mitä NIS2 vaatii pk-yritykseltä?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-tuki",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/blogi/copilot-tietosuoja",
+        "title": ""
+      }
+    ],
+    "question": "Mitä NIS2 vaatii pk-yritykseltä?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/microsoft-365/lisenssit-yritykselle",
+        "title": "Microsoft 365 -lisenssit yritykselle: mikä riittää kenelle"
+      }
+    ],
+    "question": "Paljonko IT-ulkoistus maksaa?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/nis2/tarkistuslista",
+        "title": "NIS2-tarkistuslista (PDF)"
+      },
+      {
+        "url": "https://routaverkko.example/sanasto/mfa",
+        "title": "Mikä on MFA?"
+      }
+    ],
+    "question": "Paljonko IT-ulkoistus maksaa?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-ulkoistus/siirtyma",
+        "title": ""
+      }
+    ],
+    "question": "Paljonko IT-ulkoistus maksaa?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://routaverkko.example/it-ulkoistus/hinta",
+        "title": "Mitä IT-ulkoistus maksaa"
+      }
+    ],
+    "question": "Paljonko IT-ulkoistus maksaa?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-tuki/helpdesk",
+        "title": ""
+      }
+    ],
+    "question": "Miten Copilot otetaan käyttöön turvallisesti?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/microsoft-365",
+        "title": ""
+      }
+    ],
+    "question": "Miten Copilot otetaan käyttöön turvallisesti?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/asiakkaat/asiakastarina-1",
+        "title": ""
+      },
+      {
+        "url": "https://sinikaari.example/nis2/tarkistuslista",
+        "title": "NIS2-tarkistuslista (PDF)"
+      },
+      {
+        "url": "https://routaverkko.example/sanasto/zero-trust",
+        "title": "Mikä on Zero Trust?"
+      }
+    ],
+    "question": "Miten Copilot otetaan käyttöön turvallisesti?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-ulkoistus",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/blogi/copilot-kayttoonotto",
+        "title": "Copilotin käyttöönotto: tietoturva ensin"
+      }
+    ],
+    "question": "Miten Copilot otetaan käyttöön turvallisesti?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-ulkoistus/hinta",
+        "title": "Mitä IT-ulkoistus maksaa"
+      }
+    ],
+    "question": "Mikä Microsoft 365 -lisenssi riittää yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-tuki/lahituki",
+        "title": ""
+      }
+    ],
+    "question": "Mikä Microsoft 365 -lisenssi riittää yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/microsoft-365/kayttoonotto",
+        "title": ""
+      }
+    ],
+    "question": "Mikä Microsoft 365 -lisenssi riittää yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://routaverkko.example/nis2/opas-johdolle",
+        "title": "NIS2 johdolle: mitä direktiivi vaatii ja keneltä"
+      }
+    ],
+    "question": "Mikä Microsoft 365 -lisenssi riittää yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-ulkoistus/pk-yritykselle",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/blogi/copilot-lisenssit",
+        "title": ""
+      }
+    ],
+    "question": "Kuka tekee tietoturvakartoituksen pk-yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/tietoturvakartoitus",
+        "title": ""
+      }
+    ],
+    "question": "Kuka tekee tietoturvakartoituksen pk-yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-tuki",
+        "title": ""
+      },
+      {
+        "url": "https://routaverkko.example/palvelut/tietoturvakoulutus",
+        "title": "Tietoturvakoulutus henkilöstölle"
+      }
+    ],
+    "question": "Kuka tekee tietoturvakartoituksen pk-yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/microsoft-365/lisenssit-yritykselle",
+        "title": "Microsoft 365 -lisenssit yritykselle: mikä riittää kenelle"
+      }
+    ],
+    "question": "Kuka tekee tietoturvakartoituksen pk-yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/nis2/tarkistuslista",
+        "title": "NIS2-tarkistuslista (PDF)"
+      }
+    ],
+    "question": "Mitä SOC-palvelu maksaa?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-ulkoistus/siirtyma",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/blogi/copilot-tietosuoja",
+        "title": ""
+      }
+    ],
+    "question": "Mitä SOC-palvelu maksaa?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/tietoturvakartoitus/sisalto",
+        "title": ""
+      }
+    ],
+    "question": "Mitä SOC-palvelu maksaa?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-tuki/helpdesk",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/palvelut/tietoturvakoulutus/sisalto",
+        "title": ""
+      }
+    ],
+    "question": "Mitä SOC-palvelu maksaa?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/tietoturvavalvonta",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/microsoft-365",
+        "title": ""
+      }
+    ],
+    "question": "Miten yrityksen varmuuskopiointi kannattaa järjestää?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://sinikaari.example/nis2/tarkistuslista",
+        "title": "NIS2-tarkistuslista (PDF)"
+      },
+      {
+        "url": "https://sinikaari.example/palvelut/varmuuskopiointi",
+        "title": "Varmuuskopiointi yritykselle"
+      }
+    ],
+    "question": "Miten yrityksen varmuuskopiointi kannattaa järjestää?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/it-ulkoistus",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/blogi/copilot-kayttoonotto",
+        "title": "Copilotin käyttöönotto: tietoturva ensin"
+      }
+    ],
+    "question": "Miten yrityksen varmuuskopiointi kannattaa järjestää?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/tietoturvakartoitus/raportti",
+        "title": ""
+      }
+    ],
+    "question": "Miten yrityksen varmuuskopiointi kannattaa järjestää?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/palvelut/tietoturvakoulutus/kalasteluharjoitus",
+        "title": ""
+      }
+    ],
+    "question": "Mikä on MFA ja tarvitaanko sitä?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/tietoturvavalvonta/soc-palvelu",
+        "title": ""
+      },
+      {
+        "url": "https://norrvalo.example/microsoft-365/kayttoonotto",
+        "title": ""
+      }
+    ],
+    "question": "Mikä on MFA ja tarvitaanko sitä?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://routaverkko.example/nis2/opas-johdolle",
+        "title": "NIS2 johdolle: mitä direktiivi vaatii ja keneltä"
+      },
+      {
+        "url": "https://norrvalo.example/palvelut/varmuuskopiointi/microsoft-365",
+        "title": ""
+      }
+    ],
+    "question": "Mikä on MFA ja tarvitaanko sitä?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/blogi/copilot-lisenssit",
+        "title": ""
+      }
+    ],
+    "question": "Mikä on MFA ja tarvitaanko sitä?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/tietoturvakartoitus",
+        "title": ""
+      }
+    ],
+    "question": "Kuka kouluttaa henkilöstön tietoturvaan?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [],
+    "question": "Kuka kouluttaa henkilöstön tietoturvaan?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/tietoturvavalvonta/halytykset",
+        "title": ""
+      }
+    ],
+    "question": "Kuka kouluttaa henkilöstön tietoturvaan?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/nis2/tarkistuslista",
+        "title": "NIS2-tarkistuslista (PDF)"
+      }
+    ],
+    "question": "Kuka kouluttaa henkilöstön tietoturvaan?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/blogi/copilot-tietosuoja",
+        "title": ""
+      }
+    ],
+    "question": "Miten IT-tuki kannattaa hankkia yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [],
+    "question": "Miten IT-tuki kannattaa hankkia yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/nis2/tarkistuslista",
+        "title": "NIS2-tarkistuslista (PDF)"
+      }
+    ],
+    "question": "Miten IT-tuki kannattaa hankkia yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/tietoturvavalvonta",
+        "title": ""
+      }
+    ],
+    "question": "Miten IT-tuki kannattaa hankkia yritykselle?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "chatgpt",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://sinikaari.example/nis2/tarkistuslista",
+        "title": "NIS2-tarkistuslista (PDF)"
+      }
+    ],
+    "question": "Mitä IT-kumppanin vaihtaminen vaatii?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "gemini",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://norrvalo.example/blogi/copilot-kayttoonotto",
+        "title": "Copilotin käyttöönotto: tietoturva ensin"
+      }
+    ],
+    "question": "Mitä IT-kumppanin vaihtaminen vaatii?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "aimode",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [],
+    "question": "Mitä IT-kumppanin vaihtaminen vaatii?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  },
+  {
+    "engine": "perplexity",
+    "text": "Kuvitteellinen vastaus. Esimerkissä on tallessa vain vastauksen lähteet.",
+    "sources": [
+      {
+        "url": "https://sinikaari.example/nis2/tarkistuslista",
+        "title": "NIS2-tarkistuslista (PDF)"
+      }
+    ],
+    "question": "Mitä IT-kumppanin vaihtaminen vaatii?",
+    "run": 1,
+    "date": "2026-11-30",
+    "source": "DataForSEO"
+  }
+]
