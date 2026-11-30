@@ -1,0 +1,62 @@
+{
+  "domain": "havukallio.example",
+  "name": "Havukallio Data",
+  "read": "2026-11-26",
+  "home": {
+    "h1": "IT kiinteään kuukausihintaan. Hinnat näkyvät tällä sivulla.",
+    "sub": "",
+    "cta": "Laske hintanne"
+  },
+  "audience": {
+    "text": "10–150 hengen yritykset",
+    "url": "https://havukallio.example/"
+  },
+  "services": {
+    "ulkoistus": {
+      "level": "page"
+    },
+    "soc": {
+      "level": "mentioned"
+    },
+    "m365": {
+      "level": "page"
+    }
+  },
+  "prices": [
+    {
+      "service": "ulkoistus",
+      "what": "IT-ulkoistus, kolme pakettia",
+      "price": "69 / 99 / 139 €/käyttäjä/kk",
+      "quote": "Perus 69 €, Laaja 99 €, Täysi 139 € käyttäjältä kuukaudessa",
+      "url": "https://havukallio.example/hinnasto"
+    },
+    {
+      "service": "m365",
+      "what": "Microsoft 365 -ylläpito",
+      "price": "12 €/käyttäjä/kk",
+      "quote": "Microsoft 365 -ylläpito 12 €/käyttäjä/kk",
+      "url": "https://havukallio.example/hinnasto"
+    }
+  ],
+  "proof": {
+    "cases": 5,
+    "cases_with_numbers": 0,
+    "badges": [],
+    "numbers": [
+      {
+        "claim": "22 työntekijää"
+      }
+    ]
+  },
+  "pages_read": [
+    "https://havukallio.example/",
+    "https://havukallio.example/it-ulkoistus",
+    "https://havukallio.example/microsoft-365-yrityksille",
+    "https://havukallio.example/hinnasto",
+    "https://havukallio.example/hintalaskuri",
+    "https://havukallio.example/asiakkaat",
+    "https://havukallio.example/yritys",
+    "https://havukallio.example/tietoturva",
+    "https://havukallio.example/yhteys"
+  ]
+}

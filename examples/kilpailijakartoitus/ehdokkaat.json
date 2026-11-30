@@ -1,0 +1,1149 @@
+{
+  "company": "Kuuranta IT Oy",
+  "date": "2026-11-26",
+  "note": "Ordered by how often each company is seen in the checked searches and answers. Not a ranking of quality.",
+  "keywords": 23,
+  "answers": 36,
+  "candidates": [
+    {
+      "name": "Norrvalo",
+      "domain": "norrvalo.example",
+      "google": 15,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 1
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 1
+        },
+        {
+          "keyword": "it-ulkoistus pk-yritys",
+          "rank": 2
+        },
+        {
+          "keyword": "it-tuki yrityksille",
+          "rank": 2
+        },
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 3
+        },
+        {
+          "keyword": "soc-palvelu",
+          "rank": 4
+        },
+        {
+          "keyword": "tietoturvan nykytilakartoitus",
+          "rank": 5
+        },
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 5
+        },
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 6
+        },
+        {
+          "keyword": "it ulkoistus",
+          "rank": 7
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 9
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 9
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 9
+        },
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 10
+        },
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 10
+        }
+      ],
+      "ai": 22,
+      "engines": {
+        "chatgpt": 9,
+        "gemini": 6,
+        "aimode": 7
+      },
+      "seen": "both",
+      "score": 1.2632850241545894
+    },
+    {
+      "name": "Routaverkko",
+      "domain": "routaverkko.example",
+      "google": 10,
+      "best": 2,
+      "keywords": [
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 2
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 5
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 5
+        },
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 6
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 8
+        },
+        {
+          "keyword": "tietoturvakartoitus",
+          "rank": 9
+        },
+        {
+          "keyword": "tietoturva-auditointi",
+          "rank": 10
+        },
+        {
+          "keyword": "soc-palvelu",
+          "rank": 10
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 10
+        },
+        {
+          "keyword": "it-ulkoistus hinta",
+          "rank": 10
+        }
+      ],
+      "ai": 16,
+      "engines": {
+        "chatgpt": 6,
+        "gemini": 6,
+        "aimode": 4
+      },
+      "seen": "both",
+      "score": 0.8792270531400965
+    },
+    {
+      "name": "Sinikaari IT",
+      "domain": "sinikaari.example",
+      "google": 8,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 1
+        },
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 2
+        },
+        {
+          "keyword": "it-tuki hinta",
+          "rank": 3
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 6
+        },
+        {
+          "keyword": "it-tuki yrityksille",
+          "rank": 7
+        },
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 8
+        },
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 10
+        },
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 10
+        }
+      ],
+      "ai": 11,
+      "engines": {
+        "gemini": 5,
+        "aimode": 4,
+        "chatgpt": 2
+      },
+      "seen": "both",
+      "score": 0.6533816425120773
+    },
+    {
+      "name": "Havukallio Data",
+      "domain": "havukallio.example",
+      "google": 10,
+      "best": 3,
+      "keywords": [
+        {
+          "keyword": "it-ulkoistus hinta",
+          "rank": 3
+        },
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 4
+        },
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 5
+        },
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 7
+        },
+        {
+          "keyword": "it ulkoistus",
+          "rank": 8
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 8
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 9
+        },
+        {
+          "keyword": "it-tuki hinta",
+          "rank": 9
+        },
+        {
+          "keyword": "it-ulkoistus pk-yritys",
+          "rank": 10
+        },
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 10
+        }
+      ],
+      "ai": 7,
+      "engines": {
+        "aimode": 3,
+        "chatgpt": 2,
+        "gemini": 2
+      },
+      "seen": "both",
+      "score": 0.6292270531400966
+    },
+    {
+      "name": "Lumipolku IT",
+      "domain": "lumipolku.example",
+      "google": 8,
+      "best": 2,
+      "keywords": [
+        {
+          "keyword": "it ulkoistus",
+          "rank": 2
+        },
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 3
+        },
+        {
+          "keyword": "it-tuki yrityksille",
+          "rank": 4
+        },
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 4
+        },
+        {
+          "keyword": "it-ulkoistus hinta",
+          "rank": 6
+        },
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 7
+        },
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 8
+        },
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 9
+        }
+      ],
+      "ai": 3,
+      "engines": {
+        "chatgpt": 2,
+        "gemini": 1
+      },
+      "seen": "both",
+      "score": 0.43115942028985504
+    },
+    {
+      "name": "Teräsvirta Systems",
+      "domain": "terasvirta.example",
+      "google": 7,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "tietoturvakartoitus",
+          "rank": 1
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 1
+        },
+        {
+          "keyword": "soc-palvelu",
+          "rank": 2
+        },
+        {
+          "keyword": "it-ulkoistus pk-yritys",
+          "rank": 3
+        },
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 4
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 7
+        },
+        {
+          "keyword": "tietoturvan nykytilakartoitus",
+          "rank": 10
+        }
+      ],
+      "ai": 3,
+      "engines": {
+        "chatgpt": 2,
+        "aimode": 1
+      },
+      "seen": "both",
+      "score": 0.38768115942028986
+    },
+    {
+      "name": "Kaarnatuki",
+      "domain": "kaarnatuki.example",
+      "google": 6,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 1
+        },
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 2
+        },
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 4
+        },
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 5
+        },
+        {
+          "keyword": "it-tuki hinta",
+          "rank": 6
+        },
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 8
+        }
+      ],
+      "ai": 3,
+      "engines": {
+        "aimode": 1,
+        "chatgpt": 2
+      },
+      "seen": "both",
+      "score": 0.3442028985507246
+    },
+    {
+      "name": "Hallanreuna",
+      "domain": "hallanreuna.example",
+      "google": 5,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 1
+        },
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 5
+        },
+        {
+          "keyword": "it ulkoistus",
+          "rank": 6
+        },
+        {
+          "keyword": "tietoturva-auditointi",
+          "rank": 6
+        },
+        {
+          "keyword": "it-tuki hinta",
+          "rank": 10
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.21739130434782608
+    },
+    {
+      "name": "Verkkoneuvos",
+      "domain": "verkkoneuvos.example",
+      "google": 5,
+      "best": 4,
+      "keywords": [
+        {
+          "keyword": "tietoturvan nykytilakartoitus",
+          "rank": 4
+        },
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 5
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 6
+        },
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 9
+        },
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 10
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.21739130434782608
+    },
+    {
+      "name": "Pilvikaari",
+      "domain": "pilvikaari.example",
+      "google": 3,
+      "best": 4,
+      "keywords": [
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 4
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 8
+        },
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 9
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.13043478260869565
+    }
+  ],
+  "more": [],
+  "otherSites": [
+    {
+      "name": "tukipiste.example",
+      "domain": "tukipiste.example",
+      "google": 18,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "it-tuki hinta",
+          "rank": 1
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 2
+        },
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 2
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 2
+        },
+        {
+          "keyword": "tietoturva-auditointi",
+          "rank": 3
+        },
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 4
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 4
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 4
+        },
+        {
+          "keyword": "it ulkoistus",
+          "rank": 5
+        },
+        {
+          "keyword": "it-tuki yrityksille",
+          "rank": 6
+        },
+        {
+          "keyword": "tietoturvan nykytilakartoitus",
+          "rank": 6
+        },
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 6
+        },
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 6
+        },
+        {
+          "keyword": "tietoturvakartoitus",
+          "rank": 7
+        },
+        {
+          "keyword": "soc-palvelu",
+          "rank": 7
+        },
+        {
+          "keyword": "it-ulkoistus pk-yritys",
+          "rank": 8
+        },
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 8
+        },
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 9
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.782608695652174
+    },
+    {
+      "name": "verkkolehti.example",
+      "domain": "verkkolehti.example",
+      "google": 18,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "it-tuki yrityksille",
+          "rank": 1
+        },
+        {
+          "keyword": "tietoturvan nykytilakartoitus",
+          "rank": 1
+        },
+        {
+          "keyword": "it-ulkoistus hinta",
+          "rank": 1
+        },
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 2
+        },
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 2
+        },
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 3
+        },
+        {
+          "keyword": "it-ulkoistus pk-yritys",
+          "rank": 4
+        },
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 4
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 4
+        },
+        {
+          "keyword": "tietoturva-auditointi",
+          "rank": 5
+        },
+        {
+          "keyword": "soc-palvelu",
+          "rank": 6
+        },
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 7
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 7
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 7
+        },
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 7
+        },
+        {
+          "keyword": "it-tuki hinta",
+          "rank": 8
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 9
+        },
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 10
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.782608695652174
+    },
+    {
+      "name": "it-vertailu.example",
+      "domain": "it-vertailu.example",
+      "google": 17,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "it-ulkoistus pk-yritys",
+          "rank": 1
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 2
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 2
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 4
+        },
+        {
+          "keyword": "it-tuki hinta",
+          "rank": 5
+        },
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 6
+        },
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 6
+        },
+        {
+          "keyword": "tietoturvakartoitus",
+          "rank": 6
+        },
+        {
+          "keyword": "tietoturvan nykytilakartoitus",
+          "rank": 7
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 7
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 7
+        },
+        {
+          "keyword": "it-tuki yrityksille",
+          "rank": 8
+        },
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 8
+        },
+        {
+          "keyword": "soc-palvelu",
+          "rank": 8
+        },
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 8
+        },
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 9
+        },
+        {
+          "keyword": "it-ulkoistus hinta",
+          "rank": 9
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.7391304347826086
+    },
+    {
+      "name": "konesali.example",
+      "domain": "konesali.example",
+      "google": 17,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 1
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 2
+        },
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 2
+        },
+        {
+          "keyword": "it-ulkoistus hinta",
+          "rank": 2
+        },
+        {
+          "keyword": "soc-palvelu",
+          "rank": 3
+        },
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 5
+        },
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 5
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 5
+        },
+        {
+          "keyword": "it-ulkoistus pk-yritys",
+          "rank": 6
+        },
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 6
+        },
+        {
+          "keyword": "tietoturvakartoitus",
+          "rank": 8
+        },
+        {
+          "keyword": "tietoturva-auditointi",
+          "rank": 8
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 8
+        },
+        {
+          "keyword": "it ulkoistus",
+          "rank": 9
+        },
+        {
+          "keyword": "tietoturvan nykytilakartoitus",
+          "rank": 9
+        },
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 9
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 10
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.7391304347826086
+    },
+    {
+      "name": "pilvineuvonta.example",
+      "domain": "pilvineuvonta.example",
+      "google": 17,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 1
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 1
+        },
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 1
+        },
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 2
+        },
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 3
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 3
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 3
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 3
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 3
+        },
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 3
+        },
+        {
+          "keyword": "tietoturvakartoitus",
+          "rank": 4
+        },
+        {
+          "keyword": "tietoturva-auditointi",
+          "rank": 4
+        },
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 4
+        },
+        {
+          "keyword": "soc-palvelu",
+          "rank": 5
+        },
+        {
+          "keyword": "tietoturvan nykytilakartoitus",
+          "rank": 8
+        },
+        {
+          "keyword": "it-ulkoistus pk-yritys",
+          "rank": 9
+        },
+        {
+          "keyword": "it ulkoistus",
+          "rank": 10
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.7391304347826086
+    },
+    {
+      "name": "yritysopas.example",
+      "domain": "yritysopas.example",
+      "google": 17,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 1
+        },
+        {
+          "keyword": "tietoturvan nykytilakartoitus",
+          "rank": 2
+        },
+        {
+          "keyword": "it ulkoistus",
+          "rank": 3
+        },
+        {
+          "keyword": "it-tuki yrityksille",
+          "rank": 3
+        },
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 3
+        },
+        {
+          "keyword": "etätuki yritykselle",
+          "rank": 3
+        },
+        {
+          "keyword": "tietoturvakartoitus",
+          "rank": 3
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 3
+        },
+        {
+          "keyword": "it-ulkoistus pk-yritys",
+          "rank": 5
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 5
+        },
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 5
+        },
+        {
+          "keyword": "it-tuki hinta",
+          "rank": 7
+        },
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 8
+        },
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 9
+        },
+        {
+          "keyword": "soc-palvelu",
+          "rank": 9
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 10
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 10
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.7391304347826086
+    },
+    {
+      "name": "talousviesti.example",
+      "domain": "talousviesti.example",
+      "google": 15,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "it ulkoistus",
+          "rank": 1
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 1
+        },
+        {
+          "keyword": "tietoturvakartoitus",
+          "rank": 2
+        },
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 3
+        },
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 3
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 5
+        },
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 6
+        },
+        {
+          "keyword": "tietoturva-auditointi",
+          "rank": 7
+        },
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 7
+        },
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 7
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 8
+        },
+        {
+          "keyword": "it-ulkoistus hinta",
+          "rank": 8
+        },
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 8
+        },
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 9
+        },
+        {
+          "keyword": "it-tuki yrityksille",
+          "rank": 10
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.6521739130434783
+    },
+    {
+      "name": "tietosuojaopas.example",
+      "domain": "tietosuojaopas.example",
+      "google": 13,
+      "best": 2,
+      "keywords": [
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 2
+        },
+        {
+          "keyword": "it-tuki hinta",
+          "rank": 2
+        },
+        {
+          "keyword": "it-tuki tampere",
+          "rank": 6
+        },
+        {
+          "keyword": "tietoturvavalvonta",
+          "rank": 6
+        },
+        {
+          "keyword": "nis2 vaatimukset",
+          "rank": 6
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 6
+        },
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 7
+        },
+        {
+          "keyword": "microsoft 365 yritykselle",
+          "rank": 7
+        },
+        {
+          "keyword": "it-ulkoistus hinta",
+          "rank": 7
+        },
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 8
+        },
+        {
+          "keyword": "tietoturva-auditointi",
+          "rank": 9
+        },
+        {
+          "keyword": "tietoturvakartoitus",
+          "rank": 10
+        },
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 10
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.5652173913043478
+    },
+    {
+      "name": "datakoti.example",
+      "domain": "datakoti.example",
+      "google": 12,
+      "best": 1,
+      "keywords": [
+        {
+          "keyword": "kyberturvavalvonta yritykselle",
+          "rank": 1
+        },
+        {
+          "keyword": "nis2 pk-yritys",
+          "rank": 1
+        },
+        {
+          "keyword": "tietoturva-auditointi",
+          "rank": 2
+        },
+        {
+          "keyword": "microsoft 365 käyttöönotto",
+          "rank": 4
+        },
+        {
+          "keyword": "m365 ylläpito",
+          "rank": 4
+        },
+        {
+          "keyword": "it-ulkoistus hinta",
+          "rank": 4
+        },
+        {
+          "keyword": "it-palvelut yritykselle",
+          "rank": 5
+        },
+        {
+          "keyword": "it-tuki yrityksille",
+          "rank": 5
+        },
+        {
+          "keyword": "tietoturvakartoitus hinta",
+          "rank": 7
+        },
+        {
+          "keyword": "ulkoistettu it-osasto",
+          "rank": 9
+        },
+        {
+          "keyword": "nis2 arviointi",
+          "rank": 10
+        },
+        {
+          "keyword": "nis2 tarkistuslista",
+          "rank": 10
+        }
+      ],
+      "ai": 0,
+      "engines": {},
+      "seen": "google",
+      "score": 0.5217391304347826
+    }
+  ]
+}

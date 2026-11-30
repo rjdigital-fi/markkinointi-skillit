@@ -500,6 +500,121 @@ siteCase("Site data: Bing Webmaster API (GetQueryStats)", "bing.json", JSON.stri
 }
 
 {
+  // Competitor mapping: the counting logic with small built samples, then the whole made-up example run end to end.
+  const kk = path.join(scripts, "..", "..", "kilpailijakartoitus", "scripts");
+  const core = await import(path.join(kk, "core.mjs"));
+  const env = { ...process.env };
+  for (const k of ["META_AD_LIBRARY_TOKEN", "DATAFORSEO_LOGIN", "DATAFORSEO_USERNAME", "DATAFORSEO_PASSWORD"]) delete env[k];
+  const node = (script, ...a) => execFileSync("node", [path.join(kk, script), ...a], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], env });
+  const ctx = async (name, fn) => {
+    n++;
+    let problems = [];
+    try { problems = await fn(); } catch (e) { problems = [String(e.stderr || e.message).trim().slice(0, 300)]; }
+    console.log(`${problems.length ? "FAIL" : "ok  "} ${name}${problems.length ? `: ${problems.join("; ")}` : ""}`);
+    if (problems.length) failed++;
+  };
+  const example = path.join(scripts, "..", "..", "..", "examples", "kilpailijakartoitus");
+  const readJson = (dir, f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+
+  await ctx("Competitors: Google's first ten are read, a redirect address gives the site from the breadcrumb", () => {
+    const items = [
+      { type: "paid", rank_group: 1, domain: "ad.example", url: "https://ad.example/" },
+      { type: "organic", rank_group: 2, domain: "www.beta.example", url: "https://www.beta.example/palvelu", title: "Beta", breadcrumb: "https://www.beta.example › palvelu" },
+      { type: "organic", rank_group: 1, domain: "google.com", url: "https://www.google.com/goto?url=abc", title: "Alfa", breadcrumb: "https://alfa.example › it-tuki" },
+      ...Array.from({ length: 11 }, (_, i) => ({ type: "organic", rank_group: i + 3, domain: `s${i}.example`, url: `https://s${i}.example/` })),
+    ];
+    const r = core.parseSerp({ tasks: [{ result: [{ items }] }] });
+    return [...want(r.length === 10, `ten results, got ${r.length}`), ...want(r[0].domain === "alfa.example" && r[0].url === "" && /alfa\.example/.test(r[0].crumb), `redirect row: ${JSON.stringify(r[0])}`), ...want(r[1].domain === "beta.example" && r[1].rank === 2, `second row: ${JSON.stringify(r[1])}`), ...want(!r.some((x) => x.domain === "ad.example"), "paid results are left out")];
+  });
+
+  await ctx("Competitors: the candidate list leaves out the own company and directories, and uses a known name for a site seen only in Google", () => {
+    const brief = { company: "Oma Oy", domain: "oma.example", known: { "Gamma Systems": "gamma.example" }, otherSites: ["hakemisto.example"] };
+    const kw = (keyword, ...domains) => ({ keyword, organic: domains.map((d, i) => ({ rank: i + 1, domain: d, url: `https://${d}/`, title: d, crumb: "" })) });
+    const serps = { keywords: [kw("it-tuki", "hakemisto.example", "oma.example", "gamma.example", "beta.example"), kw("it ulkoistus", "gamma.example", "hakemisto.example", "oma.example")] };
+    const r = core.candidates(brief, serps, [], 10);
+    const g = r.candidates.find((c) => c.domain === "gamma.example");
+    return [...want(g?.name === "Gamma Systems" && g.google === 2, `known name and count: ${JSON.stringify(g)?.slice(0, 120)}`), ...want(r.candidates[0]?.domain === "gamma.example", "seen most often comes first"), ...want(!r.candidates.some((c) => c.domain === "oma.example" || c.domain === "hakemisto.example"), "own company and directory are not candidates"), ...want(r.otherSites.some((c) => c.domain === "hakemisto.example"), "directory is listed separately")];
+  });
+
+  await ctx("Competitors: Google ads are counted inside the window and a full page is marked as a lower limit", () => {
+    const win = core.windowOf("2026-11-26", 30);
+    const item = (i, last) => ({ creative_id: `CR${i}`, advertiser_id: "AR1", title: "Beta", url: `https://adstransparency.google.com/advertiser/AR1/creative/CR${i}`, format: i % 2 ? "Text" : "Image", first_shown: "2026-01-05 10:00:00 +00:00", last_shown: last });
+    const r = core.summarizeGoogleAds([item(1, "2026-11-20 08:00:00 +00:00"), item(2, "2026-11-25 08:00:00 +00:00"), item(3, "2026-09-01 08:00:00 +00:00")], win, 40);
+    const full = core.summarizeGoogleAds(Array.from({ length: 40 }, (_, i) => item(i, "2026-11-25")), win, 40);
+    return [...want(win.from === "2026-10-27" && win.to === "2026-11-26", `window ${win.from} to ${win.to}`), ...want(r.count === 2 && r.status === "ok" && !r.capped, `two in the window: ${r.count}`), ...want(r.formats.text === 1 && r.formats.image === 1 && r.oldest === "2026-01-05", `formats and oldest: ${JSON.stringify(r.formats)} ${r.oldest}`), ...want(full.capped === true, "40 of 40 is marked capped"), ...want(core.summarizeGoogleAds([], win).status === "no_ads", "no ads")];
+  });
+
+  await ctx("Competitors: Meta ads keep a public link and never the token", () => {
+    const win = core.windowOf("2026-11-26", 30);
+    const rows = [
+      { id: "111", page_id: "9", page_name: "Beta", ad_creative_bodies: ["Varaa kartoitus"], ad_creative_link_titles: ["Kartoitus"], ad_delivery_start_time: "2026-11-01", publisher_platforms: ["FACEBOOK"], ad_snapshot_url: "https://www.facebook.com/ads/archive/render_ad/?id=111&access_token=SECRET123" },
+      { id: "222", page_id: "9", page_name: "Beta", ad_delivery_start_time: "2026-08-01", ad_delivery_stop_time: "2026-09-01" },
+    ];
+    const r = core.summarizeMetaAds(rows, win);
+    const clean = JSON.stringify(core.withoutTokens({ data: rows, paging: { next: "https://graph.facebook.com/x?access_token=SECRET123" }, note: "see https://x.example/?access_token=SECRET123&a=1" }));
+    return [...want(r.count === 1 && r.ads[0].url === "https://www.facebook.com/ads/library/?id=111" && r.ads[0].platforms[0] === "facebook", `one ad in the window with a public link: ${JSON.stringify(r.ads[0])?.slice(0, 160)}`), ...want(!JSON.stringify(r).includes("SECRET123"), "summary has no token"), ...want(!clean.includes("SECRET123") && !clean.includes("ad_snapshot_url") && !clean.includes("paging"), "saved raw response has no token")];
+  });
+
+  await ctx("Competitors: without a key the paid ad data script stops with exit code 2 and writes nothing", () => {
+    const dir = path.join(tmp, `kk-sa-${n}`);
+    fs.mkdirSync(dir);
+    fs.copyFileSync(path.join(example, "brief.json"), path.join(dir, "brief.json"));
+    let code = 0, err = "";
+    try { node("searchapi.mjs", "fetch", "--dir", dir); } catch (e) { code = e.status; err = String(e.stderr); }
+    return [...want(code === 2 && /SEARCHAPI_API_KEY/.test(err), `exit ${code}: ${err.slice(0, 80)}`), ...want(fs.readdirSync(dir).join() === "brief.json", "nothing written")];
+  });
+
+  await ctx("Competitors: without a token the Meta script stops with exit code 2 and writes nothing", () => {
+    const dir = path.join(tmp, `kk-meta-${n}`);
+    fs.mkdirSync(dir);
+    fs.copyFileSync(path.join(example, "brief.json"), path.join(dir, "brief.json"));
+    let code = 0, err = "";
+    try { node("meta.mjs", "check", "--dir", dir); } catch (e) { code = e.status; err = String(e.stderr); }
+    return [...want(code === 2 && /META_AD_LIBRARY_TOKEN/.test(err), `exit ${code}: ${err.slice(0, 80)}`), ...want(fs.readdirSync(dir).join() === "brief.json", "nothing written")];
+  });
+
+  await ctx("Competitors: the example run from saved data gives the same counts, a Finnish and an English report and a price file", () => {
+    const dir = path.join(tmp, `kk-run-${n}`);
+    fs.cpSync(example, dir, { recursive: true });
+    for (const f of ["ehdokkaat.json", "result.json", "report.html", "report.md", "hinnat.csv"]) fs.rmSync(path.join(dir, f), { force: true });
+    node("candidates.mjs", "--dir", dir, "--today", "2026-11-26");
+    node("analyze.mjs", "--dir", dir, "--today", "2026-11-26");
+    node("report.mjs", "--dir", dir, "--icons", "ai");
+    const p = [];
+    for (const f of ["ehdokkaat.json", "result.json"]) p.push(...want(JSON.stringify(readJson(dir, f)) === JSON.stringify(readJson(example, f)), `${f} matches the example`));
+    const res = readJson(dir, "result.json");
+    const own = res.companies.find((c) => c.own);
+    p.push(...want(res.companies.length === 6 && own?.google.top10 === 9, `six companies, own in the first ten on 9 keywords: ${own?.google.top10}`));
+    const html = fs.readFileSync(path.join(dir, "report.html"), "utf8");
+    const brief = readJson(dir, "brief.json");
+    p.push(...want(brief.competitors.every((c) => html.includes(c.name)), "every chosen company is in the report"), ...want(/listalta/i.test(html) && /nimetty/i.test(html), "the report says how each company was chosen"), ...want(!/<script/i.test(html), "no scripts in the report"), ...want(!/google\.com\/s2\/favicons\?[^"]*\.example/.test(html), "--icons ai asks no icon for a made-up company"));
+    p.push(...want(fs.readFileSync(path.join(dir, "hinnat.csv"), "utf8").split("\n").filter(Boolean).length > 5 && fs.existsSync(path.join(dir, "report.md")), "price file and text report written"));
+    node("report.mjs", "--dir", dir, "--lang", "en", "--out", "report-en.html", "--icons", "off");
+    const en = fs.readFileSync(path.join(dir, "report-en.html"), "utf8");
+    p.push(...want(/lang="en"/.test(en) && !/s2\/favicons/.test(en), "English report without icons"));
+    return p;
+  });
+
+  await ctx("Competitors: the report is built without ads and without ad images", () => {
+    const dir = path.join(tmp, `kk-noads-${n}`);
+    fs.cpSync(example, dir, { recursive: true });
+    fs.rmSync(path.join(dir, "mainokset.json"));
+    fs.rmSync(path.join(dir, "mainoskuvat"), { recursive: true });
+    node("analyze.mjs", "--dir", dir, "--today", "2026-11-26");
+    node("report.mjs", "--dir", dir, "--icons", "ai");
+    const html = fs.readFileSync(path.join(dir, "report.html"), "utf8");
+    return [...want(!/mainoskuvat\//.test(html), "no ad images"), ...want(html.length > 20000, "report written")];
+  });
+
+  await ctx("Example: made-up companies only, every ad image exists, no local paths and no ranking words", () => {
+    const brief = readJson(example, "brief.json");
+    const idx = readJson(example, "mainoskuvat/index.json");
+    const all = ["report.html", "report.md", "README.md", "brief.json", "havainnot.json", "mainokset.json"].map((f) => fs.readFileSync(path.join(example, f), "utf8")).join("\n");
+    return [...want([brief, ...brief.competitors].every((c) => /\.example$/.test(c.domain)), "every domain ends in .example"), ...want(brief.competitors.every((c) => c.source === "lista" || c.source === "nimetty"), "every competitor says how it was chosen"), ...want(idx.length > 0 && idx.every((x) => fs.existsSync(path.join(example, "mainoskuvat", x.file))), "ad images on disk"), ...want(!/\/Users\/|\/private\/|\/home\//.test(all), "no local paths"), ...want(!/access_token|ad_snapshot_url/.test(all), "no token fields"), ...want(!/\b(pahin|pahimmat|huonoin|heikoin|häviää|jäljessä)\b/i.test(all), "no ranking words")];
+  });
+}
+
+{
   // The fit step is one text shared by every skill: a skill folder can be copied alone, so each has its own copy.
   const skillsDir = path.join(scripts, "..", "..");
   const names = fs.readdirSync(skillsDir).filter((d) => fs.existsSync(path.join(skillsDir, d, "SKILL.md")));

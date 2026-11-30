@@ -1,0 +1,344 @@
+{
+  "window": {
+    "from": "2026-10-27",
+    "to": "2026-11-26"
+  },
+  "country": "FI",
+  "companies": [
+    {
+      "domain": "kuuranta.example",
+      "google": {
+        "status": "ok",
+        "count": 6,
+        "capped": false,
+        "formats": {
+          "text": 6
+        },
+        "oldest": "2026-03-03",
+        "advertisers": [
+          {
+            "id": "AR0000000000000000ku",
+            "name": "Kuuranta IT"
+          }
+        ],
+        "ads": [
+          {
+            "id": "CR00000000000000ku0",
+            "advertiser_id": "AR0000000000000000ku",
+            "advertiser": "Kuuranta IT",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ku/creative/CR00000000000000ku0?region=FI",
+            "format": "text",
+            "first_shown": "2026-03-03",
+            "last_shown": "2026-11-25"
+          },
+          {
+            "id": "CR00000000000000ku1",
+            "advertiser_id": "AR0000000000000000ku",
+            "advertiser": "Kuuranta IT",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ku/creative/CR00000000000000ku1?region=FI",
+            "format": "text",
+            "first_shown": "2026-09-14",
+            "last_shown": "2026-11-25"
+          }
+        ],
+        "fetched": "2026-11-26",
+        "source": "DataForSEO (Google Ads Transparency)"
+      },
+      "meta": {
+        "status": "no_ads",
+        "count": 0,
+        "ads": [],
+        "fetched": "2026-11-26",
+        "source": "Meta Ad Library API"
+      }
+    },
+    {
+      "domain": "norrvalo.example",
+      "google": {
+        "status": "ok",
+        "count": 40,
+        "capped": true,
+        "formats": {
+          "text": 22,
+          "image": 12,
+          "video": 6
+        },
+        "oldest": "2025-01-14",
+        "advertisers": [
+          {
+            "id": "AR0000000000000000no",
+            "name": "Norrvalo"
+          }
+        ],
+        "ads": [
+          {
+            "id": "CR00000000000000no0",
+            "advertiser_id": "AR0000000000000000no",
+            "advertiser": "Norrvalo",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000no/creative/CR00000000000000no0?region=FI",
+            "format": "text",
+            "first_shown": "2025-01-14",
+            "last_shown": "2026-11-25"
+          },
+          {
+            "id": "CR00000000000000no1",
+            "advertiser_id": "AR0000000000000000no",
+            "advertiser": "Norrvalo",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000no/creative/CR00000000000000no1?region=FI",
+            "format": "image",
+            "first_shown": "2026-09-14",
+            "last_shown": "2026-11-25"
+          }
+        ],
+        "fetched": "2026-11-26",
+        "source": "DataForSEO (Google Ads Transparency)"
+      },
+      "meta": {
+        "status": "ok",
+        "page_id": "100000000000002",
+        "page_name": "Norrvalo",
+        "count": 12,
+        "capped": false,
+        "oldest": "2026-07-20",
+        "ads": [
+          {
+            "id": "9000000000010",
+            "url": "https://www.facebook.com/ads/library/?id=9000000000010",
+            "stopped": "",
+            "platforms": [
+              "facebook",
+              "instagram"
+            ],
+            "page_name": "Norrvalo",
+            "text": "NIS2 koskee nyt myös alihankkijoita. Lataa tarkistuslista ja katso, mitä teiltä vaaditaan.",
+            "headline": "NIS2-tarkistuslista",
+            "started": "2026-07-20"
+          },
+          {
+            "id": "9000000000011",
+            "url": "https://www.facebook.com/ads/library/?id=9000000000011",
+            "stopped": "",
+            "platforms": [
+              "facebook",
+              "instagram"
+            ],
+            "page_name": "Norrvalo",
+            "text": "Koko IT yhdeltä kumppanilta, 14 toimipistettä ympäri Suomen.",
+            "headline": "Pyydä tarjous",
+            "started": "2026-09-02"
+          }
+        ],
+        "fetched": "2026-11-26",
+        "source": "Meta Ad Library API"
+      }
+    },
+    {
+      "domain": "sinikaari.example",
+      "google": {
+        "status": "ok",
+        "count": 9,
+        "capped": false,
+        "formats": {
+          "text": 9
+        },
+        "oldest": "2026-09-02",
+        "advertisers": [
+          {
+            "id": "AR0000000000000000si",
+            "name": "Sinikaari IT"
+          }
+        ],
+        "ads": [
+          {
+            "id": "CR00000000000000si0",
+            "advertiser_id": "AR0000000000000000si",
+            "advertiser": "Sinikaari IT",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000si/creative/CR00000000000000si0?region=FI",
+            "format": "text",
+            "first_shown": "2026-09-02",
+            "last_shown": "2026-11-25"
+          },
+          {
+            "id": "CR00000000000000si1",
+            "advertiser_id": "AR0000000000000000si",
+            "advertiser": "Sinikaari IT",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000si/creative/CR00000000000000si1?region=FI",
+            "format": "text",
+            "first_shown": "2026-09-14",
+            "last_shown": "2026-11-25"
+          }
+        ],
+        "fetched": "2026-11-26",
+        "source": "DataForSEO (Google Ads Transparency)"
+      },
+      "meta": {
+        "status": "ok",
+        "page_id": "100000000000003",
+        "page_name": "Sinikaari IT",
+        "count": 7,
+        "capped": false,
+        "oldest": "2026-08-25",
+        "ads": [
+          {
+            "id": "9000000000020",
+            "url": "https://www.facebook.com/ads/library/?id=9000000000020",
+            "stopped": "",
+            "platforms": [
+              "facebook",
+              "instagram"
+            ],
+            "page_name": "Sinikaari IT",
+            "text": "IT-tuki, joka vastaa puhelimeen. Tampereelta, pirkanmaalaisille yrityksille.",
+            "headline": "Varaa maksuton kartoituskäynti",
+            "started": "2026-08-25"
+          }
+        ],
+        "fetched": "2026-11-26",
+        "source": "Meta Ad Library API"
+      }
+    },
+    {
+      "domain": "routaverkko.example",
+      "google": {
+        "status": "ok",
+        "count": 14,
+        "capped": false,
+        "formats": {
+          "text": 14
+        },
+        "oldest": "2026-05-11",
+        "advertisers": [
+          {
+            "id": "AR0000000000000000ro",
+            "name": "Routaverkko"
+          }
+        ],
+        "ads": [
+          {
+            "id": "CR00000000000000ro0",
+            "advertiser_id": "AR0000000000000000ro",
+            "advertiser": "Routaverkko",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ro/creative/CR00000000000000ro0?region=FI",
+            "format": "text",
+            "first_shown": "2026-05-11",
+            "last_shown": "2026-11-25"
+          },
+          {
+            "id": "CR00000000000000ro1",
+            "advertiser_id": "AR0000000000000000ro",
+            "advertiser": "Routaverkko",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ro/creative/CR00000000000000ro1?region=FI",
+            "format": "text",
+            "first_shown": "2026-09-14",
+            "last_shown": "2026-11-25"
+          }
+        ],
+        "fetched": "2026-11-26",
+        "source": "DataForSEO (Google Ads Transparency)"
+      },
+      "meta": {
+        "status": "no_ads",
+        "count": 0,
+        "ads": [],
+        "fetched": "2026-11-26",
+        "source": "Meta Ad Library API"
+      }
+    },
+    {
+      "domain": "havukallio.example",
+      "google": {
+        "status": "ok",
+        "count": 22,
+        "capped": false,
+        "formats": {
+          "text": 15,
+          "image": 7
+        },
+        "oldest": "2025-08-20",
+        "advertisers": [
+          {
+            "id": "AR0000000000000000ha",
+            "name": "Havukallio Data"
+          }
+        ],
+        "ads": [
+          {
+            "id": "CR00000000000000ha0",
+            "advertiser_id": "AR0000000000000000ha",
+            "advertiser": "Havukallio Data",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ha/creative/CR00000000000000ha0?region=FI",
+            "format": "text",
+            "first_shown": "2025-08-20",
+            "last_shown": "2026-11-25"
+          },
+          {
+            "id": "CR00000000000000ha1",
+            "advertiser_id": "AR0000000000000000ha",
+            "advertiser": "Havukallio Data",
+            "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ha/creative/CR00000000000000ha1?region=FI",
+            "format": "image",
+            "first_shown": "2026-09-14",
+            "last_shown": "2026-11-25"
+          }
+        ],
+        "fetched": "2026-11-26",
+        "source": "DataForSEO (Google Ads Transparency)"
+      },
+      "meta": {
+        "status": "ok",
+        "page_id": "100000000000005",
+        "page_name": "Havukallio Data",
+        "count": 18,
+        "capped": false,
+        "oldest": "2025-08-21",
+        "ads": [
+          {
+            "id": "9000000000040",
+            "url": "https://www.facebook.com/ads/library/?id=9000000000040",
+            "stopped": "",
+            "platforms": [
+              "facebook",
+              "instagram"
+            ],
+            "page_name": "Havukallio Data",
+            "text": "IT alkaen 69 €/käyttäjä/kk. Kolme pakettia, hinnat näkyvät sivulla. Laske hintanne minuutissa.",
+            "headline": "Laske hintanne",
+            "started": "2025-08-21"
+          },
+          {
+            "id": "9000000000041",
+            "url": "https://www.facebook.com/ads/library/?id=9000000000041",
+            "stopped": "",
+            "platforms": [
+              "facebook",
+              "instagram"
+            ],
+            "page_name": "Havukallio Data",
+            "text": "Microsoft 365 yrityksellenne kiinteään kuukausihintaan.",
+            "headline": "Katso paketit",
+            "started": "2026-10-05"
+          }
+        ],
+        "fetched": "2026-11-26",
+        "source": "Meta Ad Library API"
+      }
+    },
+    {
+      "domain": "kaarnatuki.example",
+      "google": {
+        "status": "no_ads",
+        "count": 0,
+        "ads": [],
+        "fetched": "2026-11-26",
+        "source": "DataForSEO (Google Ads Transparency)"
+      },
+      "meta": {
+        "status": "no_ads",
+        "count": 0,
+        "ads": [],
+        "fetched": "2026-11-26",
+        "source": "Meta Ad Library API"
+      }
+    }
+  ]
+}

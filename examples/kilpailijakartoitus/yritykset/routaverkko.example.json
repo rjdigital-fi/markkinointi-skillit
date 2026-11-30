@@ -1,0 +1,72 @@
+{
+  "domain": "routaverkko.example",
+  "name": "Routaverkko",
+  "read": "2026-11-26",
+  "home": {
+    "h1": "Tietoturva, jonka pystytte osoittamaan asiakkaallenne",
+    "sub": "",
+    "cta": "Varaa 30 minuutin NIS2-keskustelu"
+  },
+  "audience": {
+    "text": "Yritykset, joilta vaaditaan NIS2 tai toimittaja-auditointi",
+    "url": "https://routaverkko.example/"
+  },
+  "services": {
+    "kartoitus": {
+      "level": "page"
+    },
+    "soc": {
+      "level": "page"
+    },
+    "nis2": {
+      "level": "page"
+    }
+  },
+  "prices": [
+    {
+      "service": "kartoitus",
+      "what": "Tietoturvakartoitus",
+      "price": "3 900–7 500 €",
+      "quote": "Kartoitus 3 900–7 500 € yrityksen koon mukaan",
+      "url": "https://routaverkko.example/hinnat"
+    },
+    {
+      "service": "soc",
+      "what": "SOC-palvelu",
+      "price": "alkaen 1 900 €/kk",
+      "quote": "SOC-palvelu alkaen 1 900 €/kk",
+      "url": "https://routaverkko.example/hinnat"
+    },
+    {
+      "service": "nis2",
+      "what": "NIS2-arviointi",
+      "price": "5 400 €, kiinteä",
+      "quote": "NIS2-arviointi kiinteään hintaan 5 400 €",
+      "url": "https://routaverkko.example/hinnat"
+    }
+  ],
+  "proof": {
+    "cases": 6,
+    "cases_with_numbers": 3,
+    "badges": [
+      "ISO 27001"
+    ],
+    "numbers": [
+      {
+        "claim": "28 tietoturva-asiantuntijaa"
+      }
+    ]
+  },
+  "pages_read": [
+    "https://routaverkko.example/",
+    "https://routaverkko.example/tietoturvakartoitus",
+    "https://routaverkko.example/soc-palvelu",
+    "https://routaverkko.example/nis2-vaatimukset",
+    "https://routaverkko.example/nis2-arviointi",
+    "https://routaverkko.example/hinnat",
+    "https://routaverkko.example/asiakkaat",
+    "https://routaverkko.example/asiakkaat/tarina",
+    "https://routaverkko.example/yritys",
+    "https://routaverkko.example/blogi/nis2"
+  ]
+}

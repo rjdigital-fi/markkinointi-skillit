@@ -1,0 +1,73 @@
+{
+  "domain": "kuuranta.example",
+  "name": "Kuuranta IT Oy",
+  "read": "2026-11-26",
+  "home": {
+    "h1": "IT ja tietoturva samalta kumppanilta, yhdellä sopimuksella",
+    "sub": "Hoidamme 20–250 hengen yrityksen IT:n ja tietoturvan kiinteään kuukausihintaan.",
+    "cta": "Tilaa kartoitus"
+  },
+  "audience": {
+    "text": "20–250 hengen yritykset",
+    "url": "https://kuuranta.example/yritys"
+  },
+  "services": {
+    "ulkoistus": {
+      "level": "page",
+      "url": "https://kuuranta.example/it-ulkoistus"
+    },
+    "kartoitus": {
+      "level": "page",
+      "url": "https://kuuranta.example/tietoturvakartoitus"
+    },
+    "soc": {
+      "level": "page",
+      "url": "https://kuuranta.example/soc-palvelu"
+    },
+    "nis2": {
+      "level": "page",
+      "url": "https://kuuranta.example/nis2-arviointi"
+    },
+    "m365": {
+      "level": "mentioned",
+      "url": "https://kuuranta.example/it-ulkoistus"
+    }
+  },
+  "prices": [
+    {
+      "service": "ulkoistus",
+      "what": "IT-ulkoistus",
+      "price": "89–129 €/käyttäjä/kk",
+      "quote": "IT-ulkoistus 89–129 € käyttäjältä kuukaudessa",
+      "url": "https://kuuranta.example/hinnoittelu"
+    },
+    {
+      "service": "kartoitus",
+      "what": "Tietoturvakartoitus",
+      "price": "4 900 €, kiinteä",
+      "quote": "Tietoturvakartoitus kiinteään hintaan 4 900 €",
+      "url": "https://kuuranta.example/hinnoittelu"
+    }
+  ],
+  "proof": {
+    "cases": 4,
+    "cases_with_numbers": 0,
+    "badges": [],
+    "numbers": [
+      {
+        "claim": "46 asiantuntijaa",
+        "url": "https://kuuranta.example/yritys"
+      }
+    ]
+  },
+  "pages_read": [
+    "https://kuuranta.example/",
+    "https://kuuranta.example/it-ulkoistus",
+    "https://kuuranta.example/tietoturvakartoitus",
+    "https://kuuranta.example/soc-palvelu",
+    "https://kuuranta.example/nis2-arviointi",
+    "https://kuuranta.example/hinnoittelu",
+    "https://kuuranta.example/asiakkaat",
+    "https://kuuranta.example/yritys"
+  ]
+}

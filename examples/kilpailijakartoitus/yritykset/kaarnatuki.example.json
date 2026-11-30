@@ -1,0 +1,53 @@
+{
+  "domain": "kaarnatuki.example",
+  "name": "Kaarnatuki",
+  "read": "2026-11-26",
+  "home": {
+    "h1": "IT-tuki, joka vastaa puhelimeen",
+    "sub": "",
+    "cta": "Soita"
+  },
+  "audience": {
+    "text": "Alle 30 hengen yritykset pääkaupunkiseudulla",
+    "url": "https://kaarnatuki.example/"
+  },
+  "services": {
+    "ulkoistus": {
+      "level": "page"
+    },
+    "m365": {
+      "level": "page"
+    },
+    "laitteet": {
+      "level": "page"
+    }
+  },
+  "prices": [
+    {
+      "service": "ulkoistus",
+      "what": "IT-tuki",
+      "price": "alkaen 59 €/käyttäjä/kk tai 95 €/h",
+      "quote": "Kuukausisopimus alkaen 59 €/käyttäjä tai tuntityö 95 €/h",
+      "url": "https://kaarnatuki.example/hinnasto"
+    }
+  ],
+  "proof": {
+    "cases": 2,
+    "cases_with_numbers": 0,
+    "badges": [],
+    "numbers": [
+      {
+        "claim": "vastaus 15 minuutissa"
+      }
+    ]
+  },
+  "pages_read": [
+    "https://kaarnatuki.example/",
+    "https://kaarnatuki.example/it-tuki",
+    "https://kaarnatuki.example/microsoft-365",
+    "https://kaarnatuki.example/laitteet",
+    "https://kaarnatuki.example/hinnasto",
+    "https://kaarnatuki.example/asiakkaat",
+    "https://kaarnatuki.example/yritys"
+  ]
+}

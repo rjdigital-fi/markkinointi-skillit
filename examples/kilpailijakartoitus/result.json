@@ -1,0 +1,1400 @@
+{
+  "company": "Kuuranta IT Oy",
+  "domain": "kuuranta.example",
+  "date": "2026-11-26",
+  "market": {
+    "location_code": 2246,
+    "language_code": "fi",
+    "country": "FI"
+  },
+  "days": 30,
+  "window": {
+    "from": "2026-10-27",
+    "to": "2026-11-26"
+  },
+  "google": {
+    "checked": 23,
+    "failed": [],
+    "groups": [
+      {
+        "name": "IT-ulkoistus",
+        "count": 4
+      },
+      {
+        "name": "IT-tuki yrityksille",
+        "count": 3
+      },
+      {
+        "name": "Tietoturvakartoitus",
+        "count": 3
+      },
+      {
+        "name": "Tietoturvavalvonta (SOC)",
+        "count": 3
+      },
+      {
+        "name": "NIS2",
+        "count": 4
+      },
+      {
+        "name": "Microsoft 365 yrityksille",
+        "count": 3
+      },
+      {
+        "name": "Hintahaut",
+        "count": 3
+      }
+    ],
+    "dates": [
+      "2026-11-26",
+      "2026-11-26"
+    ],
+    "source": "DataForSEO (Google Organic, live)"
+  },
+  "ai": {
+    "answers": 36,
+    "runs": 2,
+    "engines": [
+      {
+        "id": "chatgpt",
+        "label": "ChatGPT",
+        "answers": 12
+      },
+      {
+        "id": "gemini",
+        "label": "Gemini",
+        "answers": 12
+      },
+      {
+        "id": "aimode",
+        "label": "Google AI Mode",
+        "answers": 12
+      }
+    ],
+    "questions": [
+      {
+        "text": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+        "short": "IT-ulkoistus",
+        "answers": 6
+      },
+      {
+        "text": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+        "short": "Kartoitus",
+        "answers": 6
+      },
+      {
+        "text": "Kuka auttaa pk-yritystä NIS2-vaatimusten kanssa?",
+        "short": "NIS2",
+        "answers": 6
+      },
+      {
+        "text": "Mitkä yritykset tarjoavat tietoturvavalvontaa (SOC) pk-yrityksille?",
+        "short": "Valvonta (SOC)",
+        "answers": 6
+      },
+      {
+        "text": "Mistä IT-tuki yritykselle Tampereella?",
+        "short": "IT-tuki Tampere",
+        "answers": 6
+      },
+      {
+        "text": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+        "short": "Hinnat",
+        "answers": 6
+      }
+    ]
+  },
+  "companies": [
+    {
+      "name": "Kuuranta IT Oy",
+      "domain": "kuuranta.example",
+      "own": true,
+      "google": {
+        "top10": 9,
+        "byGroup": [
+          2,
+          1,
+          3,
+          1,
+          0,
+          0,
+          2
+        ],
+        "hits": [
+          {
+            "keyword": "tietoturva-auditointi",
+            "group": "Tietoturvakartoitus",
+            "rank": 1,
+            "url": "https://kuuranta.example/tietoturvakartoitus",
+            "crumb": "https://kuuranta.example › tietoturvakartoitus",
+            "title": "Tietoturvakartoitus | Kuuranta IT"
+          },
+          {
+            "keyword": "soc-palvelu",
+            "group": "Tietoturvavalvonta (SOC)",
+            "rank": 1,
+            "url": "https://kuuranta.example/soc-palvelu",
+            "crumb": "https://kuuranta.example › soc-palvelu",
+            "title": "Tietoturvavalvonta (SOC) | Kuuranta IT"
+          },
+          {
+            "keyword": "tietoturvan nykytilakartoitus",
+            "group": "Tietoturvakartoitus",
+            "rank": 3,
+            "url": "https://kuuranta.example/tietoturvakartoitus",
+            "crumb": "https://kuuranta.example › tietoturvakartoitus",
+            "title": "Tietoturvakartoitus | Kuuranta IT"
+          },
+          {
+            "keyword": "it ulkoistus",
+            "group": "IT-ulkoistus",
+            "rank": 4,
+            "url": "https://kuuranta.example/it-ulkoistus",
+            "crumb": "https://kuuranta.example › it-ulkoistus",
+            "title": "IT-ulkoistus | Kuuranta IT"
+          },
+          {
+            "keyword": "it-tuki hinta",
+            "group": "Hintahaut",
+            "rank": 4,
+            "url": "https://kuuranta.example/hinnoittelu",
+            "crumb": "https://kuuranta.example › hinnoittelu",
+            "title": "Hintahaut | Kuuranta IT"
+          },
+          {
+            "keyword": "tietoturvakartoitus",
+            "group": "Tietoturvakartoitus",
+            "rank": 5,
+            "url": "https://kuuranta.example/tietoturvakartoitus",
+            "crumb": "https://kuuranta.example › tietoturvakartoitus",
+            "title": "Tietoturvakartoitus | Kuuranta IT"
+          },
+          {
+            "keyword": "it-ulkoistus hinta",
+            "group": "Hintahaut",
+            "rank": 5,
+            "url": "https://kuuranta.example/hinnoittelu",
+            "crumb": "https://kuuranta.example › hinnoittelu",
+            "title": "Hintahaut | Kuuranta IT"
+          },
+          {
+            "keyword": "it-ulkoistus pk-yritys",
+            "group": "IT-ulkoistus",
+            "rank": 7,
+            "url": "https://kuuranta.example/it-ulkoistus",
+            "crumb": "https://kuuranta.example › it-ulkoistus",
+            "title": "IT-ulkoistus | Kuuranta IT"
+          },
+          {
+            "keyword": "it-tuki yrityksille",
+            "group": "IT-tuki yrityksille",
+            "rank": 9,
+            "url": "https://kuuranta.example/it-tuki-yrityksille",
+            "crumb": "https://kuuranta.example › it-tuki-yrityksille",
+            "title": "IT-tuki yrityksille | Kuuranta IT"
+          }
+        ]
+      },
+      "ai": {
+        "answers": 7,
+        "share": 19,
+        "cited": 7,
+        "byEngine": {
+          "chatgpt": 1,
+          "gemini": 3,
+          "aimode": 3
+        },
+        "byQuestion": [
+          1,
+          3,
+          0,
+          1,
+          1,
+          1
+        ],
+        "quotes": [
+          {
+            "engine": "gemini",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Kuuranta IT: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille."
+          },
+          {
+            "engine": "gemini",
+            "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+            "quote": "- Kuuranta IT: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille."
+          },
+          {
+            "engine": "gemini",
+            "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+            "quote": "- Kuuranta IT: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille."
+          },
+          {
+            "engine": "aimode",
+            "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+            "quote": "- Kuuranta IT: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille."
+          }
+        ]
+      },
+      "ads": {
+        "google": {
+          "status": "ok",
+          "count": 6,
+          "capped": false,
+          "formats": {
+            "text": 6
+          },
+          "oldest": "2026-03-03",
+          "advertisers": [
+            {
+              "id": "AR0000000000000000ku",
+              "name": "Kuuranta IT"
+            }
+          ],
+          "fetched": "2026-11-26",
+          "source": "DataForSEO (Google Ads Transparency)",
+          "ads": [
+            {
+              "id": "CR00000000000000ku0",
+              "advertiser_id": "AR0000000000000000ku",
+              "advertiser": "Kuuranta IT",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ku/creative/CR00000000000000ku0?region=FI",
+              "format": "text",
+              "first_shown": "2026-03-03",
+              "last_shown": "2026-11-25"
+            },
+            {
+              "id": "CR00000000000000ku1",
+              "advertiser_id": "AR0000000000000000ku",
+              "advertiser": "Kuuranta IT",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ku/creative/CR00000000000000ku1?region=FI",
+              "format": "text",
+              "first_shown": "2026-09-14",
+              "last_shown": "2026-11-25"
+            }
+          ]
+        },
+        "meta": {
+          "status": "no_ads",
+          "count": 0,
+          "fetched": "2026-11-26",
+          "source": "Meta Ad Library API",
+          "ads": []
+        },
+        "linkedin": {
+          "status": "not_fetched"
+        }
+      }
+    },
+    {
+      "name": "Norrvalo",
+      "domain": "norrvalo.example",
+      "own": false,
+      "source": "named",
+      "why": "Hävityissä tarjouksissa 2026 useimmin vastassa. Myy samat palvelut suuremmille asiakkaille.",
+      "google": {
+        "top10": 15,
+        "byGroup": [
+          4,
+          2,
+          1,
+          3,
+          3,
+          2,
+          0
+        ],
+        "hits": [
+          {
+            "keyword": "etätuki yritykselle",
+            "group": "IT-tuki yrityksille",
+            "rank": 1,
+            "url": "https://norrvalo.example/it-tuki-yrityksille",
+            "crumb": "https://norrvalo.example › it-tuki-yrityksille",
+            "title": "IT-tuki yrityksille | Norrvalo"
+          },
+          {
+            "keyword": "m365 ylläpito",
+            "group": "Microsoft 365 yrityksille",
+            "rank": 1,
+            "url": "https://norrvalo.example/microsoft-365-yrityksille",
+            "crumb": "https://norrvalo.example › microsoft-365-yrityksille",
+            "title": "Microsoft 365 yrityksille | Norrvalo"
+          },
+          {
+            "keyword": "it-ulkoistus pk-yritys",
+            "group": "IT-ulkoistus",
+            "rank": 2,
+            "url": "https://norrvalo.example/palvelut/it-ulkoistus",
+            "crumb": "https://norrvalo.example › palvelut/it-ulkoistus",
+            "title": "IT-ulkoistus | Norrvalo"
+          },
+          {
+            "keyword": "it-tuki yrityksille",
+            "group": "IT-tuki yrityksille",
+            "rank": 2,
+            "url": "https://norrvalo.example/it-tuki-yrityksille",
+            "crumb": "https://norrvalo.example › it-tuki-yrityksille",
+            "title": "IT-tuki yrityksille | Norrvalo"
+          },
+          {
+            "keyword": "kyberturvavalvonta yritykselle",
+            "group": "Tietoturvavalvonta (SOC)",
+            "rank": 3,
+            "url": "https://norrvalo.example/soc-palvelu",
+            "crumb": "https://norrvalo.example › soc-palvelu",
+            "title": "Tietoturvavalvonta (SOC) | Norrvalo"
+          },
+          {
+            "keyword": "soc-palvelu",
+            "group": "Tietoturvavalvonta (SOC)",
+            "rank": 4,
+            "url": "https://norrvalo.example/soc-palvelu",
+            "crumb": "https://norrvalo.example › soc-palvelu",
+            "title": "Tietoturvavalvonta (SOC) | Norrvalo"
+          },
+          {
+            "keyword": "tietoturvan nykytilakartoitus",
+            "group": "Tietoturvakartoitus",
+            "rank": 5,
+            "url": "https://norrvalo.example/tietoturvakartoitus",
+            "crumb": "https://norrvalo.example › tietoturvakartoitus",
+            "title": "Tietoturvakartoitus | Norrvalo"
+          },
+          {
+            "keyword": "nis2 tarkistuslista",
+            "group": "NIS2",
+            "rank": 5,
+            "url": "https://norrvalo.example/nis2-opas",
+            "crumb": "https://norrvalo.example › nis2-opas",
+            "title": "NIS2 | Norrvalo"
+          },
+          {
+            "keyword": "microsoft 365 yritykselle",
+            "group": "Microsoft 365 yrityksille",
+            "rank": 6,
+            "url": "https://norrvalo.example/microsoft-365-yrityksille",
+            "crumb": "https://norrvalo.example › microsoft-365-yrityksille",
+            "title": "Microsoft 365 yrityksille | Norrvalo"
+          },
+          {
+            "keyword": "it ulkoistus",
+            "group": "IT-ulkoistus",
+            "rank": 7,
+            "url": "https://norrvalo.example/palvelut/it-ulkoistus",
+            "crumb": "https://norrvalo.example › palvelut/it-ulkoistus",
+            "title": "IT-ulkoistus | Norrvalo"
+          },
+          {
+            "keyword": "tietoturvavalvonta",
+            "group": "Tietoturvavalvonta (SOC)",
+            "rank": 9,
+            "url": "https://norrvalo.example/soc-palvelu",
+            "crumb": "https://norrvalo.example › soc-palvelu",
+            "title": "Tietoturvavalvonta (SOC) | Norrvalo"
+          },
+          {
+            "keyword": "nis2 vaatimukset",
+            "group": "NIS2",
+            "rank": 9,
+            "url": "https://norrvalo.example/nis2-opas",
+            "crumb": "https://norrvalo.example › nis2-opas",
+            "title": "NIS2 | Norrvalo"
+          },
+          {
+            "keyword": "nis2 arviointi",
+            "group": "NIS2",
+            "rank": 9,
+            "url": "https://norrvalo.example/nis2-opas",
+            "crumb": "https://norrvalo.example › nis2-opas",
+            "title": "NIS2 | Norrvalo"
+          },
+          {
+            "keyword": "it-palvelut yritykselle",
+            "group": "IT-ulkoistus",
+            "rank": 10,
+            "url": "https://norrvalo.example/palvelut/it-ulkoistus",
+            "crumb": "https://norrvalo.example › palvelut/it-ulkoistus",
+            "title": "IT-ulkoistus | Norrvalo"
+          },
+          {
+            "keyword": "ulkoistettu it-osasto",
+            "group": "IT-ulkoistus",
+            "rank": 10,
+            "url": "https://norrvalo.example/palvelut/it-ulkoistus",
+            "crumb": "https://norrvalo.example › palvelut/it-ulkoistus",
+            "title": "IT-ulkoistus | Norrvalo"
+          }
+        ]
+      },
+      "ai": {
+        "answers": 22,
+        "share": 61,
+        "cited": 22,
+        "byEngine": {
+          "chatgpt": 9,
+          "gemini": 6,
+          "aimode": 7
+        },
+        "byQuestion": [
+          6,
+          3,
+          5,
+          5,
+          2,
+          1
+        ],
+        "quotes": [
+          {
+            "engine": "chatgpt",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Norrvalo: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä."
+          },
+          {
+            "engine": "chatgpt",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Norrvalo: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä."
+          },
+          {
+            "engine": "gemini",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Norrvalo: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä."
+          },
+          {
+            "engine": "gemini",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Norrvalo: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä."
+          }
+        ]
+      },
+      "ads": {
+        "google": {
+          "status": "ok",
+          "count": 40,
+          "capped": true,
+          "formats": {
+            "text": 22,
+            "image": 12,
+            "video": 6
+          },
+          "oldest": "2025-01-14",
+          "advertisers": [
+            {
+              "id": "AR0000000000000000no",
+              "name": "Norrvalo"
+            }
+          ],
+          "fetched": "2026-11-26",
+          "source": "DataForSEO (Google Ads Transparency)",
+          "ads": [
+            {
+              "id": "CR00000000000000no0",
+              "advertiser_id": "AR0000000000000000no",
+              "advertiser": "Norrvalo",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000no/creative/CR00000000000000no0?region=FI",
+              "format": "text",
+              "first_shown": "2025-01-14",
+              "last_shown": "2026-11-25"
+            },
+            {
+              "id": "CR00000000000000no1",
+              "advertiser_id": "AR0000000000000000no",
+              "advertiser": "Norrvalo",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000no/creative/CR00000000000000no1?region=FI",
+              "format": "image",
+              "first_shown": "2026-09-14",
+              "last_shown": "2026-11-25"
+            }
+          ]
+        },
+        "meta": {
+          "status": "ok",
+          "page_id": "100000000000002",
+          "page_name": "Norrvalo",
+          "count": 12,
+          "capped": false,
+          "oldest": "2026-07-20",
+          "fetched": "2026-11-26",
+          "source": "Meta Ad Library API",
+          "ads": [
+            {
+              "id": "9000000000010",
+              "url": "https://www.facebook.com/ads/library/?id=9000000000010",
+              "stopped": "",
+              "platforms": [
+                "facebook",
+                "instagram"
+              ],
+              "page_name": "Norrvalo",
+              "text": "NIS2 koskee nyt myös alihankkijoita. Lataa tarkistuslista ja katso, mitä teiltä vaaditaan.",
+              "headline": "NIS2-tarkistuslista",
+              "started": "2026-07-20"
+            },
+            {
+              "id": "9000000000011",
+              "url": "https://www.facebook.com/ads/library/?id=9000000000011",
+              "stopped": "",
+              "platforms": [
+                "facebook",
+                "instagram"
+              ],
+              "page_name": "Norrvalo",
+              "text": "Koko IT yhdeltä kumppanilta, 14 toimipistettä ympäri Suomen.",
+              "headline": "Pyydä tarjous",
+              "started": "2026-09-02"
+            }
+          ]
+        },
+        "linkedin": {
+          "status": "not_fetched"
+        }
+      }
+    },
+    {
+      "name": "Sinikaari IT",
+      "domain": "sinikaari.example",
+      "own": false,
+      "source": "named",
+      "why": "Sama alue ja sama asiakaskoko. Ei omaa tietoturvatiimiä.",
+      "google": {
+        "top10": 8,
+        "byGroup": [
+          2,
+          3,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "hits": [
+          {
+            "keyword": "it-palvelut yritykselle",
+            "group": "IT-ulkoistus",
+            "rank": 1,
+            "url": "https://sinikaari.example/palvelut/it-ulkoistus",
+            "crumb": "https://sinikaari.example › palvelut/it-ulkoistus",
+            "title": "IT-ulkoistus | Sinikaari IT"
+          },
+          {
+            "keyword": "ulkoistettu it-osasto",
+            "group": "IT-ulkoistus",
+            "rank": 2,
+            "url": "https://sinikaari.example/palvelut/it-ulkoistus",
+            "crumb": "https://sinikaari.example › palvelut/it-ulkoistus",
+            "title": "IT-ulkoistus | Sinikaari IT"
+          },
+          {
+            "keyword": "it-tuki hinta",
+            "group": "Hintahaut",
+            "rank": 3,
+            "url": "https://sinikaari.example/hinnasto",
+            "crumb": "https://sinikaari.example › hinnasto",
+            "title": "Hintahaut | Sinikaari IT"
+          },
+          {
+            "keyword": "m365 ylläpito",
+            "group": "Microsoft 365 yrityksille",
+            "rank": 6,
+            "url": "https://sinikaari.example/microsoft-365-yrityksille",
+            "crumb": "https://sinikaari.example › microsoft-365-yrityksille",
+            "title": "Microsoft 365 yrityksille | Sinikaari IT"
+          },
+          {
+            "keyword": "it-tuki yrityksille",
+            "group": "IT-tuki yrityksille",
+            "rank": 7,
+            "url": "https://sinikaari.example/it-tuki-yrityksille",
+            "crumb": "https://sinikaari.example › it-tuki-yrityksille",
+            "title": "IT-tuki yrityksille | Sinikaari IT"
+          },
+          {
+            "keyword": "etätuki yritykselle",
+            "group": "IT-tuki yrityksille",
+            "rank": 8,
+            "url": "https://sinikaari.example/it-tuki-yrityksille",
+            "crumb": "https://sinikaari.example › it-tuki-yrityksille",
+            "title": "IT-tuki yrityksille | Sinikaari IT"
+          },
+          {
+            "keyword": "it-tuki tampere",
+            "group": "IT-tuki yrityksille",
+            "rank": 10,
+            "url": "https://sinikaari.example/it-tuki-yrityksille",
+            "crumb": "https://sinikaari.example › it-tuki-yrityksille",
+            "title": "IT-tuki yrityksille | Sinikaari IT"
+          },
+          {
+            "keyword": "microsoft 365 käyttöönotto",
+            "group": "Microsoft 365 yrityksille",
+            "rank": 10,
+            "url": "https://sinikaari.example/microsoft-365-yrityksille",
+            "crumb": "https://sinikaari.example › microsoft-365-yrityksille",
+            "title": "Microsoft 365 yrityksille | Sinikaari IT"
+          }
+        ]
+      },
+      "ai": {
+        "answers": 11,
+        "share": 31,
+        "cited": 11,
+        "byEngine": {
+          "chatgpt": 2,
+          "gemini": 5,
+          "aimode": 4
+        },
+        "byQuestion": [
+          3,
+          0,
+          0,
+          0,
+          6,
+          2
+        ],
+        "quotes": [
+          {
+            "engine": "gemini",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Sinikaari IT: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta."
+          },
+          {
+            "engine": "gemini",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Sinikaari IT: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta."
+          },
+          {
+            "engine": "aimode",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Sinikaari IT: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta."
+          },
+          {
+            "engine": "chatgpt",
+            "question": "Mistä IT-tuki yritykselle Tampereella?",
+            "quote": "- Sinikaari IT: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta."
+          }
+        ]
+      },
+      "ads": {
+        "google": {
+          "status": "ok",
+          "count": 9,
+          "capped": false,
+          "formats": {
+            "text": 9
+          },
+          "oldest": "2026-09-02",
+          "advertisers": [
+            {
+              "id": "AR0000000000000000si",
+              "name": "Sinikaari IT"
+            }
+          ],
+          "fetched": "2026-11-26",
+          "source": "DataForSEO (Google Ads Transparency)",
+          "ads": [
+            {
+              "id": "CR00000000000000si0",
+              "advertiser_id": "AR0000000000000000si",
+              "advertiser": "Sinikaari IT",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000si/creative/CR00000000000000si0?region=FI",
+              "format": "text",
+              "first_shown": "2026-09-02",
+              "last_shown": "2026-11-25"
+            },
+            {
+              "id": "CR00000000000000si1",
+              "advertiser_id": "AR0000000000000000si",
+              "advertiser": "Sinikaari IT",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000si/creative/CR00000000000000si1?region=FI",
+              "format": "text",
+              "first_shown": "2026-09-14",
+              "last_shown": "2026-11-25"
+            }
+          ]
+        },
+        "meta": {
+          "status": "ok",
+          "page_id": "100000000000003",
+          "page_name": "Sinikaari IT",
+          "count": 7,
+          "capped": false,
+          "oldest": "2026-08-25",
+          "fetched": "2026-11-26",
+          "source": "Meta Ad Library API",
+          "ads": [
+            {
+              "id": "9000000000020",
+              "url": "https://www.facebook.com/ads/library/?id=9000000000020",
+              "stopped": "",
+              "platforms": [
+                "facebook",
+                "instagram"
+              ],
+              "page_name": "Sinikaari IT",
+              "text": "IT-tuki, joka vastaa puhelimeen. Tampereelta, pirkanmaalaisille yrityksille.",
+              "headline": "Varaa maksuton kartoituskäynti",
+              "started": "2026-08-25"
+            }
+          ]
+        },
+        "linkedin": {
+          "status": "not_fetched"
+        }
+      }
+    },
+    {
+      "name": "Routaverkko",
+      "domain": "routaverkko.example",
+      "own": false,
+      "source": "list",
+      "why": "Listalla toisena: mainittiin 16 vastauksessa 36:sta. Myy kartoitusta ja valvontaa, ei IT-ulkoistusta.",
+      "google": {
+        "top10": 10,
+        "byGroup": [
+          0,
+          0,
+          2,
+          3,
+          4,
+          0,
+          1
+        ],
+        "hits": [
+          {
+            "keyword": "kyberturvavalvonta yritykselle",
+            "group": "Tietoturvavalvonta (SOC)",
+            "rank": 2,
+            "url": "https://routaverkko.example/soc-palvelu",
+            "crumb": "https://routaverkko.example › soc-palvelu",
+            "title": "Tietoturvavalvonta (SOC) | Routaverkko"
+          },
+          {
+            "keyword": "tietoturvavalvonta",
+            "group": "Tietoturvavalvonta (SOC)",
+            "rank": 5,
+            "url": "https://routaverkko.example/soc-palvelu",
+            "crumb": "https://routaverkko.example › soc-palvelu",
+            "title": "Tietoturvavalvonta (SOC) | Routaverkko"
+          },
+          {
+            "keyword": "nis2 pk-yritys",
+            "group": "NIS2",
+            "rank": 5,
+            "url": "https://routaverkko.example/nis2-vaatimukset",
+            "crumb": "https://routaverkko.example › nis2-vaatimukset",
+            "title": "NIS2 | Routaverkko"
+          },
+          {
+            "keyword": "nis2 tarkistuslista",
+            "group": "NIS2",
+            "rank": 6,
+            "url": "https://routaverkko.example/nis2-vaatimukset",
+            "crumb": "https://routaverkko.example › nis2-vaatimukset",
+            "title": "NIS2 | Routaverkko"
+          },
+          {
+            "keyword": "nis2 arviointi",
+            "group": "NIS2",
+            "rank": 8,
+            "url": "https://routaverkko.example/nis2-vaatimukset",
+            "crumb": "https://routaverkko.example › nis2-vaatimukset",
+            "title": "NIS2 | Routaverkko"
+          },
+          {
+            "keyword": "tietoturvakartoitus",
+            "group": "Tietoturvakartoitus",
+            "rank": 9,
+            "url": "https://routaverkko.example/tietoturvakartoitus",
+            "crumb": "https://routaverkko.example › tietoturvakartoitus",
+            "title": "Tietoturvakartoitus | Routaverkko"
+          },
+          {
+            "keyword": "tietoturva-auditointi",
+            "group": "Tietoturvakartoitus",
+            "rank": 10,
+            "url": "https://routaverkko.example/tietoturvakartoitus",
+            "crumb": "https://routaverkko.example › tietoturvakartoitus",
+            "title": "Tietoturvakartoitus | Routaverkko"
+          },
+          {
+            "keyword": "soc-palvelu",
+            "group": "Tietoturvavalvonta (SOC)",
+            "rank": 10,
+            "url": "https://routaverkko.example/soc-palvelu",
+            "crumb": "https://routaverkko.example › soc-palvelu",
+            "title": "Tietoturvavalvonta (SOC) | Routaverkko"
+          },
+          {
+            "keyword": "nis2 vaatimukset",
+            "group": "NIS2",
+            "rank": 10,
+            "url": "https://routaverkko.example/nis2-vaatimukset",
+            "crumb": "https://routaverkko.example › nis2-vaatimukset",
+            "title": "NIS2 | Routaverkko"
+          },
+          {
+            "keyword": "it-ulkoistus hinta",
+            "group": "Hintahaut",
+            "rank": 10,
+            "url": "https://routaverkko.example/hinnat",
+            "crumb": "https://routaverkko.example › hinnat",
+            "title": "Hintahaut | Routaverkko"
+          }
+        ]
+      },
+      "ai": {
+        "answers": 16,
+        "share": 44,
+        "cited": 16,
+        "byEngine": {
+          "chatgpt": 6,
+          "gemini": 6,
+          "aimode": 4
+        },
+        "byQuestion": [
+          0,
+          4,
+          6,
+          5,
+          0,
+          1
+        ],
+        "quotes": [
+          {
+            "engine": "chatgpt",
+            "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+            "quote": "- Routaverkko: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia."
+          },
+          {
+            "engine": "chatgpt",
+            "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+            "quote": "- Routaverkko: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia."
+          },
+          {
+            "engine": "gemini",
+            "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+            "quote": "- Routaverkko: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia."
+          },
+          {
+            "engine": "gemini",
+            "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+            "quote": "- Routaverkko: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia."
+          }
+        ]
+      },
+      "ads": {
+        "google": {
+          "status": "ok",
+          "count": 14,
+          "capped": false,
+          "formats": {
+            "text": 14
+          },
+          "oldest": "2026-05-11",
+          "advertisers": [
+            {
+              "id": "AR0000000000000000ro",
+              "name": "Routaverkko"
+            }
+          ],
+          "fetched": "2026-11-26",
+          "source": "DataForSEO (Google Ads Transparency)",
+          "ads": [
+            {
+              "id": "CR00000000000000ro0",
+              "advertiser_id": "AR0000000000000000ro",
+              "advertiser": "Routaverkko",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ro/creative/CR00000000000000ro0?region=FI",
+              "format": "text",
+              "first_shown": "2026-05-11",
+              "last_shown": "2026-11-25"
+            },
+            {
+              "id": "CR00000000000000ro1",
+              "advertiser_id": "AR0000000000000000ro",
+              "advertiser": "Routaverkko",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ro/creative/CR00000000000000ro1?region=FI",
+              "format": "text",
+              "first_shown": "2026-09-14",
+              "last_shown": "2026-11-25"
+            }
+          ]
+        },
+        "meta": {
+          "status": "no_ads",
+          "count": 0,
+          "fetched": "2026-11-26",
+          "source": "Meta Ad Library API",
+          "ads": []
+        },
+        "linkedin": {
+          "status": "not_fetched"
+        }
+      }
+    },
+    {
+      "name": "Havukallio Data",
+      "domain": "havukallio.example",
+      "own": false,
+      "source": "list",
+      "why": "Listalla: kymmenen kärjessä 10 hakusanalla. Julkinen hinnasto kuten teillä.",
+      "google": {
+        "top10": 10,
+        "byGroup": [
+          2,
+          1,
+          0,
+          0,
+          1,
+          3,
+          3
+        ],
+        "hits": [
+          {
+            "keyword": "it-ulkoistus hinta",
+            "group": "Hintahaut",
+            "rank": 3,
+            "url": "https://havukallio.example/hinnasto",
+            "crumb": "https://havukallio.example › hinnasto",
+            "title": "Hintahaut | Havukallio Data"
+          },
+          {
+            "keyword": "tietoturvakartoitus hinta",
+            "group": "Hintahaut",
+            "rank": 4,
+            "url": "https://havukallio.example/hinnasto",
+            "crumb": "https://havukallio.example › hinnasto",
+            "title": "Hintahaut | Havukallio Data"
+          },
+          {
+            "keyword": "microsoft 365 käyttöönotto",
+            "group": "Microsoft 365 yrityksille",
+            "rank": 5,
+            "url": "https://havukallio.example/microsoft-365-yrityksille",
+            "crumb": "https://havukallio.example › microsoft-365-yrityksille",
+            "title": "Microsoft 365 yrityksille | Havukallio Data"
+          },
+          {
+            "keyword": "etätuki yritykselle",
+            "group": "IT-tuki yrityksille",
+            "rank": 7,
+            "url": "https://havukallio.example/it-tuki-yrityksille",
+            "crumb": "https://havukallio.example › it-tuki-yrityksille",
+            "title": "IT-tuki yrityksille | Havukallio Data"
+          },
+          {
+            "keyword": "it ulkoistus",
+            "group": "IT-ulkoistus",
+            "rank": 8,
+            "url": "https://havukallio.example/it-ulkoistus",
+            "crumb": "https://havukallio.example › it-ulkoistus",
+            "title": "IT-ulkoistus | Havukallio Data"
+          },
+          {
+            "keyword": "nis2 vaatimukset",
+            "group": "NIS2",
+            "rank": 8,
+            "url": "https://havukallio.example/nis2",
+            "crumb": "https://havukallio.example › nis2",
+            "title": "NIS2 | Havukallio Data"
+          },
+          {
+            "keyword": "m365 ylläpito",
+            "group": "Microsoft 365 yrityksille",
+            "rank": 9,
+            "url": "https://havukallio.example/microsoft-365-yrityksille",
+            "crumb": "https://havukallio.example › microsoft-365-yrityksille",
+            "title": "Microsoft 365 yrityksille | Havukallio Data"
+          },
+          {
+            "keyword": "it-tuki hinta",
+            "group": "Hintahaut",
+            "rank": 9,
+            "url": "https://havukallio.example/hinnasto",
+            "crumb": "https://havukallio.example › hinnasto",
+            "title": "Hintahaut | Havukallio Data"
+          },
+          {
+            "keyword": "it-ulkoistus pk-yritys",
+            "group": "IT-ulkoistus",
+            "rank": 10,
+            "url": "https://havukallio.example/it-ulkoistus",
+            "crumb": "https://havukallio.example › it-ulkoistus",
+            "title": "IT-ulkoistus | Havukallio Data"
+          },
+          {
+            "keyword": "microsoft 365 yritykselle",
+            "group": "Microsoft 365 yrityksille",
+            "rank": 10,
+            "url": "https://havukallio.example/microsoft-365-yrityksille",
+            "crumb": "https://havukallio.example › microsoft-365-yrityksille",
+            "title": "Microsoft 365 yrityksille | Havukallio Data"
+          }
+        ]
+      },
+      "ai": {
+        "answers": 7,
+        "share": 19,
+        "cited": 7,
+        "byEngine": {
+          "chatgpt": 2,
+          "gemini": 2,
+          "aimode": 3
+        },
+        "byQuestion": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "quotes": [
+          {
+            "engine": "aimode",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Havukallio Data: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti."
+          },
+          {
+            "engine": "aimode",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Havukallio Data: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti."
+          },
+          {
+            "engine": "chatgpt",
+            "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+            "quote": "- Havukallio Data: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti."
+          },
+          {
+            "engine": "chatgpt",
+            "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+            "quote": "- Havukallio Data: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti."
+          }
+        ]
+      },
+      "ads": {
+        "google": {
+          "status": "ok",
+          "count": 22,
+          "capped": false,
+          "formats": {
+            "text": 15,
+            "image": 7
+          },
+          "oldest": "2025-08-20",
+          "advertisers": [
+            {
+              "id": "AR0000000000000000ha",
+              "name": "Havukallio Data"
+            }
+          ],
+          "fetched": "2026-11-26",
+          "source": "DataForSEO (Google Ads Transparency)",
+          "ads": [
+            {
+              "id": "CR00000000000000ha0",
+              "advertiser_id": "AR0000000000000000ha",
+              "advertiser": "Havukallio Data",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ha/creative/CR00000000000000ha0?region=FI",
+              "format": "text",
+              "first_shown": "2025-08-20",
+              "last_shown": "2026-11-25"
+            },
+            {
+              "id": "CR00000000000000ha1",
+              "advertiser_id": "AR0000000000000000ha",
+              "advertiser": "Havukallio Data",
+              "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ha/creative/CR00000000000000ha1?region=FI",
+              "format": "image",
+              "first_shown": "2026-09-14",
+              "last_shown": "2026-11-25"
+            }
+          ]
+        },
+        "meta": {
+          "status": "ok",
+          "page_id": "100000000000005",
+          "page_name": "Havukallio Data",
+          "count": 18,
+          "capped": false,
+          "oldest": "2025-08-21",
+          "fetched": "2026-11-26",
+          "source": "Meta Ad Library API",
+          "ads": [
+            {
+              "id": "9000000000040",
+              "url": "https://www.facebook.com/ads/library/?id=9000000000040",
+              "stopped": "",
+              "platforms": [
+                "facebook",
+                "instagram"
+              ],
+              "page_name": "Havukallio Data",
+              "text": "IT alkaen 69 €/käyttäjä/kk. Kolme pakettia, hinnat näkyvät sivulla. Laske hintanne minuutissa.",
+              "headline": "Laske hintanne",
+              "started": "2025-08-21"
+            },
+            {
+              "id": "9000000000041",
+              "url": "https://www.facebook.com/ads/library/?id=9000000000041",
+              "stopped": "",
+              "platforms": [
+                "facebook",
+                "instagram"
+              ],
+              "page_name": "Havukallio Data",
+              "text": "Microsoft 365 yrityksellenne kiinteään kuukausihintaan.",
+              "headline": "Katso paketit",
+              "started": "2026-10-05"
+            }
+          ]
+        },
+        "linkedin": {
+          "status": "not_fetched"
+        }
+      }
+    },
+    {
+      "name": "Kaarnatuki",
+      "domain": "kaarnatuki.example",
+      "own": false,
+      "source": "list",
+      "why": "Listalla: näkyy IT-tuen ja hinnan hauissa. Asiakkaat alle 30 hengen yrityksiä.",
+      "google": {
+        "top10": 6,
+        "byGroup": [
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "hits": [
+          {
+            "keyword": "ulkoistettu it-osasto",
+            "group": "IT-ulkoistus",
+            "rank": 1,
+            "url": "https://kaarnatuki.example/it-ulkoistus",
+            "crumb": "https://kaarnatuki.example › it-ulkoistus",
+            "title": "IT-ulkoistus | Kaarnatuki"
+          },
+          {
+            "keyword": "it-tuki tampere",
+            "group": "IT-tuki yrityksille",
+            "rank": 2,
+            "url": "https://kaarnatuki.example/it-tuki-yrityksille",
+            "crumb": "https://kaarnatuki.example › it-tuki-yrityksille",
+            "title": "IT-tuki yrityksille | Kaarnatuki"
+          },
+          {
+            "keyword": "etätuki yritykselle",
+            "group": "IT-tuki yrityksille",
+            "rank": 4,
+            "url": "https://kaarnatuki.example/it-tuki-yrityksille",
+            "crumb": "https://kaarnatuki.example › it-tuki-yrityksille",
+            "title": "IT-tuki yrityksille | Kaarnatuki"
+          },
+          {
+            "keyword": "tietoturvakartoitus hinta",
+            "group": "Hintahaut",
+            "rank": 5,
+            "url": "https://kaarnatuki.example/hinnasto",
+            "crumb": "https://kaarnatuki.example › hinnasto",
+            "title": "Hintahaut | Kaarnatuki"
+          },
+          {
+            "keyword": "it-tuki hinta",
+            "group": "Hintahaut",
+            "rank": 6,
+            "url": "https://kaarnatuki.example/hinnasto",
+            "crumb": "https://kaarnatuki.example › hinnasto",
+            "title": "Hintahaut | Kaarnatuki"
+          },
+          {
+            "keyword": "microsoft 365 käyttöönotto",
+            "group": "Microsoft 365 yrityksille",
+            "rank": 8,
+            "url": "https://kaarnatuki.example/microsoft-365-yrityksille",
+            "crumb": "https://kaarnatuki.example › microsoft-365-yrityksille",
+            "title": "Microsoft 365 yrityksille | Kaarnatuki"
+          }
+        ]
+      },
+      "ai": {
+        "answers": 3,
+        "share": 8,
+        "cited": 3,
+        "byEngine": {
+          "chatgpt": 2,
+          "gemini": 0,
+          "aimode": 1
+        },
+        "byQuestion": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "quotes": [
+          {
+            "engine": "aimode",
+            "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+            "quote": "- Kaarnatuki: pieni IT-tuki pääkaupunkiseudulla alle 30 hengen yrityksille."
+          },
+          {
+            "engine": "chatgpt",
+            "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+            "quote": "- Kaarnatuki: pieni IT-tuki pääkaupunkiseudulla alle 30 hengen yrityksille."
+          },
+          {
+            "engine": "chatgpt",
+            "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+            "quote": "- Kaarnatuki: pieni IT-tuki pääkaupunkiseudulla alle 30 hengen yrityksille."
+          }
+        ]
+      },
+      "ads": {
+        "google": {
+          "status": "no_ads",
+          "count": 0,
+          "fetched": "2026-11-26",
+          "source": "DataForSEO (Google Ads Transparency)",
+          "ads": []
+        },
+        "meta": {
+          "status": "no_ads",
+          "count": 0,
+          "fetched": "2026-11-26",
+          "source": "Meta Ad Library API",
+          "ads": []
+        },
+        "linkedin": {
+          "status": "not_fetched"
+        }
+      }
+    }
+  ],
+  "alsoSeen": [
+    {
+      "name": "Lumipolku IT",
+      "domain": "lumipolku.example",
+      "google": 8,
+      "ai": 3
+    },
+    {
+      "name": "Teräsvirta Systems",
+      "domain": "terasvirta.example",
+      "google": 7,
+      "ai": 3
+    },
+    {
+      "name": "Hallanreuna",
+      "domain": "hallanreuna.example",
+      "google": 5,
+      "ai": 0
+    },
+    {
+      "name": "Verkkoneuvos",
+      "domain": "verkkoneuvos.example",
+      "google": 5,
+      "ai": 0
+    },
+    {
+      "name": "Pilvikaari",
+      "domain": "pilvikaari.example",
+      "google": 3,
+      "ai": 0
+    }
+  ],
+  "otherSites": [
+    {
+      "name": "tukipiste.example",
+      "domain": "tukipiste.example",
+      "google": 18,
+      "ai": 0
+    },
+    {
+      "name": "verkkolehti.example",
+      "domain": "verkkolehti.example",
+      "google": 18,
+      "ai": 0
+    },
+    {
+      "name": "it-vertailu.example",
+      "domain": "it-vertailu.example",
+      "google": 17,
+      "ai": 0
+    },
+    {
+      "name": "konesali.example",
+      "domain": "konesali.example",
+      "google": 17,
+      "ai": 0
+    },
+    {
+      "name": "pilvineuvonta.example",
+      "domain": "pilvineuvonta.example",
+      "google": 17,
+      "ai": 0
+    }
+  ],
+  "sources": [
+    {
+      "domain": "norrvalo.example",
+      "answers": 22,
+      "company": "Norrvalo"
+    },
+    {
+      "domain": "routaverkko.example",
+      "answers": 16,
+      "company": "Routaverkko"
+    },
+    {
+      "domain": "it-vertailu.example",
+      "answers": 12,
+      "company": ""
+    },
+    {
+      "domain": "yritysopas.example",
+      "answers": 12,
+      "company": ""
+    },
+    {
+      "domain": "talousviesti.example",
+      "answers": 12,
+      "company": ""
+    },
+    {
+      "domain": "sinikaari.example",
+      "answers": 11,
+      "company": "Sinikaari IT"
+    },
+    {
+      "domain": "kuuranta.example",
+      "answers": 7,
+      "company": "Kuuranta IT Oy"
+    },
+    {
+      "domain": "havukallio.example",
+      "answers": 7,
+      "company": "Havukallio Data"
+    },
+    {
+      "domain": "lumipolku.example",
+      "answers": 3,
+      "company": ""
+    },
+    {
+      "domain": "terasvirta.example",
+      "answers": 3,
+      "company": ""
+    },
+    {
+      "domain": "kaarnatuki.example",
+      "answers": 3,
+      "company": "Kaarnatuki"
+    }
+  ]
+}

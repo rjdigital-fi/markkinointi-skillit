@@ -1,0 +1,974 @@
+[
+  {
+    "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+    "engine": "chatgpt",
+    "run": 1,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Lumipolku IT**: IT-ulkoistusta ja laitepalvelua pk-yrityksille Etelä-Suomessa.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "lumipolku.example",
+        "url": "https://lumipolku.example/",
+        "title": "Lumipolku IT"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+    "engine": "chatgpt",
+    "run": 2,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Teräsvirta Systems**: tietoturvan konsultointia ja auditointeja teollisuusyrityksille.\n- **Lumipolku IT**: IT-ulkoistusta ja laitepalvelua pk-yrityksille Etelä-Suomessa.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "terasvirta.example",
+        "url": "https://terasvirta.example/",
+        "title": "Teräsvirta Systems"
+      },
+      {
+        "domain": "lumipolku.example",
+        "url": "https://lumipolku.example/",
+        "title": "Lumipolku IT"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+    "engine": "gemini",
+    "run": 1,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+    "engine": "gemini",
+    "run": 2,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n- **Kuuranta IT**: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "kuuranta.example",
+        "url": "https://kuuranta.example/",
+        "title": "Kuuranta IT"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+    "engine": "aimode",
+    "run": 1,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n- **Havukallio Data**: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "havukallio.example",
+        "url": "https://havukallio.example/",
+        "title": "Havukallio Data"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+    "engine": "aimode",
+    "run": 2,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Havukallio Data**: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti.\n- **Kaarnatuki**: pieni IT-tuki pääkaupunkiseudulla alle 30 hengen yrityksille.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "havukallio.example",
+        "url": "https://havukallio.example/",
+        "title": "Havukallio Data"
+      },
+      {
+        "domain": "kaarnatuki.example",
+        "url": "https://kaarnatuki.example/",
+        "title": "Kaarnatuki"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+    "engine": "chatgpt",
+    "run": 1,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Teräsvirta Systems**: tietoturvan konsultointia ja auditointeja teollisuusyrityksille.\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "terasvirta.example",
+        "url": "https://terasvirta.example/",
+        "title": "Teräsvirta Systems"
+      },
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+    "engine": "chatgpt",
+    "run": 2,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+    "engine": "gemini",
+    "run": 1,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n- **Kuuranta IT**: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "kuuranta.example",
+        "url": "https://kuuranta.example/",
+        "title": "Kuuranta IT"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+    "engine": "gemini",
+    "run": 2,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n- **Kuuranta IT**: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "kuuranta.example",
+        "url": "https://kuuranta.example/",
+        "title": "Kuuranta IT"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+    "engine": "aimode",
+    "run": 1,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Kuuranta IT**: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "kuuranta.example",
+        "url": "https://kuuranta.example/",
+        "title": "Kuuranta IT"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+    "engine": "aimode",
+    "run": 2,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Kuka auttaa pk-yritystä NIS2-vaatimusten kanssa?",
+    "engine": "chatgpt",
+    "run": 1,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Kuka auttaa pk-yritystä NIS2-vaatimusten kanssa?",
+    "engine": "chatgpt",
+    "run": 2,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Kuka auttaa pk-yritystä NIS2-vaatimusten kanssa?",
+    "engine": "gemini",
+    "run": 1,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Kuka auttaa pk-yritystä NIS2-vaatimusten kanssa?",
+    "engine": "gemini",
+    "run": 2,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Kuka auttaa pk-yritystä NIS2-vaatimusten kanssa?",
+    "engine": "aimode",
+    "run": 1,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Kuka auttaa pk-yritystä NIS2-vaatimusten kanssa?",
+    "engine": "aimode",
+    "run": 2,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n- **Teräsvirta Systems**: tietoturvan konsultointia ja auditointeja teollisuusyrityksille.\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "terasvirta.example",
+        "url": "https://terasvirta.example/",
+        "title": "Teräsvirta Systems"
+      },
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mitkä yritykset tarjoavat tietoturvavalvontaa (SOC) pk-yrityksille?",
+    "engine": "chatgpt",
+    "run": 1,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Kuuranta IT**: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "kuuranta.example",
+        "url": "https://kuuranta.example/",
+        "title": "Kuuranta IT"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mitkä yritykset tarjoavat tietoturvavalvontaa (SOC) pk-yrityksille?",
+    "engine": "chatgpt",
+    "run": 2,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mitkä yritykset tarjoavat tietoturvavalvontaa (SOC) pk-yrityksille?",
+    "engine": "gemini",
+    "run": 1,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mitkä yritykset tarjoavat tietoturvavalvontaa (SOC) pk-yrityksille?",
+    "engine": "gemini",
+    "run": 2,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mitkä yritykset tarjoavat tietoturvavalvontaa (SOC) pk-yrityksille?",
+    "engine": "aimode",
+    "run": 1,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mitkä yritykset tarjoavat tietoturvavalvontaa (SOC) pk-yrityksille?",
+    "engine": "aimode",
+    "run": 2,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä IT-tuki yritykselle Tampereella?",
+    "engine": "chatgpt",
+    "run": 1,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä IT-tuki yritykselle Tampereella?",
+    "engine": "chatgpt",
+    "run": 2,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä IT-tuki yritykselle Tampereella?",
+    "engine": "gemini",
+    "run": 1,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Lumipolku IT**: IT-ulkoistusta ja laitepalvelua pk-yrityksille Etelä-Suomessa.\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "lumipolku.example",
+        "url": "https://lumipolku.example/",
+        "title": "Lumipolku IT"
+      },
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä IT-tuki yritykselle Tampereella?",
+    "engine": "gemini",
+    "run": 2,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä IT-tuki yritykselle Tampereella?",
+    "engine": "aimode",
+    "run": 1,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Mistä IT-tuki yritykselle Tampereella?",
+    "engine": "aimode",
+    "run": 2,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Kuuranta IT**: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille.\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "kuuranta.example",
+        "url": "https://kuuranta.example/",
+        "title": "Kuuranta IT"
+      },
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+    "engine": "chatgpt",
+    "run": 1,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Kaarnatuki**: pieni IT-tuki pääkaupunkiseudulla alle 30 hengen yrityksille.\n- **Havukallio Data**: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "kaarnatuki.example",
+        "url": "https://kaarnatuki.example/",
+        "title": "Kaarnatuki"
+      },
+      {
+        "domain": "havukallio.example",
+        "url": "https://havukallio.example/",
+        "title": "Havukallio Data"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+    "engine": "chatgpt",
+    "run": 2,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Norrvalo**: valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.\n- **Havukallio Data**: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti.\n- **Kaarnatuki**: pieni IT-tuki pääkaupunkiseudulla alle 30 hengen yrityksille.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "norrvalo.example",
+        "url": "https://norrvalo.example/",
+        "title": "Norrvalo"
+      },
+      {
+        "domain": "havukallio.example",
+        "url": "https://havukallio.example/",
+        "title": "Havukallio Data"
+      },
+      {
+        "domain": "kaarnatuki.example",
+        "url": "https://kaarnatuki.example/",
+        "title": "Kaarnatuki"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+    "engine": "gemini",
+    "run": 1,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Havukallio Data**: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti.\n- **Routaverkko**: erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "havukallio.example",
+        "url": "https://havukallio.example/",
+        "title": "Havukallio Data"
+      },
+      {
+        "domain": "routaverkko.example",
+        "url": "https://routaverkko.example/",
+        "title": "Routaverkko"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+    "engine": "gemini",
+    "run": 2,
+    "text": "Vaihtoehtoja on useita. Näistä on julkista tietoa:\n\n- **Havukallio Data**: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti.\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n\nTarkista vasteajat, sopimuksen kesto ja se, kuka vastaa tietoturvasta.",
+    "sources": [
+      {
+        "domain": "havukallio.example",
+        "url": "https://havukallio.example/",
+        "title": "Havukallio Data"
+      },
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "it-vertailu.example",
+        "url": "https://it-vertailu.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+    "engine": "aimode",
+    "run": 1,
+    "text": "Tässä muutama vaihtoehto, joita kannattaa vertailla:\n\n- **Kuuranta IT**: tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille.\n- **Sinikaari IT**: pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.\n\nHinnat ja sisällöt vaihtelevat, joten tarkista ne yrityksen omalta sivulta.",
+    "sources": [
+      {
+        "domain": "kuuranta.example",
+        "url": "https://kuuranta.example/",
+        "title": "Kuuranta IT"
+      },
+      {
+        "domain": "sinikaari.example",
+        "url": "https://sinikaari.example/",
+        "title": "Sinikaari IT"
+      },
+      {
+        "domain": "yritysopas.example",
+        "url": "https://yritysopas.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  },
+  {
+    "question": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+    "engine": "aimode",
+    "run": 2,
+    "text": "Suomessa tähän tarpeeseen mainitaan usein nämä yritykset:\n\n- **Havukallio Data**: selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti.\n\nPyydä tarjous vähintään kahdelta ja vertaa, mitä kuukausihinta sisältää.",
+    "sources": [
+      {
+        "domain": "havukallio.example",
+        "url": "https://havukallio.example/",
+        "title": "Havukallio Data"
+      },
+      {
+        "domain": "talousviesti.example",
+        "url": "https://talousviesti.example/it-palvelut",
+        "title": ""
+      }
+    ],
+    "searches": [],
+    "brands": [],
+    "date": "2026-11-26",
+    "source": "DataForSEO"
+  }
+]

@@ -9,8 +9,8 @@
     {
       "name": "rjdigital",
       "source": "./",
-      "description": "Free marketing skills for Finnish service companies, by RJ Digital. Company context first: brand, target group and company facts in plain files every other skill reads, each fact marked confirmed, derived or open. Keyword research with real data from the SEO, SEM or GEO tool you already use (Semrush, Ahrefs, SE Ranking, DataForSEO, Google Ads, SearchApi, SerpApi, HasData, Cloro, any other MCP or API, or a CSV export). An AI visibility check with real answers from ChatGPT, Gemini, Google AI Mode and Perplexity. Every skill first fits the work to the kind of company using it.",
-      "version": "0.6.0",
+      "description": "Free marketing skills for Finnish service companies, by RJ Digital. Company context first: brand, target group and company facts in plain files every other skill reads, each fact marked confirmed, derived or open. Keyword research with real data from the SEO, SEM or GEO tool you already use (Semrush, Ahrefs, SE Ranking, DataForSEO, Google Ads, SearchApi, SerpApi, HasData, Cloro, any other MCP or API, or a CSV export). An AI visibility check with real answers from ChatGPT, Gemini, Google AI Mode and Perplexity. A competitor mapping from public data: the owner picks five from a list of ten candidates or names their own, and the report shows what each company says, charges, where it is seen in Google and AI answers, and its ads of the last 30 days from Google's and Meta's ad libraries. Every skill first fits the work to the kind of company using it.",
+      "version": "0.7.0",
       "author": {
         "name": "RJ Digital",
         "url": "https://rjdigital.fi"
@@ -30,7 +30,10 @@
         "brand",
         "tone-of-voice",
         "icp",
-        "yrityskonteksti"
+        "yrityskonteksti",
+        "competitor-analysis",
+        "kilpailijakartoitus",
+        "ad-library"
       ]
     }
   ]

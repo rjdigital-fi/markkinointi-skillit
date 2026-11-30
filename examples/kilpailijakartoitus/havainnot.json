@@ -1,0 +1,120 @@
+{
+  "titles": {
+    "situation": "Näytte kartoitus- ja hintahauissa. Tekoäly nimeää teidät joka viidennessä vastauksessa.",
+    "difference": "Neljästä erottavasta asiastanne yksi on vain teidän",
+    "prices": "Viisi kuudesta kertoo hinnan. Valvonnan hinnan kertoo vain Routaverkko.",
+    "ads": "Viisi kuudesta mainostaa Googlessa, kolme Metassa"
+  },
+  "takes": [
+    {
+      "title": "Missä näytte",
+      "text": "Tietoturvakartoitus: kaikki kolme hakusanaa kymmenen kärjessä. Kiinteä 4 900 € on sivulla, ja tekoäly toistaa sen."
+    },
+    {
+      "title": "Missä muut näkyvät",
+      "text": "NIS2 ja tietoturvavalvonta: Routaverkko ja Norrvalo ovat lähes jokaisessa haussa ja vastauksessa. Teillä on palvelut, mutta ne eivät näy."
+    },
+    {
+      "title": "Mitä kukaan muu ei sano",
+      "text": "”IT ja tietoturva yhdellä sopimuksella” on vain teidän viestinne. Yksikään viidestä ei lupaa samaa."
+    }
+  ],
+  "differentiation": [
+    {
+      "claim": "IT ja tietoturva yhdellä sopimuksella",
+      "who": "",
+      "note": "Norrvalo myy molempia, mutta erillisinä palveluina ja eri sopimuksilla.",
+      "only": true
+    },
+    {
+      "claim": "Oma tietoturvatiimi samassa talossa",
+      "who": "Norrvalo, Routaverkko",
+      "note": "Sinikaari IT ja Havukallio Data mainitsevat valvonnan, mutta eivät omaa tiimiä.",
+      "only": false
+    },
+    {
+      "claim": "Nimetty asiantuntija jokaiselle asiakkaalle",
+      "who": "Sinikaari IT, Kaarnatuki",
+      "note": "Kolme yritystä sanoo saman lähes samoin sanoin.",
+      "only": false
+    },
+    {
+      "claim": "Kiinteä kuukausihinta, hinnasto julki",
+      "who": "Havukallio Data, Sinikaari IT, Kaarnatuki",
+      "note": "Havukallio Datalla on lisäksi hintalaskuri.",
+      "only": false
+    }
+  ],
+  "quotes": [
+    {
+      "domain": "kuuranta.example",
+      "text": "Tarjoaa tietoturvakartoituksen kiinteään 4 900 euron hintaan. Myös IT-ulkoistus 20–250 hengen yrityksille.",
+      "engine": "ChatGPT",
+      "words": "kartoitus, kiinteä hinta"
+    },
+    {
+      "domain": "norrvalo.example",
+      "text": "Valtakunnallinen IT-palvelutalo, jolla on oma tietoturvavalvomo. Sopii organisaatioille, joilla on useita toimipisteitä.",
+      "engine": "Gemini",
+      "words": "valtakunnallinen, oma valvomo"
+    },
+    {
+      "domain": "sinikaari.example",
+      "text": "Pirkanmaalainen IT-kumppani pienille ja keskisuurille yrityksille, tunnettu paikallisesta palvelusta.",
+      "engine": "ChatGPT",
+      "words": "paikallinen, pk-yritykset"
+    },
+    {
+      "domain": "routaverkko.example",
+      "text": "Erikoistunut NIS2-vaatimuksiin ja tietoturvavalvontaan. Hinnat ovat julkisia.",
+      "engine": "Google AI Mode",
+      "words": "NIS2, erikoistunut, hinnat julki"
+    },
+    {
+      "domain": "havukallio.example",
+      "text": "Selkeä kuukausihinnoittelu ja kolme pakettia. Sopii yritykselle, joka haluaa tietää hinnan heti.",
+      "engine": "Gemini",
+      "words": "hinta, paketit"
+    },
+    {
+      "domain": "kaarnatuki.example",
+      "text": "Pieni IT-tuki pääkaupunkiseudulla alle 30 hengen yrityksille.",
+      "engine": "ChatGPT",
+      "words": "pieni, paikallinen"
+    }
+  ],
+  "notes": {
+    "offering": "Teillä Microsoft 365 mainitaan IT-ulkoistuksen sivulla, mutta sillä ei ole omaa sivua. Neljällä muulla on.",
+    "google": "Tietoturvakartoituksen hauissa olette kymmenen kärjessä jokaisella sanalla. Microsoft 365- ja NIS2-hauissa ette näy.",
+    "adtexts": "Havukallio Data sanoo hinnan mainoksessa. Pääviestiänne ”yhdellä sopimuksella” ei voi verrata, koska teillä ei ole Meta-mainoksia.",
+    "aiquotes": "Teidät tekoäly tuntee kartoituksesta ja sen hinnasta. Pääviestiänne ”IT ja tietoturva yhdellä sopimuksella” ei ole yhdessäkään vastauksessa.",
+    "proof": "Teidän neljässä asiakastarinassanne ei ole yhtään lukua."
+  },
+  "decisions": [
+    {
+      "topic": "NIS2",
+      "saw": "Routaverkko ja Norrvalo ovat kymmenen kärjessä 4 ja 3 hakusanalla neljästä, te ette yhdelläkään. Molemmilla on opas, teillä palvelusivu ilman hintaa.",
+      "ask": "Tehdäänkö NIS2-opas ja kerrotaanko arvioinnin hinta?"
+    },
+    {
+      "topic": "Valvonnan hinta",
+      "saw": "Routaverkko kertoo SOC-palvelun alkaen-hinnan, ja tekoäly sanoo sen hintojen olevan julkisia. Teidän hintanne on vain tarjouksissa.",
+      "ask": "Saako alkaen-hinnan julkaista verkkosivulla?"
+    },
+    {
+      "topic": "Microsoft 365",
+      "saw": "Kolme hakusanaa, ette näy yhdelläkään. Neljällä viidestä on palvelulla oma sivu.",
+      "ask": "Myydäänkö Microsoft 365 omana palvelunaan vai pysyykö se osana IT-ulkoistusta?"
+    },
+    {
+      "topic": "Pääviesti",
+      "saw": "”Yhdellä sopimuksella” on vain teidän, mutta se lukee vain etusivulla. Tekoäly ei toista sitä.",
+      "ask": "Viedäänkö viesti palvelusivuille, hinnastoon ja mainoksiin?"
+    }
+  ],
+  "notChecked": [
+    "Googlen yritysprofiilien arviot.",
+    "Sosiaalisen median tilit ja työpaikkailmoitukset."
+  ],
+  "costs": "Tulossivut, tekoälyn vastaukset ja Google-mainokset DataForSEO:sta: noin 0,20 €. Sivujen luku ja Metan mainoskirjasto ovat ilmaisia."
+}

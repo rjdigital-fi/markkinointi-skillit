@@ -1,0 +1,245 @@
+{
+  "company": "Kuuranta IT Oy",
+  "domain": "kuuranta.example",
+  "aliases": [
+    "Kuuranta IT",
+    "Kuuranta"
+  ],
+  "sells": "IT-ulkoistus ja tietoturva samalla sopimuksella",
+  "area": "Tampere, Helsinki, etänä koko Suomi",
+  "buyer": "20–250 hengen yritysten toimitusjohtaja tai talousjohtaja",
+  "lang": "fi",
+  "market": {
+    "location_code": 2246,
+    "language_code": "fi",
+    "country": "FI"
+  },
+  "keywords": [
+    {
+      "keyword": "it ulkoistus",
+      "group": "IT-ulkoistus"
+    },
+    {
+      "keyword": "it-ulkoistus pk-yritys",
+      "group": "IT-ulkoistus"
+    },
+    {
+      "keyword": "it-palvelut yritykselle",
+      "group": "IT-ulkoistus"
+    },
+    {
+      "keyword": "ulkoistettu it-osasto",
+      "group": "IT-ulkoistus"
+    },
+    {
+      "keyword": "it-tuki yrityksille",
+      "group": "IT-tuki yrityksille"
+    },
+    {
+      "keyword": "it-tuki tampere",
+      "group": "IT-tuki yrityksille"
+    },
+    {
+      "keyword": "etätuki yritykselle",
+      "group": "IT-tuki yrityksille"
+    },
+    {
+      "keyword": "tietoturvakartoitus",
+      "group": "Tietoturvakartoitus"
+    },
+    {
+      "keyword": "tietoturva-auditointi",
+      "group": "Tietoturvakartoitus"
+    },
+    {
+      "keyword": "tietoturvan nykytilakartoitus",
+      "group": "Tietoturvakartoitus"
+    },
+    {
+      "keyword": "soc-palvelu",
+      "group": "Tietoturvavalvonta (SOC)"
+    },
+    {
+      "keyword": "tietoturvavalvonta",
+      "group": "Tietoturvavalvonta (SOC)"
+    },
+    {
+      "keyword": "kyberturvavalvonta yritykselle",
+      "group": "Tietoturvavalvonta (SOC)"
+    },
+    {
+      "keyword": "nis2 vaatimukset",
+      "group": "NIS2"
+    },
+    {
+      "keyword": "nis2 arviointi",
+      "group": "NIS2"
+    },
+    {
+      "keyword": "nis2 pk-yritys",
+      "group": "NIS2"
+    },
+    {
+      "keyword": "nis2 tarkistuslista",
+      "group": "NIS2"
+    },
+    {
+      "keyword": "microsoft 365 yritykselle",
+      "group": "Microsoft 365 yrityksille"
+    },
+    {
+      "keyword": "microsoft 365 käyttöönotto",
+      "group": "Microsoft 365 yrityksille"
+    },
+    {
+      "keyword": "m365 ylläpito",
+      "group": "Microsoft 365 yrityksille"
+    },
+    {
+      "keyword": "it-ulkoistus hinta",
+      "group": "Hintahaut"
+    },
+    {
+      "keyword": "it-tuki hinta",
+      "group": "Hintahaut"
+    },
+    {
+      "keyword": "tietoturvakartoitus hinta",
+      "group": "Hintahaut"
+    }
+  ],
+  "questions": [
+    {
+      "text": "Mikä IT-ulkoistuskumppani sopii 50 hengen yritykselle Suomessa?",
+      "short": "IT-ulkoistus"
+    },
+    {
+      "text": "Mistä yritys saa tietoturvakartoituksen kiinteään hintaan?",
+      "short": "Kartoitus"
+    },
+    {
+      "text": "Kuka auttaa pk-yritystä NIS2-vaatimusten kanssa?",
+      "short": "NIS2"
+    },
+    {
+      "text": "Mitkä yritykset tarjoavat tietoturvavalvontaa (SOC) pk-yrityksille?",
+      "short": "Valvonta (SOC)"
+    },
+    {
+      "text": "Mistä IT-tuki yritykselle Tampereella?",
+      "short": "IT-tuki Tampere"
+    },
+    {
+      "text": "Paljonko IT-ulkoistus maksaa ja kuka kertoo hinnat avoimesti?",
+      "short": "Hinnat"
+    }
+  ],
+  "engines": [
+    "chatgpt",
+    "gemini",
+    "aimode"
+  ],
+  "runs": 2,
+  "days": 30,
+  "services": [
+    {
+      "key": "ulkoistus",
+      "label": "IT-ulkoistus"
+    },
+    {
+      "key": "kartoitus",
+      "label": "Tietoturvakartoitus"
+    },
+    {
+      "key": "soc",
+      "label": "Tietoturvavalvonta (SOC)"
+    },
+    {
+      "key": "nis2",
+      "label": "NIS2-arviointi"
+    },
+    {
+      "key": "m365",
+      "label": "Microsoft 365"
+    },
+    {
+      "key": "laitteet",
+      "label": "Laitemyynti"
+    }
+  ],
+  "differentiators": [
+    "IT ja tietoturva yhdellä sopimuksella",
+    "Oma tietoturvatiimi samassa talossa",
+    "Nimetty asiantuntija jokaiselle asiakkaalle",
+    "Kiinteä kuukausihinta, hinnasto julki"
+  ],
+  "known": {
+    "Kuuranta IT": "kuuranta.example",
+    "Norrvalo": "norrvalo.example",
+    "Sinikaari IT": "sinikaari.example",
+    "Routaverkko": "routaverkko.example",
+    "Havukallio Data": "havukallio.example",
+    "Kaarnatuki": "kaarnatuki.example",
+    "Lumipolku IT": "lumipolku.example",
+    "Teräsvirta Systems": "terasvirta.example",
+    "Hallanreuna": "hallanreuna.example",
+    "Pilvikaari": "pilvikaari.example",
+    "Verkkoneuvos": "verkkoneuvos.example"
+  },
+  "otherSites": [
+    "it-vertailu.example",
+    "yritysopas.example",
+    "talousviesti.example",
+    "tukipiste.example",
+    "datakoti.example",
+    "pilvineuvonta.example",
+    "tietosuojaopas.example",
+    "konesali.example",
+    "verkkolehti.example"
+  ],
+  "notCompetitors": [],
+  "meta_page_id": "100000000000001",
+  "competitors": [
+    {
+      "name": "Norrvalo",
+      "domain": "norrvalo.example",
+      "source": "nimetty",
+      "why": "Hävityissä tarjouksissa 2026 useimmin vastassa. Myy samat palvelut suuremmille asiakkaille.",
+      "meta_page_id": "100000000000002"
+    },
+    {
+      "name": "Sinikaari IT",
+      "domain": "sinikaari.example",
+      "aliases": [
+        "Sinikaari"
+      ],
+      "source": "nimetty",
+      "why": "Sama alue ja sama asiakaskoko. Ei omaa tietoturvatiimiä.",
+      "meta_page_id": "100000000000003"
+    },
+    {
+      "name": "Routaverkko",
+      "domain": "routaverkko.example",
+      "source": "lista",
+      "why": "Listalla toisena: mainittiin 16 vastauksessa 36:sta. Myy kartoitusta ja valvontaa, ei IT-ulkoistusta.",
+      "meta_page_id": "100000000000004"
+    },
+    {
+      "name": "Havukallio Data",
+      "domain": "havukallio.example",
+      "aliases": [
+        "Havukallio"
+      ],
+      "source": "lista",
+      "why": "Listalla: kymmenen kärjessä 10 hakusanalla. Julkinen hinnasto kuten teillä.",
+      "meta_page_id": "100000000000005"
+    },
+    {
+      "name": "Kaarnatuki",
+      "domain": "kaarnatuki.example",
+      "source": "lista",
+      "why": "Listalla: näkyy IT-tuen ja hinnan hauissa. Asiakkaat alle 30 hengen yrityksiä.",
+      "meta_page_id": "100000000000006"
+    }
+  ]
+}

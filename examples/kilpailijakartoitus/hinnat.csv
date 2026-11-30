@@ -1,0 +1,10 @@
+yritys,palvelu,mitä,hinta,lainaus,sivu,luettu
+"Kuuranta IT Oy","IT-ulkoistus","IT-ulkoistus","89–129 €/käyttäjä/kk","IT-ulkoistus 89–129 € käyttäjältä kuukaudessa","https://kuuranta.example/hinnoittelu","2026-11-26"
+"Kuuranta IT Oy","Tietoturvakartoitus","Tietoturvakartoitus","4 900 €, kiinteä","Tietoturvakartoitus kiinteään hintaan 4 900 €","https://kuuranta.example/hinnoittelu","2026-11-26"
+"Sinikaari IT","IT-ulkoistus","IT-ulkoistus","alkaen 79 €/käyttäjä/kk","IT-ulkoistus alkaen 79 €/käyttäjä/kk","https://sinikaari.example/palvelut/it-ulkoistus","2026-11-26"
+"Routaverkko","Tietoturvakartoitus","Tietoturvakartoitus","3 900–7 500 €","Kartoitus 3 900–7 500 € yrityksen koon mukaan","https://routaverkko.example/hinnat","2026-11-26"
+"Routaverkko","Tietoturvavalvonta (SOC)","SOC-palvelu","alkaen 1 900 €/kk","SOC-palvelu alkaen 1 900 €/kk","https://routaverkko.example/hinnat","2026-11-26"
+"Routaverkko","NIS2-arviointi","NIS2-arviointi","5 400 €, kiinteä","NIS2-arviointi kiinteään hintaan 5 400 €","https://routaverkko.example/hinnat","2026-11-26"
+"Havukallio Data","IT-ulkoistus","IT-ulkoistus, kolme pakettia","69 / 99 / 139 €/käyttäjä/kk","Perus 69 €, Laaja 99 €, Täysi 139 € käyttäjältä kuukaudessa","https://havukallio.example/hinnasto","2026-11-26"
+"Havukallio Data","Microsoft 365","Microsoft 365 -ylläpito","12 €/käyttäjä/kk","Microsoft 365 -ylläpito 12 €/käyttäjä/kk","https://havukallio.example/hinnasto","2026-11-26"
+"Kaarnatuki","IT-ulkoistus","IT-tuki","alkaen 59 €/käyttäjä/kk tai 95 €/h","Kuukausisopimus alkaen 59 €/käyttäjä tai tuntityö 95 €/h","https://kaarnatuki.example/hinnasto","2026-11-26"

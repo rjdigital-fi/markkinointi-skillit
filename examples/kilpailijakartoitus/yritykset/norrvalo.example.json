@@ -1,0 +1,65 @@
+{
+  "domain": "norrvalo.example",
+  "name": "Norrvalo",
+  "read": "2026-11-26",
+  "home": {
+    "h1": "Koko IT yhdeltä kumppanilta, koko Suomessa",
+    "sub": "",
+    "cta": "Pyydä tarjous"
+  },
+  "audience": {
+    "text": "100–2 000 hengen organisaatiot ja julkinen sektori",
+    "url": "https://norrvalo.example/asiakkaat"
+  },
+  "services": {
+    "ulkoistus": {
+      "level": "page"
+    },
+    "kartoitus": {
+      "level": "page"
+    },
+    "soc": {
+      "level": "page"
+    },
+    "nis2": {
+      "level": "page"
+    },
+    "m365": {
+      "level": "page"
+    },
+    "laitteet": {
+      "level": "page"
+    }
+  },
+  "prices": [],
+  "proof": {
+    "cases": 23,
+    "cases_with_numbers": 6,
+    "badges": [
+      "ISO 27001",
+      "ISO 9001"
+    ],
+    "numbers": [
+      {
+        "claim": "noin 600 asiantuntijaa"
+      },
+      {
+        "claim": "14 toimipistettä"
+      }
+    ]
+  },
+  "pages_read": [
+    "https://norrvalo.example/",
+    "https://norrvalo.example/palvelut/it-ulkoistus",
+    "https://norrvalo.example/palvelut/tietoturva",
+    "https://norrvalo.example/palvelut/soc",
+    "https://norrvalo.example/nis2-opas",
+    "https://norrvalo.example/palvelut/microsoft-365",
+    "https://norrvalo.example/palvelut/laitteet",
+    "https://norrvalo.example/asiakkaat",
+    "https://norrvalo.example/asiakkaat/tarina-1",
+    "https://norrvalo.example/yritys",
+    "https://norrvalo.example/yhteystiedot",
+    "https://norrvalo.example/palvelut"
+  ]
+}

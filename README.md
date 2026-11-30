@@ -10,7 +10,7 @@ Yllä on dia yrityskontekstin esimerkkiraportista. Jokainen skilli palauttaa tul
 
 ## Aloita tästä
 
-Skillejä on kolme, ja jokaisen voi ajaa yksinään. Jos tarvitsette vain avainsanatutkimuksen, tehkää vain se.
+Skillejä on neljä, ja jokaisen voi ajaa yksinään. Jos tarvitsette vain avainsanatutkimuksen, tehkää vain se.
 
 Jos aloitatte alusta, tehkää ensin [yrityskonteksti](#brändi-kohderyhmä-ja-yrityskonteksti). Se on ilmainen eikä tarvitse rajapinta-avaimia tai maksullista dataa. Agentti lukee verkkosivunne ja tekee ensimmäisen luonnoksen muutamassa minuutissa. Sen jälkeen muut skillit tietävät, mitä myytte ja kenelle, eivätkä kysy samoja asioita uudelleen.
 
@@ -19,6 +19,7 @@ Jos aloitatte alusta, tehkää ensin [yrityskonteksti](#brändi-kohderyhmä-ja-y
 | 1 | [Yrityskonteksti](#brändi-kohderyhmä-ja-yrityskonteksti) | verkkosivun osoite |
 | 2 | [Avainsanatutkimus](#avainsanatutkimus) | hakudatan lähde: oma SEO-työkalunne, CSV-vienti tai DataForSEO |
 | 3 | [Tekoälynäkyvyys](#tekoälynäkyvyys) | tekoälyn vastausten lähde, esimerkiksi DataForSEO (noin 0,004 dollaria vastaukselta) |
+| 4 | [Kilpailijakartoitus](#kilpailijakartoitus) | DataForSEO hakutuloksiin, tekoälyn vastauksiin ja Google-mainoksiin (noin 0,20 dollaria kartoitukselta), Meta- ja LinkedIn-mainoksiin oma yhteys: alustojen omat rajapinnat tai maksullinen datapalvelu |
 
 Jokainen skilli katsoo aluksi, millainen yritys teillä on, ja sovittaa työn siihen: [sovitus omaan tilanteeseen](#sovitus-omaan-tilanteeseen).
 
@@ -224,6 +225,75 @@ Agentti ehdottaa kysymykset, ja te muokkaatte ne sellaisiksi, kuin asiakkaanne n
 
 Menetelmässä on ideoita avoimista projekteista: ostopolun mukainen kysymysjoukko, toistetut ajot ja varoitus pienistä muutoksista ([geo-visibility-skill](https://github.com/thevibegarage/geo-visibility-skill)), maininnan ja pelkän lähdelinkin erottaminen ([oneglanse](https://github.com/oneglanse/oneglanse)) ja kaksivaiheinen nimien tunnistus ([elmo](https://github.com/elmohq/elmo)). Koodi on omaa.
 
+## Kilpailijakartoitus
+
+Skilli vertaa yritystänne viiteen muuhun sen perusteella, minkä kuka tahansa näkee ulkoa: mitä kukin sanoo verkkosivuillaan, mitä hintoja sivuilla kerrotaan, kuka on Googlen kymmenen kärjessä ja kenet tekoäly nimeää, ja mitä kukin on mainostanut viimeisen 30 päivän aikana.
+
+Kilpailijat valitsette te. Skilli hakee ensin Googlen tulossivut ja tekoälyn vastaukset hakusanoille ja kysymyksille, jotka hyväksytte, ja kokoaa niistä listan kymmenestä yrityksestä, jotka näkyvät niissä useimmin. Valitsette listalta viisi, nimeätte omanne verkkotunnuksella tai teette molempia. Raskas työ tehdään vain valituille, ja raportti kertoo jokaisesta, valittiinko se listalta vai nimesittekö sen itse.
+
+Raportissa on:
+
+- tilanne lyhyesti: kolme havaintoa
+- keihin verrataan ja miten kukin valittiin
+- kunkin etusivun pääviesti sanasta sanaan
+- omat erottavat asianne ja se, ketkä muut sanovat saman
+- palvelut: millä on oma sivu, mikä vain mainitaan
+- hinnat sellaisina kuin ne on sivuilla kirjoitettu, lainaus ja sivun osoite mukana
+- Googlen kymmenen kärki aiheittain ja sivut, jotka siellä ovat
+- mainokset 30 päivän ajalta: Google, Meta ja LinkedIn, Meta-mainosten tekstit ja kuvat mainoksista
+- tekoälyn vastaukset: kenet nimetään, missä kysymyksissä ja millä sanoilla
+- todisteet: asiakastarinat, sertifikaatit ja luvut
+- asiat, jotka omistaja päättää, kysymyksinä
+- menetelmä: mitä luettiin, mitä jäi tarkistamatta ja mitä kartoitus ei kerro
+
+Alla on kaksi diaa esimerkkiraportista, koko esimerkki on kansiossa [examples/kilpailijakartoitus](examples/kilpailijakartoitus/).
+
+[![Esimerkkiraportin hintadia: sivuilla kerrotut hinnat palveluittain](examples/kilpailijakartoitus/kuvat/dia-07.png)](examples/kilpailijakartoitus/)
+
+[![Esimerkkiraportin mainoskuvat: enintään kaksi Google-mainosta yritystä kohden](examples/kilpailijakartoitus/kuvat/dia-12.png)](examples/kilpailijakartoitus/)
+
+Esimerkin yritykset, hinnat, vastaukset ja mainokset ovat keksittyjä: kuvitteellinen esimerkki.
+
+### Datalähteet
+
+Mainokset haetaan alustojen omista mainoskirjastoista, ei arvioista. Agentti kysyy ennen mainosten hakua, mistä data haetaan, ja antaa vaihtoehdot: alustojen omat rajapinnat, joihin hankitte pääsyn itse, maksullinen datapalvelu omalla avaimellanne tai ei mainoksia. Mikään ei kulje skillin tekijän kautta.
+
+| Mitä | Lähde | Mitä tarvitaan | Hinta |
+| --- | --- | --- | --- |
+| Googlen tulossivut | DataForSEO | rajapinnan tunnukset ympäristömuuttujissa tai MCP | noin 0,002 dollaria hakusanalta |
+| Tekoälyn vastaukset | DataForSEO | samat tunnukset | noin 0,004 dollaria vastaukselta (Perplexity noin 0,007) |
+| Google-mainokset | Google Ads Transparency Center DataForSEO:n kautta | samat tunnukset | noin 0,002 dollaria yritykseltä |
+| Meta-mainokset | valitsette itse: Metan oma mainoskirjaston rajapinta tai maksullinen datapalvelu (SearchApi) | oma avain ympäristömuuttujassa `META_AD_LIBRARY_TOKEN` tai `SEARCHAPI_API_KEY` | ilmainen tai haun hinta palvelussa |
+| LinkedIn-mainokset | valitsette itse: LinkedInin mainoskirjaston rajapinta omalla pääsyllänne, maksullinen datapalvelu (SearchApi) tai luvut itse katsottuna | oma pääsy, `SEARCHAPI_API_KEY` tai ei mitään | ilmainen tai haun hinta palvelussa |
+| Verkkosivut | luetaan suoraan | ei mitään | ilmainen |
+
+Tavallinen kartoitus (25 hakusanaa, 6 kysymystä kolmelle tekoälylle kahdesti, kuusi yritystä) maksaa noin 0,20 dollaria. Agentti kertoo hinnan ennen hakua.
+
+Kanava, jota ei ole kytketty, ei pysäytä työtä. Raporttiin tulee sen kohdalle "ei haettu" ja menetelmädiaan syy.
+
+Mainoskuvat ovat vapaaehtoisia. Jos haluatte ne, agentti avaa enintään kahden mainoksen julkisen sivun yritystä kohden koneenne omalla Chromella, ilman kirjautumista, ja tallentaa kuvan mainoksesta. Jos ette halua, raportti näyttää mainokset linkkeinä kirjastoihin.
+
+Mitä on testattu: Googlen tulossivut, tekoälyn vastaukset ja Google-mainokset on haettu oikealla datalla DataForSEO:n MCP-yhteyden kautta marraskuussa 2026, ja mainoskuva on otettu yhdestä julkisesta Google-mainoksesta. Meta- ja LinkedIn-mainokset on haettu oikealla datalla SearchApin kautta marraskuussa 2026. DataForSEO-hakuskriptiä ei ole vielä ajettu rajapinnan tunnuksilla, vaan se on testattu mallivastauksilla. Metan rajapintaa ei ole ajettu oikealla avaimella: skripti on tehty Metan rajapinnan kuvauksen mukaan ja testattu mallivastauksilla. Avaimen hankinnan vaiheet SKILL.md:ssä on koottu muiden kirjoittamista ohjeista, joten seuratkaa Metan omia sivuja, jos ne eroavat.
+
+### Käyttö
+
+```
+Tee kilpailijakartoitus yritykselle Esimerkki Oy, esimerkki.fi. Myymme IT-tukea ja tietoturvapalveluja 20–250 hengen yrityksille.
+```
+
+Tai kutsukaa suoraan: `/rjdigital:kilpailijakartoitus`. Asennus on sama kuin yllä, kansio on `skills/kilpailijakartoitus`.
+
+Agentti ehdottaa hakusanat ja kysymykset, kertoo hinnan, hakee tulokset ja näyttää ehdokaslistan. Te valitsette kilpailijat. Tulos tallentuu kansioon `kilpailijakartoitus/<yritys>/`.
+
+### Hyvä tietää
+
+- Vain julkista tietoa: julkiset verkkosivut, Googlen tulossivut, tekoälyn vastaukset ja mainoskirjastot. Ei kirjautumista mihinkään.
+- Hinta kirjataan täsmälleen niin kuin sivu sen sanoo. Jos sivu ei kerro hintaa, raportti sanoo sen. Hintoja, budjetteja tai liikennettä ei arvioida.
+- Mainosten määrä on mainosversioiden määrä 30 päivän ajalta. Se ei kerro, paljonko mainontaan käytetään rahaa.
+- Raportti ei pane yrityksiä paremmuusjärjestykseen. Se kirjaa, mitä kukin sanoo ja missä kukin näkyy, samoilla sanoilla kaikista.
+- Raportti päättyy kysymyksiin, jotka omistaja päättää. Se, mitä tuloksella tehdään, on oma työnsä.
+- Tulos on yhden päivän tilannekuva. Saman kartoituksen voi ajaa myöhemmin uudelleen samoilla hakusanoilla ja kysymyksillä.
+
 ## Sovitus omaan tilanteeseen
 
 Skillit on tehty suomalaisille palveluyrityksille. Palveluyritykset ovat silti keskenään erilaisia: yhden paikkakunnan asentaja, ketju, jolla on kaksikymmentä toimipistettä, B2B-yritys, jonka kauppa syntyy kuukausien päästä, tai toimisto, joka tekee työn asiakkailleen.
@@ -248,7 +318,7 @@ Lue RJ Digitalin skillit ja kerro, miten sovittaisit ne meidän yrityksellemme.
 
 Kaikki työkalut ja raportit saa muuttaa oman brändin näköisiksi: oma teema, omat fontit ja omat värit. Jokaisessa skillissä ilme on yhdessä tiedostossa, `brand.json` (esimerkiksi `skills/avainsanatutkimus/brand.json`): nimi, logo, fontti ja värit. Työkansioon kopioitu `brand.json` ohittaa skillin oman, joten eri asiakkaille voi tehdä eri ilmeen. Pyytäkää agenttia vaihtamaan ilme, vaikka antamalla verkkosivunne osoite, niin se tekee sen puolestanne. Jos olette tehneet yrityskontekstin, muut skillit ottavat ilmeen sen `brand.json`-tiedostosta.
 
-Tekoälynäkyvyyden raportti näyttää yritysten, lähdesivustojen ja tekoälyjen kuvakkeet. Ne haetaan Googlen kuvakepalvelusta, kun raportti avataan. Kuvakkeet saa pois asetuksella `"icons": false`.
+Tekoälynäkyvyyden ja kilpailijakartoituksen raportit näyttävät yritysten, lähdesivustojen ja tekoälyjen kuvakkeet. Ne haetaan Googlen kuvakepalvelusta, kun raportti avataan. Kuvakkeet saa pois asetuksella `"icons": false`.
 
 ## Tekijä
 

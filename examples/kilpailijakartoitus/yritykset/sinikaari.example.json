@@ -1,0 +1,61 @@
+{
+  "domain": "sinikaari.example",
+  "name": "Sinikaari IT",
+  "read": "2026-11-26",
+  "home": {
+    "h1": "Paikallinen IT-osasto pirkanmaalaiselle yritykselle",
+    "sub": "",
+    "cta": "Varaa maksuton kartoituskäynti"
+  },
+  "audience": {
+    "text": "10–100 hengen yritykset Pirkanmaalla",
+    "url": "https://sinikaari.example/"
+  },
+  "services": {
+    "ulkoistus": {
+      "level": "page"
+    },
+    "kartoitus": {
+      "level": "mentioned"
+    },
+    "m365": {
+      "level": "page"
+    },
+    "laitteet": {
+      "level": "page"
+    }
+  },
+  "prices": [
+    {
+      "service": "ulkoistus",
+      "what": "IT-ulkoistus",
+      "price": "alkaen 79 €/käyttäjä/kk",
+      "quote": "IT-ulkoistus alkaen 79 €/käyttäjä/kk",
+      "url": "https://sinikaari.example/palvelut/it-ulkoistus"
+    }
+  ],
+  "proof": {
+    "cases": 9,
+    "cases_with_numbers": 2,
+    "badges": [],
+    "numbers": [
+      {
+        "claim": "35 työntekijää"
+      },
+      {
+        "claim": "asiakastyytyväisyys 4,8/5"
+      }
+    ]
+  },
+  "pages_read": [
+    "https://sinikaari.example/",
+    "https://sinikaari.example/palvelut/it-ulkoistus",
+    "https://sinikaari.example/it-tuki-yrityksille",
+    "https://sinikaari.example/microsoft-365-yrityksille",
+    "https://sinikaari.example/laitteet",
+    "https://sinikaari.example/asiakkaat",
+    "https://sinikaari.example/asiakkaat/tarina",
+    "https://sinikaari.example/yritys",
+    "https://sinikaari.example/yhteys"
+  ]
+}

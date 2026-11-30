@@ -1,0 +1,1781 @@
+{
+  "source": "DataForSEO (Google Organic, live)",
+  "location_code": 2246,
+  "language_code": "fi",
+  "device": "desktop",
+  "date": "2026-11-26",
+  "keywords": [
+    {
+      "keyword": "it ulkoistus",
+      "group": "IT-ulkoistus",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/it-ulkoistus",
+          "title": "It ulkoistus",
+          "crumb": "https://talousviesti.example › it-ulkoistus"
+        },
+        {
+          "rank": 2,
+          "domain": "lumipolku.example",
+          "url": "https://lumipolku.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Lumipolku IT",
+          "crumb": "https://lumipolku.example › it-ulkoistus"
+        },
+        {
+          "rank": 3,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/it-ulkoistus",
+          "title": "It ulkoistus",
+          "crumb": "https://yritysopas.example › it-ulkoistus"
+        },
+        {
+          "rank": 4,
+          "domain": "kuuranta.example",
+          "url": "https://kuuranta.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Kuuranta IT",
+          "crumb": "https://kuuranta.example › it-ulkoistus"
+        },
+        {
+          "rank": 5,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/it-ulkoistus",
+          "title": "It ulkoistus",
+          "crumb": "https://tukipiste.example › it-ulkoistus"
+        },
+        {
+          "rank": 6,
+          "domain": "hallanreuna.example",
+          "url": "https://hallanreuna.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Hallanreuna",
+          "crumb": "https://hallanreuna.example › it-ulkoistus"
+        },
+        {
+          "rank": 7,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/palvelut/it-ulkoistus",
+          "title": "IT-ulkoistus | Norrvalo",
+          "crumb": "https://norrvalo.example › palvelut/it-ulkoistus"
+        },
+        {
+          "rank": 8,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Havukallio Data",
+          "crumb": "https://havukallio.example › it-ulkoistus"
+        },
+        {
+          "rank": 9,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/it-ulkoistus",
+          "title": "It ulkoistus",
+          "crumb": "https://konesali.example › it-ulkoistus"
+        },
+        {
+          "rank": 10,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/it-ulkoistus",
+          "title": "It ulkoistus",
+          "crumb": "https://pilvineuvonta.example › it-ulkoistus"
+        }
+      ]
+    },
+    {
+      "keyword": "it-ulkoistus pk-yritys",
+      "group": "IT-ulkoistus",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/it-ulkoistus-pk-yritys",
+          "title": "It-ulkoistus pk-yritys",
+          "crumb": "https://it-vertailu.example › it-ulkoistus-pk-yritys"
+        },
+        {
+          "rank": 2,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/palvelut/it-ulkoistus",
+          "title": "IT-ulkoistus | Norrvalo",
+          "crumb": "https://norrvalo.example › palvelut/it-ulkoistus"
+        },
+        {
+          "rank": 3,
+          "domain": "terasvirta.example",
+          "url": "https://terasvirta.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Teräsvirta Systems",
+          "crumb": "https://terasvirta.example › it-ulkoistus"
+        },
+        {
+          "rank": 4,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/it-ulkoistus-pk-yritys",
+          "title": "It-ulkoistus pk-yritys",
+          "crumb": "https://verkkolehti.example › it-ulkoistus-pk-yritys"
+        },
+        {
+          "rank": 5,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/it-ulkoistus-pk-yritys",
+          "title": "It-ulkoistus pk-yritys",
+          "crumb": "https://yritysopas.example › it-ulkoistus-pk-yritys"
+        },
+        {
+          "rank": 6,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/it-ulkoistus-pk-yritys",
+          "title": "It-ulkoistus pk-yritys",
+          "crumb": "https://konesali.example › it-ulkoistus-pk-yritys"
+        },
+        {
+          "rank": 7,
+          "domain": "kuuranta.example",
+          "url": "https://kuuranta.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Kuuranta IT",
+          "crumb": "https://kuuranta.example › it-ulkoistus"
+        },
+        {
+          "rank": 8,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/it-ulkoistus-pk-yritys",
+          "title": "It-ulkoistus pk-yritys",
+          "crumb": "https://tukipiste.example › it-ulkoistus-pk-yritys"
+        },
+        {
+          "rank": 9,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/it-ulkoistus-pk-yritys",
+          "title": "It-ulkoistus pk-yritys",
+          "crumb": "https://pilvineuvonta.example › it-ulkoistus-pk-yritys"
+        },
+        {
+          "rank": 10,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Havukallio Data",
+          "crumb": "https://havukallio.example › it-ulkoistus"
+        }
+      ]
+    },
+    {
+      "keyword": "it-palvelut yritykselle",
+      "group": "IT-ulkoistus",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "sinikaari.example",
+          "url": "https://sinikaari.example/palvelut/it-ulkoistus",
+          "title": "IT-ulkoistus | Sinikaari IT",
+          "crumb": "https://sinikaari.example › palvelut/it-ulkoistus"
+        },
+        {
+          "rank": 2,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/it-palvelut-yritykselle",
+          "title": "It-palvelut yritykselle",
+          "crumb": "https://verkkolehti.example › it-palvelut-yritykselle"
+        },
+        {
+          "rank": 3,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/it-palvelut-yritykselle",
+          "title": "It-palvelut yritykselle",
+          "crumb": "https://talousviesti.example › it-palvelut-yritykselle"
+        },
+        {
+          "rank": 4,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/it-palvelut-yritykselle",
+          "title": "It-palvelut yritykselle",
+          "crumb": "https://tukipiste.example › it-palvelut-yritykselle"
+        },
+        {
+          "rank": 5,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/it-palvelut-yritykselle",
+          "title": "It-palvelut yritykselle",
+          "crumb": "https://datakoti.example › it-palvelut-yritykselle"
+        },
+        {
+          "rank": 6,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/it-palvelut-yritykselle",
+          "title": "It-palvelut yritykselle",
+          "crumb": "https://it-vertailu.example › it-palvelut-yritykselle"
+        },
+        {
+          "rank": 7,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/it-palvelut-yritykselle",
+          "title": "It-palvelut yritykselle",
+          "crumb": "https://tietosuojaopas.example › it-palvelut-yritykselle"
+        },
+        {
+          "rank": 8,
+          "domain": "lumipolku.example",
+          "url": "https://lumipolku.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Lumipolku IT",
+          "crumb": "https://lumipolku.example › it-ulkoistus"
+        },
+        {
+          "rank": 9,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/it-palvelut-yritykselle",
+          "title": "It-palvelut yritykselle",
+          "crumb": "https://yritysopas.example › it-palvelut-yritykselle"
+        },
+        {
+          "rank": 10,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/palvelut/it-ulkoistus",
+          "title": "IT-ulkoistus | Norrvalo",
+          "crumb": "https://norrvalo.example › palvelut/it-ulkoistus"
+        }
+      ]
+    },
+    {
+      "keyword": "ulkoistettu it-osasto",
+      "group": "IT-ulkoistus",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "kaarnatuki.example",
+          "url": "https://kaarnatuki.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Kaarnatuki",
+          "crumb": "https://kaarnatuki.example › it-ulkoistus"
+        },
+        {
+          "rank": 2,
+          "domain": "sinikaari.example",
+          "url": "https://sinikaari.example/palvelut/it-ulkoistus",
+          "title": "IT-ulkoistus | Sinikaari IT",
+          "crumb": "https://sinikaari.example › palvelut/it-ulkoistus"
+        },
+        {
+          "rank": 3,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/ulkoistettu-it-osasto",
+          "title": "Ulkoistettu it-osasto",
+          "crumb": "https://pilvineuvonta.example › ulkoistettu-it-osasto"
+        },
+        {
+          "rank": 4,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/ulkoistettu-it-osasto",
+          "title": "Ulkoistettu it-osasto",
+          "crumb": "https://verkkolehti.example › ulkoistettu-it-osasto"
+        },
+        {
+          "rank": 5,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/ulkoistettu-it-osasto",
+          "title": "Ulkoistettu it-osasto",
+          "crumb": "https://konesali.example › ulkoistettu-it-osasto"
+        },
+        {
+          "rank": 6,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/ulkoistettu-it-osasto",
+          "title": "Ulkoistettu it-osasto",
+          "crumb": "https://talousviesti.example › ulkoistettu-it-osasto"
+        },
+        {
+          "rank": 7,
+          "domain": "lumipolku.example",
+          "url": "https://lumipolku.example/it-ulkoistus",
+          "title": "IT-ulkoistus | Lumipolku IT",
+          "crumb": "https://lumipolku.example › it-ulkoistus"
+        },
+        {
+          "rank": 8,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/ulkoistettu-it-osasto",
+          "title": "Ulkoistettu it-osasto",
+          "crumb": "https://tietosuojaopas.example › ulkoistettu-it-osasto"
+        },
+        {
+          "rank": 9,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/ulkoistettu-it-osasto",
+          "title": "Ulkoistettu it-osasto",
+          "crumb": "https://datakoti.example › ulkoistettu-it-osasto"
+        },
+        {
+          "rank": 10,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/palvelut/it-ulkoistus",
+          "title": "IT-ulkoistus | Norrvalo",
+          "crumb": "https://norrvalo.example › palvelut/it-ulkoistus"
+        }
+      ]
+    },
+    {
+      "keyword": "it-tuki yrityksille",
+      "group": "IT-tuki yrityksille",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/it-tuki-yrityksille",
+          "title": "It-tuki yrityksille",
+          "crumb": "https://verkkolehti.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 2,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Norrvalo",
+          "crumb": "https://norrvalo.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 3,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/it-tuki-yrityksille",
+          "title": "It-tuki yrityksille",
+          "crumb": "https://yritysopas.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 4,
+          "domain": "lumipolku.example",
+          "url": "https://lumipolku.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Lumipolku IT",
+          "crumb": "https://lumipolku.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 5,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/it-tuki-yrityksille",
+          "title": "It-tuki yrityksille",
+          "crumb": "https://datakoti.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 6,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/it-tuki-yrityksille",
+          "title": "It-tuki yrityksille",
+          "crumb": "https://tukipiste.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 7,
+          "domain": "sinikaari.example",
+          "url": "https://sinikaari.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Sinikaari IT",
+          "crumb": "https://sinikaari.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 8,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/it-tuki-yrityksille",
+          "title": "It-tuki yrityksille",
+          "crumb": "https://it-vertailu.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 9,
+          "domain": "kuuranta.example",
+          "url": "https://kuuranta.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Kuuranta IT",
+          "crumb": "https://kuuranta.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 10,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/it-tuki-yrityksille",
+          "title": "It-tuki yrityksille",
+          "crumb": "https://talousviesti.example › it-tuki-yrityksille"
+        }
+      ]
+    },
+    {
+      "keyword": "it-tuki tampere",
+      "group": "IT-tuki yrityksille",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/it-tuki-tampere",
+          "title": "It-tuki tampere",
+          "crumb": "https://pilvineuvonta.example › it-tuki-tampere"
+        },
+        {
+          "rank": 2,
+          "domain": "kaarnatuki.example",
+          "url": "https://kaarnatuki.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Kaarnatuki",
+          "crumb": "https://kaarnatuki.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 3,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/it-tuki-tampere",
+          "title": "It-tuki tampere",
+          "crumb": "https://yritysopas.example › it-tuki-tampere"
+        },
+        {
+          "rank": 4,
+          "domain": "lumipolku.example",
+          "url": "https://lumipolku.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Lumipolku IT",
+          "crumb": "https://lumipolku.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 5,
+          "domain": "hallanreuna.example",
+          "url": "https://hallanreuna.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Hallanreuna",
+          "crumb": "https://hallanreuna.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 6,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/it-tuki-tampere",
+          "title": "It-tuki tampere",
+          "crumb": "https://tietosuojaopas.example › it-tuki-tampere"
+        },
+        {
+          "rank": 7,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/it-tuki-tampere",
+          "title": "It-tuki tampere",
+          "crumb": "https://verkkolehti.example › it-tuki-tampere"
+        },
+        {
+          "rank": 8,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/it-tuki-tampere",
+          "title": "It-tuki tampere",
+          "crumb": "https://it-vertailu.example › it-tuki-tampere"
+        },
+        {
+          "rank": 9,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/it-tuki-tampere",
+          "title": "It-tuki tampere",
+          "crumb": "https://talousviesti.example › it-tuki-tampere"
+        },
+        {
+          "rank": 10,
+          "domain": "sinikaari.example",
+          "url": "https://sinikaari.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Sinikaari IT",
+          "crumb": "https://sinikaari.example › it-tuki-yrityksille"
+        }
+      ]
+    },
+    {
+      "keyword": "etätuki yritykselle",
+      "group": "IT-tuki yrityksille",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Norrvalo",
+          "crumb": "https://norrvalo.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 2,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/etätuki-yritykselle",
+          "title": "Etätuki yritykselle",
+          "crumb": "https://pilvineuvonta.example › etätuki-yritykselle"
+        },
+        {
+          "rank": 3,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/etätuki-yritykselle",
+          "title": "Etätuki yritykselle",
+          "crumb": "https://yritysopas.example › etätuki-yritykselle"
+        },
+        {
+          "rank": 4,
+          "domain": "kaarnatuki.example",
+          "url": "https://kaarnatuki.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Kaarnatuki",
+          "crumb": "https://kaarnatuki.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 5,
+          "domain": "verkkoneuvos.example",
+          "url": "https://verkkoneuvos.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Verkkoneuvos",
+          "crumb": "https://verkkoneuvos.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 6,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/etätuki-yritykselle",
+          "title": "Etätuki yritykselle",
+          "crumb": "https://it-vertailu.example › etätuki-yritykselle"
+        },
+        {
+          "rank": 7,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Havukallio Data",
+          "crumb": "https://havukallio.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 8,
+          "domain": "sinikaari.example",
+          "url": "https://sinikaari.example/it-tuki-yrityksille",
+          "title": "IT-tuki yrityksille | Sinikaari IT",
+          "crumb": "https://sinikaari.example › it-tuki-yrityksille"
+        },
+        {
+          "rank": 9,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/etätuki-yritykselle",
+          "title": "Etätuki yritykselle",
+          "crumb": "https://tukipiste.example › etätuki-yritykselle"
+        },
+        {
+          "rank": 10,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/etätuki-yritykselle",
+          "title": "Etätuki yritykselle",
+          "crumb": "https://verkkolehti.example › etätuki-yritykselle"
+        }
+      ]
+    },
+    {
+      "keyword": "tietoturvakartoitus",
+      "group": "Tietoturvakartoitus",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "terasvirta.example",
+          "url": "https://terasvirta.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Teräsvirta Systems",
+          "crumb": "https://terasvirta.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 2,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus",
+          "crumb": "https://talousviesti.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 3,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus",
+          "crumb": "https://yritysopas.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 4,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus",
+          "crumb": "https://pilvineuvonta.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 5,
+          "domain": "kuuranta.example",
+          "url": "https://kuuranta.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Kuuranta IT",
+          "crumb": "https://kuuranta.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 6,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus",
+          "crumb": "https://it-vertailu.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 7,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus",
+          "crumb": "https://tukipiste.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 8,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus",
+          "crumb": "https://konesali.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 9,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Routaverkko",
+          "crumb": "https://routaverkko.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 10,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus",
+          "crumb": "https://tietosuojaopas.example › tietoturvakartoitus"
+        }
+      ]
+    },
+    {
+      "keyword": "tietoturva-auditointi",
+      "group": "Tietoturvakartoitus",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "kuuranta.example",
+          "url": "https://kuuranta.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Kuuranta IT",
+          "crumb": "https://kuuranta.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 2,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/tietoturva-auditointi",
+          "title": "Tietoturva-auditointi",
+          "crumb": "https://datakoti.example › tietoturva-auditointi"
+        },
+        {
+          "rank": 3,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/tietoturva-auditointi",
+          "title": "Tietoturva-auditointi",
+          "crumb": "https://tukipiste.example › tietoturva-auditointi"
+        },
+        {
+          "rank": 4,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/tietoturva-auditointi",
+          "title": "Tietoturva-auditointi",
+          "crumb": "https://pilvineuvonta.example › tietoturva-auditointi"
+        },
+        {
+          "rank": 5,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/tietoturva-auditointi",
+          "title": "Tietoturva-auditointi",
+          "crumb": "https://verkkolehti.example › tietoturva-auditointi"
+        },
+        {
+          "rank": 6,
+          "domain": "hallanreuna.example",
+          "url": "https://hallanreuna.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Hallanreuna",
+          "crumb": "https://hallanreuna.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 7,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/tietoturva-auditointi",
+          "title": "Tietoturva-auditointi",
+          "crumb": "https://talousviesti.example › tietoturva-auditointi"
+        },
+        {
+          "rank": 8,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/tietoturva-auditointi",
+          "title": "Tietoturva-auditointi",
+          "crumb": "https://konesali.example › tietoturva-auditointi"
+        },
+        {
+          "rank": 9,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/tietoturva-auditointi",
+          "title": "Tietoturva-auditointi",
+          "crumb": "https://tietosuojaopas.example › tietoturva-auditointi"
+        },
+        {
+          "rank": 10,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Routaverkko",
+          "crumb": "https://routaverkko.example › tietoturvakartoitus"
+        }
+      ]
+    },
+    {
+      "keyword": "tietoturvan nykytilakartoitus",
+      "group": "Tietoturvakartoitus",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/tietoturvan-nykytilakartoitus",
+          "title": "Tietoturvan nykytilakartoitus",
+          "crumb": "https://verkkolehti.example › tietoturvan-nykytilakartoitus"
+        },
+        {
+          "rank": 2,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/tietoturvan-nykytilakartoitus",
+          "title": "Tietoturvan nykytilakartoitus",
+          "crumb": "https://yritysopas.example › tietoturvan-nykytilakartoitus"
+        },
+        {
+          "rank": 3,
+          "domain": "kuuranta.example",
+          "url": "https://kuuranta.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Kuuranta IT",
+          "crumb": "https://kuuranta.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 4,
+          "domain": "verkkoneuvos.example",
+          "url": "https://verkkoneuvos.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Verkkoneuvos",
+          "crumb": "https://verkkoneuvos.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 5,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Norrvalo",
+          "crumb": "https://norrvalo.example › tietoturvakartoitus"
+        },
+        {
+          "rank": 6,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/tietoturvan-nykytilakartoitus",
+          "title": "Tietoturvan nykytilakartoitus",
+          "crumb": "https://tukipiste.example › tietoturvan-nykytilakartoitus"
+        },
+        {
+          "rank": 7,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/tietoturvan-nykytilakartoitus",
+          "title": "Tietoturvan nykytilakartoitus",
+          "crumb": "https://it-vertailu.example › tietoturvan-nykytilakartoitus"
+        },
+        {
+          "rank": 8,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/tietoturvan-nykytilakartoitus",
+          "title": "Tietoturvan nykytilakartoitus",
+          "crumb": "https://pilvineuvonta.example › tietoturvan-nykytilakartoitus"
+        },
+        {
+          "rank": 9,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/tietoturvan-nykytilakartoitus",
+          "title": "Tietoturvan nykytilakartoitus",
+          "crumb": "https://konesali.example › tietoturvan-nykytilakartoitus"
+        },
+        {
+          "rank": 10,
+          "domain": "terasvirta.example",
+          "url": "https://terasvirta.example/tietoturvakartoitus",
+          "title": "Tietoturvakartoitus | Teräsvirta Systems",
+          "crumb": "https://terasvirta.example › tietoturvakartoitus"
+        }
+      ]
+    },
+    {
+      "keyword": "soc-palvelu",
+      "group": "Tietoturvavalvonta (SOC)",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "kuuranta.example",
+          "url": "https://kuuranta.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Kuuranta IT",
+          "crumb": "https://kuuranta.example › soc-palvelu"
+        },
+        {
+          "rank": 2,
+          "domain": "terasvirta.example",
+          "url": "https://terasvirta.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Teräsvirta Systems",
+          "crumb": "https://terasvirta.example › soc-palvelu"
+        },
+        {
+          "rank": 3,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/soc-palvelu",
+          "title": "Soc-palvelu",
+          "crumb": "https://konesali.example › soc-palvelu"
+        },
+        {
+          "rank": 4,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Norrvalo",
+          "crumb": "https://norrvalo.example › soc-palvelu"
+        },
+        {
+          "rank": 5,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/soc-palvelu",
+          "title": "Soc-palvelu",
+          "crumb": "https://pilvineuvonta.example › soc-palvelu"
+        },
+        {
+          "rank": 6,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/soc-palvelu",
+          "title": "Soc-palvelu",
+          "crumb": "https://verkkolehti.example › soc-palvelu"
+        },
+        {
+          "rank": 7,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/soc-palvelu",
+          "title": "Soc-palvelu",
+          "crumb": "https://tukipiste.example › soc-palvelu"
+        },
+        {
+          "rank": 8,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/soc-palvelu",
+          "title": "Soc-palvelu",
+          "crumb": "https://it-vertailu.example › soc-palvelu"
+        },
+        {
+          "rank": 9,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/soc-palvelu",
+          "title": "Soc-palvelu",
+          "crumb": "https://yritysopas.example › soc-palvelu"
+        },
+        {
+          "rank": 10,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Routaverkko",
+          "crumb": "https://routaverkko.example › soc-palvelu"
+        }
+      ]
+    },
+    {
+      "keyword": "tietoturvavalvonta",
+      "group": "Tietoturvavalvonta (SOC)",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/tietoturvavalvonta",
+          "title": "Tietoturvavalvonta",
+          "crumb": "https://pilvineuvonta.example › tietoturvavalvonta"
+        },
+        {
+          "rank": 2,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/tietoturvavalvonta",
+          "title": "Tietoturvavalvonta",
+          "crumb": "https://it-vertailu.example › tietoturvavalvonta"
+        },
+        {
+          "rank": 3,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/tietoturvavalvonta",
+          "title": "Tietoturvavalvonta",
+          "crumb": "https://yritysopas.example › tietoturvavalvonta"
+        },
+        {
+          "rank": 4,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/tietoturvavalvonta",
+          "title": "Tietoturvavalvonta",
+          "crumb": "https://tukipiste.example › tietoturvavalvonta"
+        },
+        {
+          "rank": 5,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Routaverkko",
+          "crumb": "https://routaverkko.example › soc-palvelu"
+        },
+        {
+          "rank": 6,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/tietoturvavalvonta",
+          "title": "Tietoturvavalvonta",
+          "crumb": "https://tietosuojaopas.example › tietoturvavalvonta"
+        },
+        {
+          "rank": 7,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/tietoturvavalvonta",
+          "title": "Tietoturvavalvonta",
+          "crumb": "https://verkkolehti.example › tietoturvavalvonta"
+        },
+        {
+          "rank": 8,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/tietoturvavalvonta",
+          "title": "Tietoturvavalvonta",
+          "crumb": "https://talousviesti.example › tietoturvavalvonta"
+        },
+        {
+          "rank": 9,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Norrvalo",
+          "crumb": "https://norrvalo.example › soc-palvelu"
+        },
+        {
+          "rank": 10,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/tietoturvavalvonta",
+          "title": "Tietoturvavalvonta",
+          "crumb": "https://konesali.example › tietoturvavalvonta"
+        }
+      ]
+    },
+    {
+      "keyword": "kyberturvavalvonta yritykselle",
+      "group": "Tietoturvavalvonta (SOC)",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/kyberturvavalvonta-yritykselle",
+          "title": "Kyberturvavalvonta yritykselle",
+          "crumb": "https://datakoti.example › kyberturvavalvonta-yritykselle"
+        },
+        {
+          "rank": 2,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Routaverkko",
+          "crumb": "https://routaverkko.example › soc-palvelu"
+        },
+        {
+          "rank": 3,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Norrvalo",
+          "crumb": "https://norrvalo.example › soc-palvelu"
+        },
+        {
+          "rank": 4,
+          "domain": "terasvirta.example",
+          "url": "https://terasvirta.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Teräsvirta Systems",
+          "crumb": "https://terasvirta.example › soc-palvelu"
+        },
+        {
+          "rank": 5,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/kyberturvavalvonta-yritykselle",
+          "title": "Kyberturvavalvonta yritykselle",
+          "crumb": "https://konesali.example › kyberturvavalvonta-yritykselle"
+        },
+        {
+          "rank": 6,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/kyberturvavalvonta-yritykselle",
+          "title": "Kyberturvavalvonta yritykselle",
+          "crumb": "https://tukipiste.example › kyberturvavalvonta-yritykselle"
+        },
+        {
+          "rank": 7,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/kyberturvavalvonta-yritykselle",
+          "title": "Kyberturvavalvonta yritykselle",
+          "crumb": "https://talousviesti.example › kyberturvavalvonta-yritykselle"
+        },
+        {
+          "rank": 8,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/kyberturvavalvonta-yritykselle",
+          "title": "Kyberturvavalvonta yritykselle",
+          "crumb": "https://yritysopas.example › kyberturvavalvonta-yritykselle"
+        },
+        {
+          "rank": 9,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/kyberturvavalvonta-yritykselle",
+          "title": "Kyberturvavalvonta yritykselle",
+          "crumb": "https://it-vertailu.example › kyberturvavalvonta-yritykselle"
+        },
+        {
+          "rank": 10,
+          "domain": "verkkoneuvos.example",
+          "url": "https://verkkoneuvos.example/soc-palvelu",
+          "title": "Tietoturvavalvonta (SOC) | Verkkoneuvos",
+          "crumb": "https://verkkoneuvos.example › soc-palvelu"
+        }
+      ]
+    },
+    {
+      "keyword": "nis2 vaatimukset",
+      "group": "NIS2",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/nis2-vaatimukset",
+          "title": "Nis2 vaatimukset",
+          "crumb": "https://talousviesti.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 2,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/nis2-vaatimukset",
+          "title": "Nis2 vaatimukset",
+          "crumb": "https://tukipiste.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 3,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/nis2-vaatimukset",
+          "title": "Nis2 vaatimukset",
+          "crumb": "https://pilvineuvonta.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 4,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/nis2-vaatimukset",
+          "title": "Nis2 vaatimukset",
+          "crumb": "https://verkkolehti.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 5,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/nis2-vaatimukset",
+          "title": "Nis2 vaatimukset",
+          "crumb": "https://konesali.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 6,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/nis2-vaatimukset",
+          "title": "Nis2 vaatimukset",
+          "crumb": "https://tietosuojaopas.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 7,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/nis2-vaatimukset",
+          "title": "Nis2 vaatimukset",
+          "crumb": "https://it-vertailu.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 8,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/nis2",
+          "title": "NIS2 | Havukallio Data",
+          "crumb": "https://havukallio.example › nis2"
+        },
+        {
+          "rank": 9,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/nis2-opas",
+          "title": "NIS2 | Norrvalo",
+          "crumb": "https://norrvalo.example › nis2-opas"
+        },
+        {
+          "rank": 10,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/nis2-vaatimukset",
+          "title": "NIS2 | Routaverkko",
+          "crumb": "https://routaverkko.example › nis2-vaatimukset"
+        }
+      ]
+    },
+    {
+      "keyword": "nis2 arviointi",
+      "group": "NIS2",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "terasvirta.example",
+          "url": "https://terasvirta.example/nis2",
+          "title": "NIS2 | Teräsvirta Systems",
+          "crumb": "https://terasvirta.example › nis2"
+        },
+        {
+          "rank": 2,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/nis2-arviointi",
+          "title": "Nis2 arviointi",
+          "crumb": "https://konesali.example › nis2-arviointi"
+        },
+        {
+          "rank": 3,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/nis2-arviointi",
+          "title": "Nis2 arviointi",
+          "crumb": "https://pilvineuvonta.example › nis2-arviointi"
+        },
+        {
+          "rank": 4,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/nis2-arviointi",
+          "title": "Nis2 arviointi",
+          "crumb": "https://it-vertailu.example › nis2-arviointi"
+        },
+        {
+          "rank": 5,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/nis2-arviointi",
+          "title": "Nis2 arviointi",
+          "crumb": "https://yritysopas.example › nis2-arviointi"
+        },
+        {
+          "rank": 6,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/nis2-arviointi",
+          "title": "Nis2 arviointi",
+          "crumb": "https://tietosuojaopas.example › nis2-arviointi"
+        },
+        {
+          "rank": 7,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/nis2-arviointi",
+          "title": "Nis2 arviointi",
+          "crumb": "https://verkkolehti.example › nis2-arviointi"
+        },
+        {
+          "rank": 8,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/nis2-vaatimukset",
+          "title": "NIS2 | Routaverkko",
+          "crumb": "https://routaverkko.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 9,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/nis2-opas",
+          "title": "NIS2 | Norrvalo",
+          "crumb": "https://norrvalo.example › nis2-opas"
+        },
+        {
+          "rank": 10,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/nis2-arviointi",
+          "title": "Nis2 arviointi",
+          "crumb": "https://datakoti.example › nis2-arviointi"
+        }
+      ]
+    },
+    {
+      "keyword": "nis2 pk-yritys",
+      "group": "NIS2",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/nis2-pk-yritys",
+          "title": "Nis2 pk-yritys",
+          "crumb": "https://datakoti.example › nis2-pk-yritys"
+        },
+        {
+          "rank": 2,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/nis2-pk-yritys",
+          "title": "Nis2 pk-yritys",
+          "crumb": "https://it-vertailu.example › nis2-pk-yritys"
+        },
+        {
+          "rank": 3,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/nis2-pk-yritys",
+          "title": "Nis2 pk-yritys",
+          "crumb": "https://pilvineuvonta.example › nis2-pk-yritys"
+        },
+        {
+          "rank": 4,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/nis2-pk-yritys",
+          "title": "Nis2 pk-yritys",
+          "crumb": "https://tukipiste.example › nis2-pk-yritys"
+        },
+        {
+          "rank": 5,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/nis2-vaatimukset",
+          "title": "NIS2 | Routaverkko",
+          "crumb": "https://routaverkko.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 6,
+          "domain": "verkkoneuvos.example",
+          "url": "https://verkkoneuvos.example/nis2",
+          "title": "NIS2 | Verkkoneuvos",
+          "crumb": "https://verkkoneuvos.example › nis2"
+        },
+        {
+          "rank": 7,
+          "domain": "terasvirta.example",
+          "url": "https://terasvirta.example/nis2",
+          "title": "NIS2 | Teräsvirta Systems",
+          "crumb": "https://terasvirta.example › nis2"
+        },
+        {
+          "rank": 8,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/nis2-pk-yritys",
+          "title": "Nis2 pk-yritys",
+          "crumb": "https://konesali.example › nis2-pk-yritys"
+        },
+        {
+          "rank": 9,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/nis2-pk-yritys",
+          "title": "Nis2 pk-yritys",
+          "crumb": "https://verkkolehti.example › nis2-pk-yritys"
+        },
+        {
+          "rank": 10,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/nis2-pk-yritys",
+          "title": "Nis2 pk-yritys",
+          "crumb": "https://yritysopas.example › nis2-pk-yritys"
+        }
+      ]
+    },
+    {
+      "keyword": "nis2 tarkistuslista",
+      "group": "NIS2",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/nis2-tarkistuslista",
+          "title": "Nis2 tarkistuslista",
+          "crumb": "https://konesali.example › nis2-tarkistuslista"
+        },
+        {
+          "rank": 2,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/nis2-tarkistuslista",
+          "title": "Nis2 tarkistuslista",
+          "crumb": "https://tukipiste.example › nis2-tarkistuslista"
+        },
+        {
+          "rank": 3,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/nis2-tarkistuslista",
+          "title": "Nis2 tarkistuslista",
+          "crumb": "https://talousviesti.example › nis2-tarkistuslista"
+        },
+        {
+          "rank": 4,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/nis2-tarkistuslista",
+          "title": "Nis2 tarkistuslista",
+          "crumb": "https://pilvineuvonta.example › nis2-tarkistuslista"
+        },
+        {
+          "rank": 5,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/nis2-opas",
+          "title": "NIS2 | Norrvalo",
+          "crumb": "https://norrvalo.example › nis2-opas"
+        },
+        {
+          "rank": 6,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/nis2-vaatimukset",
+          "title": "NIS2 | Routaverkko",
+          "crumb": "https://routaverkko.example › nis2-vaatimukset"
+        },
+        {
+          "rank": 7,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/nis2-tarkistuslista",
+          "title": "Nis2 tarkistuslista",
+          "crumb": "https://verkkolehti.example › nis2-tarkistuslista"
+        },
+        {
+          "rank": 8,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/nis2-tarkistuslista",
+          "title": "Nis2 tarkistuslista",
+          "crumb": "https://it-vertailu.example › nis2-tarkistuslista"
+        },
+        {
+          "rank": 9,
+          "domain": "verkkoneuvos.example",
+          "url": "https://verkkoneuvos.example/nis2",
+          "title": "NIS2 | Verkkoneuvos",
+          "crumb": "https://verkkoneuvos.example › nis2"
+        },
+        {
+          "rank": 10,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/nis2-tarkistuslista",
+          "title": "Nis2 tarkistuslista",
+          "crumb": "https://datakoti.example › nis2-tarkistuslista"
+        }
+      ]
+    },
+    {
+      "keyword": "microsoft 365 yritykselle",
+      "group": "Microsoft 365 yrityksille",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/microsoft-365-yritykselle",
+          "title": "Microsoft 365 yritykselle",
+          "crumb": "https://pilvineuvonta.example › microsoft-365-yritykselle"
+        },
+        {
+          "rank": 2,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/microsoft-365-yritykselle",
+          "title": "Microsoft 365 yritykselle",
+          "crumb": "https://konesali.example › microsoft-365-yritykselle"
+        },
+        {
+          "rank": 3,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/microsoft-365-yritykselle",
+          "title": "Microsoft 365 yritykselle",
+          "crumb": "https://verkkolehti.example › microsoft-365-yritykselle"
+        },
+        {
+          "rank": 4,
+          "domain": "pilvikaari.example",
+          "url": "https://pilvikaari.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Pilvikaari",
+          "crumb": "https://pilvikaari.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 5,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/microsoft-365-yritykselle",
+          "title": "Microsoft 365 yritykselle",
+          "crumb": "https://yritysopas.example › microsoft-365-yritykselle"
+        },
+        {
+          "rank": 6,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Norrvalo",
+          "crumb": "https://norrvalo.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 7,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/microsoft-365-yritykselle",
+          "title": "Microsoft 365 yritykselle",
+          "crumb": "https://tietosuojaopas.example › microsoft-365-yritykselle"
+        },
+        {
+          "rank": 8,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/microsoft-365-yritykselle",
+          "title": "Microsoft 365 yritykselle",
+          "crumb": "https://tukipiste.example › microsoft-365-yritykselle"
+        },
+        {
+          "rank": 9,
+          "domain": "lumipolku.example",
+          "url": "https://lumipolku.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Lumipolku IT",
+          "crumb": "https://lumipolku.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 10,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Havukallio Data",
+          "crumb": "https://havukallio.example › microsoft-365-yrityksille"
+        }
+      ]
+    },
+    {
+      "keyword": "microsoft 365 käyttöönotto",
+      "group": "Microsoft 365 yrityksille",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "hallanreuna.example",
+          "url": "https://hallanreuna.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Hallanreuna",
+          "crumb": "https://hallanreuna.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 2,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/microsoft-365-käyttöönotto",
+          "title": "Microsoft 365 käyttöönotto",
+          "crumb": "https://tietosuojaopas.example › microsoft-365-käyttöönotto"
+        },
+        {
+          "rank": 3,
+          "domain": "lumipolku.example",
+          "url": "https://lumipolku.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Lumipolku IT",
+          "crumb": "https://lumipolku.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 4,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/microsoft-365-käyttöönotto",
+          "title": "Microsoft 365 käyttöönotto",
+          "crumb": "https://datakoti.example › microsoft-365-käyttöönotto"
+        },
+        {
+          "rank": 5,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Havukallio Data",
+          "crumb": "https://havukallio.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 6,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/microsoft-365-käyttöönotto",
+          "title": "Microsoft 365 käyttöönotto",
+          "crumb": "https://konesali.example › microsoft-365-käyttöönotto"
+        },
+        {
+          "rank": 7,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/microsoft-365-käyttöönotto",
+          "title": "Microsoft 365 käyttöönotto",
+          "crumb": "https://talousviesti.example › microsoft-365-käyttöönotto"
+        },
+        {
+          "rank": 8,
+          "domain": "kaarnatuki.example",
+          "url": "https://kaarnatuki.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Kaarnatuki",
+          "crumb": "https://kaarnatuki.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 9,
+          "domain": "pilvikaari.example",
+          "url": "https://pilvikaari.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Pilvikaari",
+          "crumb": "https://pilvikaari.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 10,
+          "domain": "sinikaari.example",
+          "url": "https://sinikaari.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Sinikaari IT",
+          "crumb": "https://sinikaari.example › microsoft-365-yrityksille"
+        }
+      ]
+    },
+    {
+      "keyword": "m365 ylläpito",
+      "group": "Microsoft 365 yrityksille",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "norrvalo.example",
+          "url": "https://norrvalo.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Norrvalo",
+          "crumb": "https://norrvalo.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 2,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/m365-ylläpito",
+          "title": "M365 ylläpito",
+          "crumb": "https://tukipiste.example › m365-ylläpito"
+        },
+        {
+          "rank": 3,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/m365-ylläpito",
+          "title": "M365 ylläpito",
+          "crumb": "https://pilvineuvonta.example › m365-ylläpito"
+        },
+        {
+          "rank": 4,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/m365-ylläpito",
+          "title": "M365 ylläpito",
+          "crumb": "https://datakoti.example › m365-ylläpito"
+        },
+        {
+          "rank": 5,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/m365-ylläpito",
+          "title": "M365 ylläpito",
+          "crumb": "https://talousviesti.example › m365-ylläpito"
+        },
+        {
+          "rank": 6,
+          "domain": "sinikaari.example",
+          "url": "https://sinikaari.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Sinikaari IT",
+          "crumb": "https://sinikaari.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 7,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/m365-ylläpito",
+          "title": "M365 ylläpito",
+          "crumb": "https://it-vertailu.example › m365-ylläpito"
+        },
+        {
+          "rank": 8,
+          "domain": "pilvikaari.example",
+          "url": "https://pilvikaari.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Pilvikaari",
+          "crumb": "https://pilvikaari.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 9,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/microsoft-365-yrityksille",
+          "title": "Microsoft 365 yrityksille | Havukallio Data",
+          "crumb": "https://havukallio.example › microsoft-365-yrityksille"
+        },
+        {
+          "rank": 10,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/m365-ylläpito",
+          "title": "M365 ylläpito",
+          "crumb": "https://yritysopas.example › m365-ylläpito"
+        }
+      ]
+    },
+    {
+      "keyword": "it-ulkoistus hinta",
+      "group": "Hintahaut",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/it-ulkoistus-hinta",
+          "title": "It-ulkoistus hinta",
+          "crumb": "https://verkkolehti.example › it-ulkoistus-hinta"
+        },
+        {
+          "rank": 2,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/it-ulkoistus-hinta",
+          "title": "It-ulkoistus hinta",
+          "crumb": "https://konesali.example › it-ulkoistus-hinta"
+        },
+        {
+          "rank": 3,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/hinnasto",
+          "title": "Hintahaut | Havukallio Data",
+          "crumb": "https://havukallio.example › hinnasto"
+        },
+        {
+          "rank": 4,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/it-ulkoistus-hinta",
+          "title": "It-ulkoistus hinta",
+          "crumb": "https://datakoti.example › it-ulkoistus-hinta"
+        },
+        {
+          "rank": 5,
+          "domain": "kuuranta.example",
+          "url": "https://kuuranta.example/hinnoittelu",
+          "title": "Hintahaut | Kuuranta IT",
+          "crumb": "https://kuuranta.example › hinnoittelu"
+        },
+        {
+          "rank": 6,
+          "domain": "lumipolku.example",
+          "url": "https://lumipolku.example/hinnasto",
+          "title": "Hintahaut | Lumipolku IT",
+          "crumb": "https://lumipolku.example › hinnasto"
+        },
+        {
+          "rank": 7,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/it-ulkoistus-hinta",
+          "title": "It-ulkoistus hinta",
+          "crumb": "https://tietosuojaopas.example › it-ulkoistus-hinta"
+        },
+        {
+          "rank": 8,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/it-ulkoistus-hinta",
+          "title": "It-ulkoistus hinta",
+          "crumb": "https://talousviesti.example › it-ulkoistus-hinta"
+        },
+        {
+          "rank": 9,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/it-ulkoistus-hinta",
+          "title": "It-ulkoistus hinta",
+          "crumb": "https://it-vertailu.example › it-ulkoistus-hinta"
+        },
+        {
+          "rank": 10,
+          "domain": "routaverkko.example",
+          "url": "https://routaverkko.example/hinnat",
+          "title": "Hintahaut | Routaverkko",
+          "crumb": "https://routaverkko.example › hinnat"
+        }
+      ]
+    },
+    {
+      "keyword": "it-tuki hinta",
+      "group": "Hintahaut",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/it-tuki-hinta",
+          "title": "It-tuki hinta",
+          "crumb": "https://tukipiste.example › it-tuki-hinta"
+        },
+        {
+          "rank": 2,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/it-tuki-hinta",
+          "title": "It-tuki hinta",
+          "crumb": "https://tietosuojaopas.example › it-tuki-hinta"
+        },
+        {
+          "rank": 3,
+          "domain": "sinikaari.example",
+          "url": "https://sinikaari.example/hinnasto",
+          "title": "Hintahaut | Sinikaari IT",
+          "crumb": "https://sinikaari.example › hinnasto"
+        },
+        {
+          "rank": 4,
+          "domain": "kuuranta.example",
+          "url": "https://kuuranta.example/hinnoittelu",
+          "title": "Hintahaut | Kuuranta IT",
+          "crumb": "https://kuuranta.example › hinnoittelu"
+        },
+        {
+          "rank": 5,
+          "domain": "it-vertailu.example",
+          "url": "https://it-vertailu.example/it-tuki-hinta",
+          "title": "It-tuki hinta",
+          "crumb": "https://it-vertailu.example › it-tuki-hinta"
+        },
+        {
+          "rank": 6,
+          "domain": "kaarnatuki.example",
+          "url": "https://kaarnatuki.example/hinnasto",
+          "title": "Hintahaut | Kaarnatuki",
+          "crumb": "https://kaarnatuki.example › hinnasto"
+        },
+        {
+          "rank": 7,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/it-tuki-hinta",
+          "title": "It-tuki hinta",
+          "crumb": "https://yritysopas.example › it-tuki-hinta"
+        },
+        {
+          "rank": 8,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/it-tuki-hinta",
+          "title": "It-tuki hinta",
+          "crumb": "https://verkkolehti.example › it-tuki-hinta"
+        },
+        {
+          "rank": 9,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/hinnasto",
+          "title": "Hintahaut | Havukallio Data",
+          "crumb": "https://havukallio.example › hinnasto"
+        },
+        {
+          "rank": 10,
+          "domain": "hallanreuna.example",
+          "url": "https://hallanreuna.example/hinnasto",
+          "title": "Hintahaut | Hallanreuna",
+          "crumb": "https://hallanreuna.example › hinnasto"
+        }
+      ]
+    },
+    {
+      "keyword": "tietoturvakartoitus hinta",
+      "group": "Hintahaut",
+      "date": "2026-11-26",
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "yritysopas.example",
+          "url": "https://yritysopas.example/tietoturvakartoitus-hinta",
+          "title": "Tietoturvakartoitus hinta",
+          "crumb": "https://yritysopas.example › tietoturvakartoitus-hinta"
+        },
+        {
+          "rank": 2,
+          "domain": "verkkolehti.example",
+          "url": "https://verkkolehti.example/tietoturvakartoitus-hinta",
+          "title": "Tietoturvakartoitus hinta",
+          "crumb": "https://verkkolehti.example › tietoturvakartoitus-hinta"
+        },
+        {
+          "rank": 3,
+          "domain": "pilvineuvonta.example",
+          "url": "https://pilvineuvonta.example/tietoturvakartoitus-hinta",
+          "title": "Tietoturvakartoitus hinta",
+          "crumb": "https://pilvineuvonta.example › tietoturvakartoitus-hinta"
+        },
+        {
+          "rank": 4,
+          "domain": "havukallio.example",
+          "url": "https://havukallio.example/hinnasto",
+          "title": "Hintahaut | Havukallio Data",
+          "crumb": "https://havukallio.example › hinnasto"
+        },
+        {
+          "rank": 5,
+          "domain": "kaarnatuki.example",
+          "url": "https://kaarnatuki.example/hinnasto",
+          "title": "Hintahaut | Kaarnatuki",
+          "crumb": "https://kaarnatuki.example › hinnasto"
+        },
+        {
+          "rank": 6,
+          "domain": "tukipiste.example",
+          "url": "https://tukipiste.example/tietoturvakartoitus-hinta",
+          "title": "Tietoturvakartoitus hinta",
+          "crumb": "https://tukipiste.example › tietoturvakartoitus-hinta"
+        },
+        {
+          "rank": 7,
+          "domain": "datakoti.example",
+          "url": "https://datakoti.example/tietoturvakartoitus-hinta",
+          "title": "Tietoturvakartoitus hinta",
+          "crumb": "https://datakoti.example › tietoturvakartoitus-hinta"
+        },
+        {
+          "rank": 8,
+          "domain": "talousviesti.example",
+          "url": "https://talousviesti.example/tietoturvakartoitus-hinta",
+          "title": "Tietoturvakartoitus hinta",
+          "crumb": "https://talousviesti.example › tietoturvakartoitus-hinta"
+        },
+        {
+          "rank": 9,
+          "domain": "konesali.example",
+          "url": "https://konesali.example/tietoturvakartoitus-hinta",
+          "title": "Tietoturvakartoitus hinta",
+          "crumb": "https://konesali.example › tietoturvakartoitus-hinta"
+        },
+        {
+          "rank": 10,
+          "domain": "tietosuojaopas.example",
+          "url": "https://tietosuojaopas.example/tietoturvakartoitus-hinta",
+          "title": "Tietoturvakartoitus hinta",
+          "crumb": "https://tietosuojaopas.example › tietoturvakartoitus-hinta"
+        }
+      ]
+    }
+  ],
+  "failed": []
+}

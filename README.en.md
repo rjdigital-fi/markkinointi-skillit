@@ -10,7 +10,7 @@ Above is a slide from the example report of the company context skill. Every ski
 
 ## Start here
 
-There are three skills, and each one runs on its own. If you only need a keyword research, do only that.
+There are four skills, and each one runs on its own. If you only need a keyword research, do only that.
 
 If you are starting from nothing, do the [company context](#brändi-kohderyhmä-ja-yrityskonteksti-brand-target-group-and-company-context) first. It is free and needs no API keys or paid data. The agent reads your website and writes a first draft in a few minutes. After that the other skills know what you sell and to whom, and do not ask the same things again.
 
@@ -19,6 +19,7 @@ If you are starting from nothing, do the [company context](#brändi-kohderyhmä-
 | 1 | [Yrityskonteksti (company context)](#brändi-kohderyhmä-ja-yrityskonteksti-brand-target-group-and-company-context) | your website address |
 | 2 | [Avainsanatutkimus (keyword research)](#avainsanatutkimus-keyword-research) | a source of search data: your own SEO tool, a CSV export or DataForSEO |
 | 3 | [Tekoälynäkyvyys (AI visibility check)](#tekoälynäkyvyys-ai-visibility-check) | a source of AI answers, for example DataForSEO (about $0.004 per answer) |
+| 4 | [Kilpailijakartoitus (competitor mapping)](#kilpailijakartoitus-competitor-mapping) | DataForSEO for search results, AI answers and Google ads (about $0.20 per mapping), your own connection for Meta and LinkedIn ads: the platforms' own APIs or a paid data service |
 
 Every skill first looks at what kind of company you are and fits the work to it: [fit to your own situation](#fit-to-your-own-situation).
 
@@ -220,6 +221,75 @@ The agent proposes the questions and you edit them to sound like your customers.
 
 The method borrows ideas from open projects: a question set that follows the buying path, repeated runs and the caution about small changes ([geo-visibility-skill](https://github.com/thevibegarage/geo-visibility-skill)), telling a mention from a bare source link ([oneglanse](https://github.com/oneglanse/oneglanse)) and two-stage name detection ([elmo](https://github.com/elmohq/elmo)). The code is my own.
 
+## Kilpailijakartoitus (competitor mapping)
+
+Compares your company with five others on what anyone can see from outside: what each says on its website, which prices the sites state, who is in Google's first ten and who the AIs name, and what each has advertised in the last 30 days.
+
+You choose the competitors. The skill first fetches the Google result pages and AI answers for the keywords and questions you approve, and builds a list of the ten companies seen in them most often. You pick five from the list, name your own by domain, or mix the two. The heavy work is done only for the chosen, and the report says for each whether it was picked from the list or named by you.
+
+The report has:
+
+- the situation in short: three findings
+- who is compared and how each was chosen
+- the main message of each front page, word for word
+- the things that set you apart, and who else says the same
+- services: which have a page of their own, which are only mentioned
+- prices exactly as written on the sites, with the quote and the page address
+- Google's first ten by topic, and the pages that are there
+- ads of the last 30 days: Google, Meta and LinkedIn, the texts of the Meta ads and pictures of the ads
+- AI answers: who is named, in which questions and in which words
+- proof: customer stories, certificates and numbers
+- the decisions the owner faces, as questions
+- method: what was read, what was not checked and what the mapping does not tell
+
+Two slides from the example report are below, the whole example is in [examples/kilpailijakartoitus](examples/kilpailijakartoitus/) (in Finnish).
+
+[![Example price slide: prices stated on the sites, by service](examples/kilpailijakartoitus/kuvat/dia-07.png)](examples/kilpailijakartoitus/)
+
+[![Example ad images: up to two Google ads per company](examples/kilpailijakartoitus/kuvat/dia-12.png)](examples/kilpailijakartoitus/)
+
+The companies, prices, answers and ads in the example are made up.
+
+### Data sources
+
+Ads come from the platforms' own ad libraries, not from estimates.
+
+| What | Source | Needs | Cost |
+| --- | --- | --- | --- |
+| Google result pages | DataForSEO | API login in environment variables, or MCP | about $0.002 per keyword |
+| AI answers | DataForSEO | the same login | about $0.004 per answer (Perplexity about $0.007) |
+| Google ads | Google Ads Transparency Center through DataForSEO | the same login | about $0.002 per company |
+| Meta ads | your choice: Meta's own Ad Library API or a paid data service (SearchApi) | your own key in the environment variable `META_AD_LIBRARY_TOKEN` or `SEARCHAPI_API_KEY` | free, or the price of a search at the service |
+| LinkedIn ads | your choice: LinkedIn's Ad Library API with your own access, a paid data service (SearchApi), or numbers you look up yourself | your own access, `SEARCHAPI_API_KEY`, or nothing | free, or the price of a search at the service |
+| Websites | read directly | nothing | free |
+
+A typical mapping (25 keywords, 6 questions for three AIs twice, six companies) costs about $0.20. The agent states the cost before fetching.
+
+A channel that is not connected does not stop the work. The report says "not fetched" for it and the method slide says why.
+
+Ad pictures are optional. If you want them, the agent opens the public page of at most two ads per company in the Chrome on your computer, without logging in, and saves a picture of the ad. If not, the report lists the ads as links to the libraries.
+
+What has been tested: Google result pages, AI answers and Google ads were fetched with real data through DataForSEO's MCP connection in November 2026, and a picture was taken of one public Google ad. Meta and LinkedIn ads were fetched with real data through SearchApi in November 2026. The DataForSEO fetch script has not yet been run with API credentials: it is tested with sample responses. Meta's API has not been run with a real token: the script follows the API's description and is tested with sample responses. The steps for getting a token in SKILL.md are collected from guides written by others, so follow Meta's own pages if they differ.
+
+### Use
+
+```
+Map the competitors of Example Ltd, example.fi. We sell IT support and security services to companies of 20 to 250 people.
+```
+
+Or call it directly: `/rjdigital:kilpailijakartoitus`. Install as above, the folder is `skills/kilpailijakartoitus`.
+
+The agent suggests keywords and questions, states the cost, fetches the results and shows the candidate list. You choose the competitors. The result is saved in `kilpailijakartoitus/<company>/`.
+
+### Good to know
+
+- Public data only: public web pages, Google result pages, AI answers and the ad libraries. No logging in anywhere.
+- A price is written exactly as the page says it. If a page states no price, the report says so. Prices, budgets and traffic are never estimated.
+- The number of ads is the number of ad versions shown in 30 days. It does not tell how much is spent.
+- The report does not rank the companies. It states what each says and where each is seen, in the same words for all.
+- The report ends in questions for the owner to decide. What to do with the result is separate work.
+- The result is a snapshot of one day. The same mapping can be run again later with the same keywords and questions.
+
 ## Fit to your own situation
 
 The skills are made for Finnish service companies. Service companies still differ a lot: an installer with one town, a chain with twenty locations, a B2B firm where a sale takes months, or an agency doing the work for its clients.
@@ -244,7 +314,7 @@ Read the RJ Digital skills and tell me how you would fit them to our company.
 
 You can restyle every tool and report to your own brand: your own theme, fonts and colours. In every skill the look lives in one file, `brand.json` (for example `skills/avainsanatutkimus/brand.json`): name, logo, font and colours. A `brand.json` copied to the work folder overrides the skill's own, so each client can have a different look. Ask the agent to change the look, for example by giving it your website address, and it will do it for you. If you have made the company context, the other skills take the look from its `brand.json`.
 
-The AI visibility report shows the icons of companies, source sites and AIs. They load from Google's favicon service when the report is opened. `"icons": false` turns them off.
+The AI visibility and competitor mapping reports show the icons of companies, source sites and AIs. They load from Google's favicon service when the report is opened. `"icons": false` turns them off.
 
 ## Author
 
