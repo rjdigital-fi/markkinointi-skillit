@@ -3,7 +3,7 @@
     "domain": "kuuranta.example",
     "channel": "google",
     "file": "kuuranta.example-google-1.png",
-    "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ku/creative/CR00000000000000ku0?region=FI",
+    "url": "",
     "started": "2026-03-03",
     "format": "text",
     "last": "2026-11-25"
@@ -12,7 +12,7 @@
     "domain": "kuuranta.example",
     "channel": "google",
     "file": "kuuranta.example-google-2.png",
-    "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ku/creative/CR00000000000000ku1?region=FI",
+    "url": "",
     "started": "2026-09-14",
     "format": "text",
     "last": "2026-11-25"
@@ -21,7 +21,7 @@
     "domain": "norrvalo.example",
     "channel": "google",
     "file": "norrvalo.example-google-1.png",
-    "url": "https://adstransparency.google.com/advertiser/AR0000000000000000no/creative/CR00000000000000no0?region=FI",
+    "url": "",
     "started": "2025-01-14",
     "format": "text",
     "last": "2026-11-25"
@@ -30,7 +30,7 @@
     "domain": "norrvalo.example",
     "channel": "google",
     "file": "norrvalo.example-google-2.png",
-    "url": "https://adstransparency.google.com/advertiser/AR0000000000000000no/creative/CR00000000000000no1?region=FI",
+    "url": "",
     "started": "2026-09-14",
     "format": "text",
     "last": "2026-11-25"
@@ -39,7 +39,7 @@
     "domain": "norrvalo.example",
     "channel": "meta",
     "file": "norrvalo.example-meta-1.png",
-    "url": "https://www.facebook.com/ads/library/?id=9000000000010",
+    "url": "",
     "started": "2026-07-20",
     "format": "image",
     "last": ""
@@ -48,7 +48,7 @@
     "domain": "norrvalo.example",
     "channel": "meta",
     "file": "norrvalo.example-meta-2.png",
-    "url": "https://www.facebook.com/ads/library/?id=9000000000011",
+    "url": "",
     "started": "2026-09-02",
     "format": "image",
     "last": ""
@@ -57,7 +57,7 @@
     "domain": "sinikaari.example",
     "channel": "google",
     "file": "sinikaari.example-google-1.png",
-    "url": "https://adstransparency.google.com/advertiser/AR0000000000000000si/creative/CR00000000000000si0?region=FI",
+    "url": "",
     "started": "2026-09-02",
     "format": "text",
     "last": "2026-11-25"
@@ -66,7 +66,7 @@
     "domain": "sinikaari.example",
     "channel": "meta",
     "file": "sinikaari.example-meta-1.png",
-    "url": "https://www.facebook.com/ads/library/?id=9000000000020",
+    "url": "",
     "started": "2026-08-25",
     "format": "image",
     "last": ""
@@ -75,7 +75,7 @@
     "domain": "routaverkko.example",
     "channel": "google",
     "file": "routaverkko.example-google-1.png",
-    "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ro/creative/CR00000000000000ro0?region=FI",
+    "url": "",
     "started": "2026-05-11",
     "format": "text",
     "last": "2026-11-25"
@@ -84,7 +84,7 @@
     "domain": "routaverkko.example",
     "channel": "google",
     "file": "routaverkko.example-google-2.png",
-    "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ro/creative/CR00000000000000ro1?region=FI",
+    "url": "",
     "started": "2026-09-14",
     "format": "text",
     "last": "2026-11-25"
@@ -93,7 +93,7 @@
     "domain": "havukallio.example",
     "channel": "google",
     "file": "havukallio.example-google-1.png",
-    "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ha/creative/CR00000000000000ha0?region=FI",
+    "url": "",
     "started": "2025-08-20",
     "format": "text",
     "last": "2026-11-25"
@@ -102,7 +102,7 @@
     "domain": "havukallio.example",
     "channel": "google",
     "file": "havukallio.example-google-2.png",
-    "url": "https://adstransparency.google.com/advertiser/AR0000000000000000ha/creative/CR00000000000000ha1?region=FI",
+    "url": "",
     "started": "2026-09-14",
     "format": "text",
     "last": "2026-11-25"
@@ -111,7 +111,7 @@
     "domain": "havukallio.example",
     "channel": "meta",
     "file": "havukallio.example-meta-1.png",
-    "url": "https://www.facebook.com/ads/library/?id=9000000000040",
+    "url": "",
     "started": "2025-08-21",
     "format": "image",
     "last": ""
@@ -120,7 +120,7 @@
     "domain": "havukallio.example",
     "channel": "meta",
     "file": "havukallio.example-meta-2.png",
-    "url": "https://www.facebook.com/ads/library/?id=9000000000041",
+    "url": "",
     "started": "2026-10-05",
     "format": "image",
     "last": ""

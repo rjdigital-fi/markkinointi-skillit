@@ -186,11 +186,11 @@ Mainokset, jotka näkyivät 27.10.2026–26.11.2026. Google: Ads Transparency Ce
 
 Yksi mainos yritystä kohden: se, joka on näkynyt pisimpään. Teksti on lainattu mainoksesta sellaisenaan ja katkaistu, jos se on pitkä.
 
-**Norrvalo:** ”NIS2 koskee nyt myös alihankkijoita. Lataa tarkistuslista ja katso, mitä teiltä vaaditaan.” (https://www.facebook.com/ads/library/?id=9000000000010)
+**Norrvalo:** ”NIS2 koskee nyt myös alihankkijoita. Lataa tarkistuslista ja katso, mitä teiltä vaaditaan.”
 
-**Sinikaari IT:** ”IT-tuki, joka vastaa puhelimeen. Tampereelta, pirkanmaalaisille yrityksille.” (https://www.facebook.com/ads/library/?id=9000000000020)
+**Sinikaari IT:** ”IT-tuki, joka vastaa puhelimeen. Tampereelta, pirkanmaalaisille yrityksille.”
 
-**Havukallio Data:** ”IT alkaen 69 €/käyttäjä/kk. Kolme pakettia, hinnat näkyvät sivulla. Laske hintanne minuutissa.” (https://www.facebook.com/ads/library/?id=9000000000040)
+**Havukallio Data:** ”IT alkaen 69 €/käyttäjä/kk. Kolme pakettia, hinnat näkyvät sivulla. Laske hintanne minuutissa.”
 
 Havukallio Data sanoo hinnan mainoksessa. Pääviestiänne ”yhdellä sopimuksella” ei voi verrata, koska teillä ei ole Meta-mainoksia.
 
@@ -322,7 +322,7 @@ Kartoitus kertoo, mitä markkinassa näkyy. Se ei päätä puolestanne. Jokainen
 **Mitä jäi tarkistamatta**
 
 - Google-mainosten tekstit datana: lähde ei palauta niitä.
-- LinkedInin mainoskirjastoa ei haettu: sen rajapintaan haetaan pääsy erikseen, eikä kirjastoa lueta automaattisesti.
+- LinkedInin mainoksia ei haettu tässä kartoituksessa.
 - Mainosten määrä on alaraja niillä, joilla luvun edessä lukee väh.: kirjastosta haettiin rajattu määrä.
 - Sama lupaus tai hinta voi olla sivulla, jota ei luettu.
 - Googlen yritysprofiilien arviot.

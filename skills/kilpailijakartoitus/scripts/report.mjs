@@ -339,7 +339,7 @@ if (fetched("google") || fetched("meta") || liShown) {
     const withShots = cos.filter((c) => of(c).length);
     if (!withShots.length) continue;
     const cap = (x) => [T.fmt[x.format] ?? x.format, x.started && T.shownFrom(dt(x.started)), x.last && T.lastShown(dt(x.last))].filter(Boolean).join(" · ");
-    const tiles2 = withShots.map((c) => `<section class="adco${c.own ? " me" : ""}"><h3>${ico(c.domain)}${esc(c.name)}</h3><div class="adimgs">${of(c).map((x) => `<figure><a href="${esc(x.url)}"><img src="mainoskuvat/${esc(x.file)}" alt="${esc(c.name)}, ${label}" loading="lazy"></a><figcaption>${esc(cap(x))}</figcaption></figure>`).join("")}</div></section>`);
+    const tiles2 = withShots.map((c) => `<section class="adco${c.own ? " me" : ""}"><h3>${ico(c.domain)}${esc(c.name)}</h3><div class="adimgs">${of(c).map((x) => `<figure>${x.url ? `<a href="${esc(x.url)}"><img src="mainoskuvat/${esc(x.file)}" alt="${esc(c.name)}, ${label}" loading="lazy"></a>` : `<img src="mainoskuvat/${esc(x.file)}" alt="${esc(c.name)}, ${label}" loading="lazy">`}<figcaption>${esc(cap(x))}</figcaption></figure>`).join("")}</div></section>`);
     const none = cos.filter((c) => !of(c).length).map((c) => c.name);
     slide(`adimages-${ch}`, T.k.ads, esc(obs.titles?.[`adimages-${ch}`] ?? T.h.adimages(label)), T.s.adimages(lib), `<div class="adgrid">${tiles2.join("")}</div>${none.length ? `<p class="note below">${esc(T.adNone + none.join(", "))}.</p>` : ""}`,
       withShots.map((c) => of(c).map((x) => `\n![${c.name}, ${label}](mainoskuvat/${x.file})\n`).join("")).join(""));
